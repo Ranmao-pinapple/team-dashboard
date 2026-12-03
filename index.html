@@ -3016,6 +3016,7 @@ function renderBoard() {
     const partsRows = (p.parts || []).map(pt => `<tr>
       <td>${pt.name}${pt.canceled ? '<span style="color:var(--red);font-weight:800;margin-left:6px">改款取消</span>' : ''}${pt.makeType ? (pt.makeType === '自制' ? '<span class="tag tag-make">自制</span>' : '<span class="tag tag-out">外协</span>') : ''}${pt.supplier ? `<span class="tag tag-supplier" style="color:${pt.supplier === '上海泰瑞' ? '#1e6fd9' : '#8b5cf6'}">${pt.supplier}</span>` : ''}</td>
       <td style="color:var(--muted);font-size:11px">${pt.code || ''}</td>
+      <td style="color:var(--muted);font-size:11px">${pt.pn || '—'}</td>
       <td style="color:var(--muted);font-size:11px">${pt.priceTax != null ? '含税 ¥' + pt.priceTax.toFixed(2) : '待报价'}</td>
       <td style="color:var(--muted);font-size:11px">${pt.cost != null ? '¥' + pt.cost.toFixed(4) : '—'}</td>
       <td>${pt.pulled ? '<span class="status st-green" style="font-weight:700">🟢 已拉动</span>' : '<span class="status st-yellow" style="font-weight:700">🟡 未拉动</span>'}</td>
@@ -3043,7 +3044,7 @@ function renderBoard() {
       ${(p.bomFiles||[]).map((b,i)=>`<div style="margin:14px 0 4px"><button onclick="openBom('${p.name}',${i})" style="background:#e8f0fe;color:#1e6fd9;border:none;border-radius:8px;padding:7px 16px;font-size:13px;font-weight:600;cursor:pointer;margin-right:8px">📎 ${b.title}</button></div>`).join('')}
       ${partsRows ? `<h4 style="margin-top:14px">🧩 零件清单（${nP}个）</h4>
       <table class="sub-table">
-        <tr><th>零件名称</th><th>物料编码</th><th>含税价</th><th>成本(未税)</th><th>状态</th></tr>
+        <tr><th>零件名称</th><th>物料编码</th><th>品号</th><th>含税价</th><th>成本(未税)</th><th>状态</th></tr>
         ${partsRows}
       </table>` : ''}
       ${tlRows ? `<h4 style="margin-top:14px">📅 时间线</h4>
@@ -3550,6 +3551,7 @@ function renderApqp() {
     const partsRows = (p.parts || []).map(pt => `<tr>
       <td>${pt.name}${pt.canceled ? '<span style="color:var(--red);font-weight:800;margin-left:6px">改款取消</span>' : ''}${pt.makeType ? (pt.makeType === '自制' ? '<span class="tag tag-make">自制</span>' : '<span class="tag tag-out">外协</span>') : ''}${pt.supplier ? `<span class="tag tag-supplier" style="color:${pt.supplier === '上海泰瑞' ? '#1e6fd9' : '#8b5cf6'}">${pt.supplier}</span>` : ''}</td>
       <td style="color:var(--muted);font-size:11px">${pt.code || ''}</td>
+      <td style="color:var(--muted);font-size:11px">${pt.pn || '—'}</td>
       <td style="color:var(--muted);font-size:11px">${pt.cost != null ? '¥' + pt.cost.toFixed(4) : '—'}</td>
       <td>${pt.pulled ? '<span class="status st-green" style="font-weight:700">🟢 已拉动</span>' : '<span class="status st-yellow" style="font-weight:700">🟡 未拉动</span>'}</td>
     </tr>`).join('');
@@ -3575,7 +3577,7 @@ function renderApqp() {
       </table>
       ${partsRows ? `<h4 style="margin-top:14px">🧩 零件清单（${(p.parts||[]).length}个）</h4>
       <table class="sub-table">
-        <tr><th>零件名称</th><th>物料编码</th><th>成本(未税)</th><th>状态</th></tr>
+        <tr><th>零件名称</th><th>物料编码</th><th>品号</th><th>成本(未税)</th><th>状态</th></tr>
         ${partsRows}
       </table>` : ''}
       <table class="sub-table" style="margin-top:14px">
