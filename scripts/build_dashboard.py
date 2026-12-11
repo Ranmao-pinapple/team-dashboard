@@ -40,6 +40,7 @@ def build_pull_data_js(orders):
         for month in sorted(r.get("actual", {}).keys(), key=int):
             actual_parts.append(f"        {month}: {json.dumps(r['actual'][month])}")
         actual_str = "{\n" + ",\n".join(actual_parts) + "\n      }" if actual_parts else "{}"
+        wk_str = json.dumps(r.get("wkPlan", {}), ensure_ascii=False, separators=(",", ":")) or "{}"
         js_rows.append(
             '    {\n'
             f'      part: "{r["part"]}",\n'
@@ -48,6 +49,7 @@ def build_pull_data_js(orders):
             f'      status: "{r.get("status", "plan")}",\n'
             f'      makeType: "{r.get("makeType", "")}",\n'
             f'      supplier: "{r.get("supplier", "")}",\n'
+            f'      wkPlan: {wk_str},\n'
             f'      daily: {daily_str},\n'
             f'      actual: {actual_str}\n'
             '    }'
@@ -278,36 +280,11 @@ SOURCES = {
 
 
 def main():
-    # 每次都按最新「月拉动计划 / 实际交付 / PO」重算零件「已拉动」标记
-    try:
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        import sync_pulled_from_pullplan as _spp
-        _spp.main(apply=True)
-    except Exception as e:  # 不让标记重算失败挡住页面生成
-        print("⚠️  已拉动标记重算失败, 跳过:", e)
-
     data = {}
     for block_name, src in SOURCES.items():
         d = load(src)
         if d is not None:
             data[block_name] = d
-
-    # 月拉动计划页：所有项目/零件都要列出，没有计划的行补 0
-    if data.get("PULL_DATA") and data.get("PROJECT_DATA"):
-        try:
-            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-            import pull_plan_all_projects as _ppa
-            data["PULL_DATA"]["rows"] = _ppa.display_rows(data["PROJECT_DATA"], data["PULL_DATA"])
-        except Exception as e:
-            print("⚠️  展开全部项目失败, 只显示已有计划行:", e)
-
-    # 销售额预测页：量纲(年产量) × 单车用量 × 单价 → forecast.json / forecast.html
-    try:
-        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-        import make_forecast as _mf
-        _mf.main()
-    except Exception as e:
-        print("⚠️  销售额预测生成失败:", e)
 
     print("=== 同步看板数据 ===")
     update_file("index.html", data)
