@@ -358,28 +358,6 @@
   }
   .lock-box button:hover { opacity: .85; }
   .lock-err { color: var(--red); font-size: 13px; min-height: 18px; margin-bottom: 8px; }
-  /* ===== 打印 / 存PDF（横版整月：A3 横版自动缩放，右侧列不再被裁）===== */
-  @page { size: A3 landscape; margin: 8mm 8mm; }
-  @media print {
-    html, body { background: #fff !important; }
-    #lockScreen, .tabs, .month-picker, .legend, #supTip, .no-print, .subtitle { display: none !important; }
-    .container { max-width: none !important; padding: 0 !important; margin: 0 !important; }
-    h1 { font-size: 15px !important; margin: 0 0 2px !important; }
-    .tab-content { display: none !important; }
-    .tab-content.active { display: block !important; }
-    .card, .grid { box-shadow: none !important; }
-    /* 表格：解除滚动容器裁切，整个月（含月合计/达成率）缩放进一页宽 */
-    #tableWrap { max-height: none !important; overflow: visible !important;
-                 box-shadow: none !important; border: 0 !important; padding: 0 !important; border-radius: 0 !important; }
-    #tableWrap table { min-width: 0 !important; zoom: 0.70; }
-    #tableWrap thead { display: table-header-group; }
-    #tableWrap thead th { position: static !important; }
-    #tableWrap tbody td { position: static !important; }
-    #tableWrap tbody tr { break-inside: avoid; page-break-inside: avoid; }
-    #tableWrap tbody tr:hover td { background: transparent !important; }
-    #tableWrap td.today, #tableWrap th.today { box-shadow: none !important; }
-    #pullStats, .grid { break-inside: avoid; }
-  }
 </style>
 </head>
 <body>
@@ -407,7 +385,6 @@
     <button class="tab-btn" onclick="switchTab('apqp')">🚀 项目管理</button>
     <button class="tab-btn" onclick="switchTab('task')">📌 任务待办</button>
     <button class="tab-btn" onclick="switchTab('non2026')">📦 非26年量产项目</button>
-    <a class="tab-btn" href="forecast.html" style="text-decoration:none;display:inline-block">📈 销售额预测</a>
   </div>
 
   <!-- ========== Tab 1: 项目看板 ========== -->
@@ -481,7 +458,7 @@
       <div class="updated" id="updatedLabelPull">最后更新：--</div>
     </div>
 
-    <div class="card no-print" style="padding:10px 14px;margin:12px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+    <div class="card" style="padding:10px 14px;margin:12px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
       <span style="font-weight:600;font-size:13px">📤 供应商月拉动计划</span>
       <a href="https://ranmao-pinapple.github.io/team-dashboard/supplier-husheng.html" target="_blank" rel="noopener" style="background:#f3e8ff;color:#8b5cf6;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block;line-height:1.2">宁波互盛 · 外协 ↗</a>
       <a href="https://ranmao-pinapple.github.io/team-dashboard/supplier-chengfeng.html" target="_blank" rel="noopener" style="background:#fef3e2;color:#b45309;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block;line-height:1.2">江苏诚丰 · 外协 ↗</a>
@@ -490,12 +467,6 @@
       <a href="https://ranmao-pinapple.github.io/team-dashboard/pull-plan-tairui.html" target="_blank" rel="noopener" style="background:#e0f2fe;color:#0369a1;border-radius:8px;padding:7px 14px;font-size:13px;font-weight:600;text-decoration:none;display:inline-block;line-height:1.2">上海泰瑞 · 自制（内部生产计划） ↗</a>
       <span id="supTip" style="font-size:12px;color:var(--muted)"></span>
       <div style="flex-basis:100%;font-size:12px;color:var(--muted)">👆 点按钮直接打开该供应商月拉动页 → 页面右上角「···」转发给供应商（免密码）｜长按按钮可复制链接</div>
-    </div>
-
-    <div class="no-print" style="padding:10px 14px;margin:12px 0;display:flex;align-items:center;gap:10px;flex-wrap:wrap;background:#fff;border:1px solid #ececef;border-radius:12px">
-      <span style="font-weight:600;font-size:13px">🖨 打印整月计划</span>
-      <button onclick="window.print()" style="background:#e82127;color:#fff;border:none;border-radius:8px;padding:8px 18px;font-size:13px;font-weight:700;cursor:pointer">存 PDF / 打印（横版，含全部日期）</button>
-      <span style="font-size:12px;color:var(--muted)">弹出窗口里选「另存为 PDF」即可；表格已设为 A3 横版自动缩小，右侧「月合计/达成率」不会再被裁掉</span>
     </div>
 
     <div class="month-picker" id="monthPicker"></div>
@@ -766,7 +737,7 @@
 <script>
 // ===== 月拉动计划数据块（白猫脚本自动更新区域） =====
 const PULL_DATA = {
-  updatedAt: "2026-11-27 18:02",
+  updatedAt: "2026-12-11 18:45",
   year: 2026,
   rows: [
     {
@@ -1795,7 +1766,7 @@ const PULL_DATA = {
     },
     {
       part: "ROXMCE-主驾驶下延伸板毛毡-65x8x1 510000000000013594",
-      project: "ROX MCE",
+      project: "ROXMCE",
       proj: "凯华",
       status: "live",
       makeType: "外协",
@@ -1811,7 +1782,7 @@ const PULL_DATA = {
     },
     {
       part: "ROXMCE-副驾驶下延伸板毛毡-15200206AA 510000000000013006",
-      project: "ROX MCE",
+      project: "ROXMCE",
       proj: "凯华",
       status: "live",
       makeType: "待定",
@@ -1891,8 +1862,8 @@ const PULL_DATA = {
       actual: {}
     },
     {
-      part: "VF5-左侧3M胶-1 BEX37122430AA",
-      project: "VFe32",
+      part: "VF5-左侧3M胶-1 BEX37122430AA 510000000000017441",
+      project: "VF5",
       proj: "凯华",
       status: "live",
       makeType: "外协",
@@ -1905,7 +1876,7 @@ const PULL_DATA = {
     },
     {
       part: "VF5-左侧3M胶-2 BEX37122440AA",
-      project: "VFe32",
+      project: "VF5",
       proj: "凯华",
       status: "live",
       makeType: "外协",
@@ -1930,8 +1901,8 @@ const PULL_DATA = {
       actual: {}
     },
     {
-      part: "VF5-右侧3M胶-1 BEX37122431AA",
-      project: "VFe32",
+      part: "VF5-右侧3M胶-1 BEX37122431AA 510000000000017444",
+      project: "VF5",
       proj: "凯华",
       status: "live",
       makeType: "外协",
@@ -1943,8 +1914,8 @@ const PULL_DATA = {
       actual: {}
     },
     {
-      part: "VF5-右侧3M胶-2 BEX37122441AA",
-      project: "VFe32",
+      part: "VF5-右侧3M胶-2 BEX37122441AA 510000000000017445",
+      project: "VF5",
       proj: "凯华",
       status: "live",
       makeType: "外协",
@@ -1980,496 +1951,6 @@ const PULL_DATA = {
       actual: {
         12: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
       }
-    },
-    {
-      part: "VFe32 3M胶2 55mm*5mm黑色胶1.1mm（3M5952） 510000000000010738",
-      project: "VFe32",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "常州顺拓",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "VFe32 3M胶2 86mm*5mm黑色胶1.1mm（3M5952） 510000000000010737",
-      project: "VFe32",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "常州顺拓",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "VFe32 三角板3M胶缓冲垫-左 20*20*3 510000000000011058",
-      project: "VFe32",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "常州顺拓",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "VFe32 棉毡 BIN20000967（单车4件） 510000000000011032",
-      project: "VFe32",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "宁波互盛",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "VFe32 毛毡 BIN73031004AA（单车2件） 510000000000011033",
-      project: "VFe32",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "宁波互盛",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒泡棉1(12268515-2) 510000000000016964",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒泡棉2(12268515-3) 510000000000016965",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒泡棉3(12268515-4) 510000000000016966",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒泡棉4(12268515-8) 510000000000016970",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒堵盖泡棉(12591755-2) 510000000000016972",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒堵盖泡棉(12426494-2) 510000000000016974",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒右侧堵盖泡棉(12426495-2) 510000000000016973",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒泡棉5(12268515-10) 510000000000017022",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒蘑菇塔扣(12268515-5) 510000000000016967",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ZH5EM前舱储物盒蘑菇塔扣(12268515-7) 510000000000016967",
-      project: "ZH5EM",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "SHD密封板毛毡(12478375-1) 510000000000017025",
-      project: "SHD",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "BS5PR 泡棉-定位销 12444755-03（单车6件·未税0.042·成本0.068·🔴亏损 −61.9%）",
-      project: "BS5PR",
-      proj: "上海海泰",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 仪表板左下隔音板吸音棉 510000000000011626",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 仪表板右下隔音板吸音棉 510000000000011627",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 副仪表板左下护板吸音棉 510000000000011628",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 副仪表板左前护板吸音棉 510000000000011630",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 副仪表板右前护板吸音棉 510000000000011631",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 副仪表板左前护板-毛毡 510000000000011632",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 杂物箱吸音棉 510000000000011687",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 下护罩吸能块 510000000000011688",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 仪表板上本体吸音棉 510000000000011690",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "EHEA 副仪表板右下护板吸音棉 510000000000011629",
-      project: "EHEA",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ROX左侧端盖板吸音棉 15200958AA 510000000000016422",
-      project: "ROX MY26",
-      proj: "浙江凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ROX右侧端盖板吸音棉 15200961AA 510000000000016423",
-      project: "ROX MY26",
-      proj: "浙江凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ROX MCE-下骨架毛毡1 (22x22x1mm)（单车3件） 510000000000012985",
-      project: "ROX MCE",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "宁波互盛",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ROX MCE-下骨架毛毡2（单车4件） 510000000000012986",
-      project: "ROX MCE",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "宁波互盛",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "ROX MCE-上骨架毛毡（单车2件） 510000000000012987",
-      project: "ROX MCE",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "宁波互盛",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "吸音棉 403032281AA-2",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "吸音棉 403032282AA-2",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "吸音棉 403034543AA-3",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "吸音棉 403037026AA-3",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "吸音棉 403037030AA-3",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "吸音棉 403032278AA-2",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "毛毡 403032278AA-3",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "吸音棉 403032287AA-2",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "毛毡 403032287AA-3",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "毛毡 403032289AA-4 (单车3件)",
-      project: "T12T",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "S56_X3_C上吸音棉1 510000000000012724",
-      project: "S56",
-      proj: "浙江凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "S56_X3_C上吸音棉2 510000000000012725",
-      project: "S56",
-      proj: "浙江凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "S56_X3_B下吸音棉（0不生产） 510000000000012723",
-      project: "S56",
-      proj: "浙江凯华",
-      status: "wait",
-      makeType: "自制",
-      supplier: "上海泰瑞",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "CX835-右A吸音棉-RAA3-02534-AAW-04 510000000000012934",
-      project: "CX835",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "CX835-右风管吸音棉-RAA3-02534-AAW_06 510000000000013277",
-      project: "CX835",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "CX835-左A吸音棉-RAA3-02535-AAW-04 510000000000012928",
-      project: "CX835",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
-    },
-    {
-      part: "CX835-左风管吸音棉-RAA3-02535-AAW_06 510000000000013276",
-      project: "CX835",
-      proj: "凯华",
-      status: "wait",
-      makeType: "外协",
-      supplier: "待定",
-      daily: {},
-      actual: {}
     }
   ]
 };
@@ -3020,7 +2501,6 @@ function renderBoard() {
     const partsRows = (p.parts || []).map(pt => `<tr>
       <td>${pt.name}${pt.canceled ? '<span style="color:var(--red);font-weight:800;margin-left:6px">改款取消</span>' : ''}${pt.makeType ? (pt.makeType === '自制' ? '<span class="tag tag-make">自制</span>' : '<span class="tag tag-out">外协</span>') : ''}${pt.supplier ? `<span class="tag tag-supplier" style="color:${pt.supplier === '上海泰瑞' ? '#1e6fd9' : '#8b5cf6'}">${pt.supplier}</span>` : ''}</td>
       <td style="color:var(--muted);font-size:11px">${pt.code || ''}</td>
-      <td style="color:var(--muted);font-size:11px">${pt.pn || '—'}</td>
       <td style="color:var(--muted);font-size:11px">${pt.priceTax != null ? '含税 ¥' + pt.priceTax.toFixed(2) : '待报价'}</td>
       <td style="color:var(--muted);font-size:11px">${pt.cost != null ? '¥' + pt.cost.toFixed(4) : '—'}</td>
       <td>${pt.pulled ? '<span class="status st-green" style="font-weight:700">🟢 已拉动</span>' : '<span class="status st-yellow" style="font-weight:700">🟡 未拉动</span>'}</td>
@@ -3048,7 +2528,7 @@ function renderBoard() {
       ${(p.bomFiles||[]).map((b,i)=>`<div style="margin:14px 0 4px"><button onclick="openBom('${p.name}',${i})" style="background:#e8f0fe;color:#1e6fd9;border:none;border-radius:8px;padding:7px 16px;font-size:13px;font-weight:600;cursor:pointer;margin-right:8px">📎 ${b.title}</button></div>`).join('')}
       ${partsRows ? `<h4 style="margin-top:14px">🧩 零件清单（${nP}个）</h4>
       <table class="sub-table">
-        <tr><th>零件名称</th><th>物料编码</th><th>品号</th><th>含税价</th><th>成本(未税)</th><th>状态</th></tr>
+        <tr><th>零件名称</th><th>物料编码</th><th>含税价</th><th>成本(未税)</th><th>状态</th></tr>
         ${partsRows}
       </table>` : ''}
       ${tlRows ? `<h4 style="margin-top:14px">📅 时间线</h4>
@@ -3110,7 +2590,12 @@ function renderPull() {
   const srcRows = pullTypeFilter === 'make' ? PULL_DATA.rows.filter(r => r.makeType === '自制')
     : pullTypeFilter === 'out' ? PULL_DATA.rows.filter(r => r.makeType === '外协')
     : PULL_DATA.rows;
-  // 全部项目/零件都列出，没有拉动计划的量按 0 显示（Zane 2026-11-24 要求）
+  const hasAnyData = srcRows.some(r => r.daily[currentMonth]);
+
+  if (!hasAnyData) {
+    wrap.innerHTML = `<div class="empty-note">📭 ${currentMonth}月${pullTypeFilter !== 'all' ? '该筛选条件下' : ''}暂无按天拉动数据 —— 待白猫接入订单信息后自动填充</div>`;
+    return;
+  }
 
   const planTotals = new Array(dim).fill(0);
   const actTotals = new Array(dim).fill(0);
@@ -3118,7 +2603,8 @@ function renderPull() {
   // —— 按项目分组 ——
   const projOrder = [], projOf = {};
   srcRows.forEach(r => {
-    const arr = (r.daily && r.daily[currentMonth]) || [];
+    const arr = r.daily[currentMonth];
+    if (!arr) return;
     const p = r.project || r.proj || '未分组';
     if (!projOf[p]) { projOf[p] = []; projOrder.push(p); }
     projOf[p].push(r);
@@ -3128,7 +2614,7 @@ function renderPull() {
   let nRows = 0, grandPlan = 0, grandAct = 0;
   projOrder.forEach(p => projOf[p].forEach(r => {
     nRows++;
-    const arr = (r.daily && r.daily[currentMonth]) || [], act = (r.actual && r.actual[currentMonth]) || [];
+    const arr = r.daily[currentMonth], act = r.actual[currentMonth] || [];
     for (let d = 0; d < dim; d++) { grandPlan += arr[d] || 0; grandAct += act[d] || 0; }
   }));
   const nProj = projOrder.length;
@@ -3136,11 +2622,43 @@ function renderPull() {
   const gRateTxt = grandPlan > 0 && grandAct > 0 ? grandRate + '%' : '—';
   const gRk = grandRate >= 100 ? 'rate-high' : grandRate >= 90 ? 'rate-mid' : 'rate-low';
   document.getElementById('pullStats').innerHTML =
-    `<div class="ps-card"><div class="ps-label">项目数</div><div class="ps-num">${nProj}</div><div class="ps-sub">${nRows} 个零件(未拉动记 0) · ${currentMonth}月按天拉动</div></div>` +
+    `<div class="ps-card"><div class="ps-label">在产项目</div><div class="ps-num">${nProj}</div><div class="ps-sub">${nRows} 个零件 · ${currentMonth}月按天拉动</div></div>` +
     `<div class="ps-card"><div class="ps-label">月计划总量</div><div class="ps-num">${grandPlan.toLocaleString()}</div><div class="ps-sub">件</div></div>` +
     `<div class="ps-card"><div class="ps-label">月实际总量</div><div class="ps-num">${grandAct.toLocaleString()}</div><div class="ps-sub">${grandAct > 0 ? '件' : '待对账'}</div></div>` +
     `<div class="ps-card ps-acc"><div class="ps-label">总达成率</div><div class="ps-num">${gRateTxt}</div><div class="ps-bar"><i class="${gRk}" style="width:${Math.min(grandRate, 100)}%"></i></div><div class="ps-sub">计划 vs 实际</div></div>` +
     `<div class="type-filter-bar"><span class="type-legend"><span class="legend-item lg-make"><span class="dot dot-make"></span>自制 · 本公司生产</span><span class="legend-item lg-out"><span class="dot dot-out"></span>外协 · 外协加工</span></span><span class="type-sep"></span><span class="type-filter"><button class="btn-all ${pullTypeFilter === 'all' ? 'active' : ''}" onclick="setPullFilter('all')">全部</button><button class="btn-make ${pullTypeFilter === 'make' ? 'active' : ''}" onclick="setPullFilter('make')">只看自制</button><button class="btn-out ${pullTypeFilter === 'out' ? 'active' : ''}" onclick="setPullFilter('out')">只看外协</button></span></div>`;
+
+  // —— 周计划条：客户只给周总量、未给日拆分时显示（daily 保持 0，不双算） ——
+  (function () {
+    var strip = document.getElementById('wkStrip');
+    if (!strip) {
+      strip = document.createElement('div');
+      strip.id = 'wkStrip';
+      wrap.parentNode.insertBefore(strip, wrap);
+    }
+    var list = [];
+    srcRows.forEach(function (r) { var w = r.wkPlan && r.wkPlan[currentMonth]; if (w) list.push([r, w]); });
+    if (!list.length) { strip.innerHTML = ''; strip.style.display = 'none'; return; }
+    var bySup = {}, totQ = 0, minS = 99, maxE = 0;
+    list.forEach(function (it) {
+      var r = it[0], w = it[1], k = r.supplier || '未定供应商';
+      bySup[k] = bySup[k] || { n: 0, q: 0 };
+      bySup[k].n++; bySup[k].q += w.qty;
+      totQ += w.qty; minS = Math.min(minS, w.start); maxE = Math.max(maxE, w.end);
+    });
+    var parts = Object.keys(bySup).map(function (k) {
+      return k + ' ' + bySup[k].n + ' 项 ' + bySup[k].q.toLocaleString() + ' 件';
+    }).join('　｜　');
+    strip.style.display = 'block';
+    strip.style.margin = '14px 0 6px';
+    strip.innerHTML =
+      '<div style="background:#f6f6f7;border-left:4px solid #e82127;border-radius:6px;padding:12px 16px;font-size:13px;line-height:1.9">' +
+      '<span style="display:inline-block;background:#e82127;color:#fff;border-radius:3px;padding:1px 8px;margin-right:10px;font-size:12px">周计划</span>' +
+      '<b>' + currentMonth + ' 月 ' + minS + '–' + maxE + ' 日：' + list.length + ' 项 / ' + totQ.toLocaleString() + ' 件</b>' +
+      '<div style="color:#5c5e62;margin-top:4px">' + parts + '</div>' +
+      '<div style="color:#b45309;margin-top:2px;font-size:12px">客户只给整周总量、未给日拆分 —— 日格留空，不拆平均数；到货日确认后再按日录入</div>' +
+      '</div>';
+  })();
 
   let html = '<table><thead><tr><th>项目</th><th>零件</th><th>状态</th><th>月计划</th><th>月实际</th><th>达成率</th>';
   const wk = ['日', '一', '二', '三', '四', '五', '六'];
@@ -3158,7 +2676,7 @@ function renderPull() {
     const pPlan = new Array(dim).fill(0), pAct = new Array(dim).fill(0);
     let pPlanSum = 0, pActSum = 0;
     rows.forEach(r => {
-      const arr = (r.daily && r.daily[currentMonth]) || [], act = (r.actual && r.actual[currentMonth]) || [];
+      const arr = r.daily[currentMonth], act = r.actual[currentMonth] || [];
       for (let d = 0; d < dim; d++) {
         pPlan[d] += arr[d] || 0; pAct[d] += act[d] || 0;
         pPlanSum += arr[d] || 0; pActSum += act[d] || 0;
@@ -3169,8 +2687,8 @@ function renderPull() {
     const pid = 'proj' + p.replace(/[^A-Za-z0-9]/g, '');
     const nMake = rows.filter(r => r.makeType === '自制').length;
     const nOut = rows.length - nMake;
-    html += `<tr class="proj-group-row" onclick="toggleProj(this, '${pid}')"><td class="part"><span class="proj-caret">▾</span> ${p} <span class="proj-count">${rows.length}件</span>${nMake ? `<span class="tag tag-make">自制${nMake}</span>` : ''}${nOut ? `<span class="tag tag-out">外协${nOut}</span>` : ''}</td><td class="proj">—</td><td></td>`;
-    html += `<td class="num">${pPlanSum.toLocaleString()}</td><td class="num">${pActSum > 0 ? pActSum.toLocaleString() : '0'}</td>`;
+    html += `<tr class="proj-group-row" onclick="toggleProj(this, '${pid}')"><td class="part"><span class="proj-caret">▸</span> ${p} <span class="proj-count">${rows.length}件</span>${nMake ? `<span class="tag tag-make">自制${nMake}</span>` : ''}${nOut ? `<span class="tag tag-out">外协${nOut}</span>` : ''}</td><td class="proj">—</td><td></td>`;
+    html += `<td class="num">${pPlanSum.toLocaleString()}</td><td class="num">${pActSum > 0 ? pActSum.toLocaleString() : '—'}</td>`;
     html += `<td class="rate ${rateClass(prate)}"><div class="rate-wrap"><div class="rate-bar ${rateClass(prate)}"><i style="width:${Math.min(prate, 100)}%"></i></div>${pPlanSum > 0 && pActSum > 0 ? prate + '%' : '—'}</div></td>`;
     for (let d = 0; d < dim; d++) {
       const dt = new Date(PULL_DATA.year, currentMonth - 1, d + 1);
@@ -3179,18 +2697,18 @@ function renderPull() {
       let cls = isToday ? 'today' : '';
       if (isWeekend && pPlan[d] === 0) cls += ' weekend';
       const miss = pAct[d] < pPlan[d];
-      html += `<td class="${cls.trim()}"><div class="cell-pair"><div class="plan ${pPlan[d] > 0 ? '' : 'z'}">${pPlan[d] > 0 ? pPlan[d].toLocaleString() : '0'}</div><div class="act ${pAct[d] > 0 ? (miss ? 'miss' : 'hit') : 'z'}">${pAct[d] > 0 ? pAct[d].toLocaleString() : '0'}</div></div></td>`;
+      html += `<td class="${cls.trim()}"><div class="cell-pair"><div class="plan ${pPlan[d] > 0 ? '' : 'z'}">${pPlan[d] > 0 ? pPlan[d].toLocaleString() : '—'}</div><div class="act ${pAct[d] > 0 ? (miss ? 'miss' : 'hit') : 'z'}">${pAct[d] > 0 ? pAct[d].toLocaleString() : '—'}</div></div></td>`;
     }
     html += '</tr>';
 
     rows.forEach(r => {
-      const arr = (r.daily && r.daily[currentMonth]) || [], act = (r.actual && r.actual[currentMonth]) || [];
+      const arr = r.daily[currentMonth], act = r.actual[currentMonth] || [];
       let planSum = 0, actSum = 0;
       for (let d = 0; d < dim; d++) { planSum += arr[d] || 0; actSum += act[d] || 0; }
       const rate = planSum > 0 ? Math.round((actSum / planSum) * 100) : 0;
       const pTag = r.makeType ? `<span class="tag ${r.makeType === '自制' ? 'tag-make' : 'tag-out'}">${r.makeType}</span>${r.supplier ? `<span class="tag tag-supplier" style="color:${r.supplier === '上海泰瑞' ? '#1e6fd9' : '#8b5cf6'}">${r.supplier}</span>` : ''}` : '';
-      html += `<tr class="proj-part ${pid}"><td class="proj"></td><td class="part">${r.part} ${pTag}</td><td>${statusMap[r.status] || '<span class="status st-wait">🔄 待定</span>'}</td>`;
-      html += `<td class="num">${planSum.toLocaleString()}</td><td class="num">${actSum > 0 ? actSum.toLocaleString() : '0'}</td><td class="rate ${rateClass(rate)}"><div class="rate-wrap"><div class="rate-bar ${rateClass(rate)}"><i style="width:${Math.min(rate, 100)}%"></i></div>${planSum > 0 && actSum > 0 ? rate + '%' : '—'}</div></td>`;
+      html += `<tr class="proj-part ${pid}" style="display:none"><td class="proj"></td><td class="part">${r.part} ${pTag}</td><td>${statusMap[r.status]}</td>`;
+      html += `<td class="num">${planSum.toLocaleString()}</td><td class="num">${actSum > 0 ? actSum.toLocaleString() : '—'}</td><td class="rate ${rateClass(rate)}"><div class="rate-wrap"><div class="rate-bar ${rateClass(rate)}"><i style="width:${Math.min(rate, 100)}%"></i></div>${planSum > 0 && actSum > 0 ? rate + '%' : '—'}</div></td>`;
       for (let d = 0; d < dim; d++) {
         const plan = arr[d] || 0, a = act[d] || 0;
         const dt = new Date(PULL_DATA.year, currentMonth - 1, d + 1);
@@ -3199,7 +2717,7 @@ function renderPull() {
         let cls = isToday ? 'today' : '';
         if (isWeekend && plan === 0) cls += ' weekend';
         const miss = a < plan;
-        html += `<td class="${cls.trim()}"><div class="cell-pair"><div class="plan ${plan > 0 ? '' : 'z'}">${plan > 0 ? plan.toLocaleString() : '0'}</div><div class="act ${a > 0 ? (miss ? 'miss' : 'hit') : 'z'}">${a > 0 ? a.toLocaleString() : '0'}</div></div></td>`;
+        html += `<td class="${cls.trim()}"><div class="cell-pair"><div class="plan ${plan > 0 ? '' : 'z'}">${plan > 0 ? plan.toLocaleString() : '—'}</div><div class="act ${a > 0 ? (miss ? 'miss' : 'hit') : 'z'}">${a > 0 ? a.toLocaleString() : '—'}</div></div></td>`;
       }
       html += '</tr>';
     });
@@ -3214,13 +2732,13 @@ function renderPull() {
     let cls = isToday ? 'today' : '';
     if (isWeekend && planTotals[d] === 0) cls += ' weekend';
     const miss = actTotals[d] < planTotals[d];
-    html += `<td class="${cls.trim()}"><div class="cell-pair"><div class="plan ${planTotals[d] > 0 ? '' : 'z'}">${planTotals[d] > 0 ? planTotals[d].toLocaleString() : '0'}</div><div class="act ${actTotals[d] > 0 ? (miss ? 'miss' : 'hit') : 'z'}">${actTotals[d] > 0 ? actTotals[d].toLocaleString() : '0'}</div></div></td>`;
+    html += `<td class="${cls.trim()}"><div class="cell-pair"><div class="plan ${planTotals[d] > 0 ? '' : 'z'}">${planTotals[d] > 0 ? planTotals[d].toLocaleString() : '—'}</div><div class="act ${actTotals[d] > 0 ? (miss ? 'miss' : 'hit') : 'z'}">${actTotals[d] > 0 ? actTotals[d].toLocaleString() : '—'}</div></div></td>`;
   }
   html += '</tr></tbody>';
   wrap.innerHTML = html;
 
   document.getElementById('totalPlanCell').textContent = grandPlan.toLocaleString();
-  document.getElementById('totalActCell').textContent = grandAct > 0 ? grandAct.toLocaleString() : '0';
+  document.getElementById('totalActCell').textContent = grandAct > 0 ? grandAct.toLocaleString() : '—';
   const totalRate = grandPlan > 0 ? Math.round((grandAct / grandPlan) * 100) : 0;
   document.getElementById('totalRateCell').innerHTML = `<span class="rate ${rateClass(totalRate)}">${grandPlan > 0 && grandAct > 0 ? totalRate + '%' : '—'}</span>`;
   document.getElementById('updatedLabelPull').textContent = `最后更新：${PULL_DATA.updatedAt} · ${PULL_DATA.year}年`;
@@ -3555,7 +3073,6 @@ function renderApqp() {
     const partsRows = (p.parts || []).map(pt => `<tr>
       <td>${pt.name}${pt.canceled ? '<span style="color:var(--red);font-weight:800;margin-left:6px">改款取消</span>' : ''}${pt.makeType ? (pt.makeType === '自制' ? '<span class="tag tag-make">自制</span>' : '<span class="tag tag-out">外协</span>') : ''}${pt.supplier ? `<span class="tag tag-supplier" style="color:${pt.supplier === '上海泰瑞' ? '#1e6fd9' : '#8b5cf6'}">${pt.supplier}</span>` : ''}</td>
       <td style="color:var(--muted);font-size:11px">${pt.code || ''}</td>
-      <td style="color:var(--muted);font-size:11px">${pt.pn || '—'}</td>
       <td style="color:var(--muted);font-size:11px">${pt.cost != null ? '¥' + pt.cost.toFixed(4) : '—'}</td>
       <td>${pt.pulled ? '<span class="status st-green" style="font-weight:700">🟢 已拉动</span>' : '<span class="status st-yellow" style="font-weight:700">🟡 未拉动</span>'}</td>
     </tr>`).join('');
@@ -3581,7 +3098,7 @@ function renderApqp() {
       </table>
       ${partsRows ? `<h4 style="margin-top:14px">🧩 零件清单（${(p.parts||[]).length}个）</h4>
       <table class="sub-table">
-        <tr><th>零件名称</th><th>物料编码</th><th>品号</th><th>成本(未税)</th><th>状态</th></tr>
+        <tr><th>零件名称</th><th>物料编码</th><th>成本(未税)</th><th>状态</th></tr>
         ${partsRows}
       </table>` : ''}
       <table class="sub-table" style="margin-top:14px">
