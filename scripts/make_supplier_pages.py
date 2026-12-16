@@ -65,10 +65,11 @@ BASE_MONTHS = ["6", "7", "8", "9"]      # 固定显示的基础月份(和看板�
 MONTH_NAMES = {"6": "6月", "7": "7月", "8": "8月", "9": "9月"}
 
 def months_for(rows):
-    """基础 6-9 月 + 该页数据里真有量的月份(自动把10月等加上, 没数据不会多出空月份)"""
-    extra = sorted({m for r in rows for m, arr in (r.get("daily") or {}).items()
-                    if any(arr) and m not in BASE_MONTHS}, key=int)
-    return BASE_MONTHS + extra
+    """基础 6-9 月(仅保留真有量的) + 该页数据里真有量的其它月份（跨年/换年月也自动适配）"""
+    have = {m for r in rows for m, arr in (r.get("daily") or {}).items() if any(arr)}
+    base = [m for m in BASE_MONTHS if m in have]
+    extra = sorted(have - set(BASE_MONTHS), key=int)
+    return base + extra
 
 def supplier_rows(supplier):
     return [r for r in orders["rows"] if r.get("supplier") == supplier and r.get("makeType") == "外协"]
