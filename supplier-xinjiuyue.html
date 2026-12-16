@@ -60,7 +60,7 @@
 <div class="wrap">
   <div class="head">
     <h1>📋 月拉动计划 · <span>新久玥</span></h1>
-    <div class="meta">臻畅/泰瑞 · 销售四部 &nbsp;|&nbsp; 数据更新：2026-12-03</div>
+    <div class="meta">臻畅/泰瑞 · 销售四部 &nbsp;|&nbsp; 数据更新：2026-12-16</div>
   </div>
   <div class="month-bar" id="monthBar"></div>
   <div class="no-print" style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px">
@@ -82,11 +82,12 @@
     </div>
     <div style="margin-top:12px;padding-top:10px;border-top:1px dashed #f0d9a8">
       <div style="font-size:13px;font-weight:700;color:#b45309;margin-bottom:6px">📎 签收单上传</div>
-      <div style="font-size:12px;color:#8a8f98;margin-bottom:8px">选好本周签收单（照片可多张 / PDF）→ 手机端点「📤 发送到微信/邮箱」直接发我们；电脑端点「⬇️ 下载」后拖进微信。也可直接发到 <b>xufeng_cao@zhenchang.group</b>（邮件可带附件）。照片会自动压缩，不影响看清。</div>
+      <div style="font-size:12px;color:#8a8f98;margin-bottom:8px">选好本周签收单（照片可多张 / PDF）→ 点「📧 发邮件给臻畅」，会直接打开邮件编辑界面：<b>收件人 xufeng_cao@zhenchang.group 已填好，签收单已作为附件带上</b>，点发送即可。手机端也可点「📱 分享到微信」。照片会自动压缩，不影响看清。</div>
       <input id="podFiles" type="file" accept="image/*,application/pdf" multiple onchange="onPodPick(event)" style="font-size:12px">
       <div id="podList" style="font-size:12px;color:#334155;margin-top:6px;line-height:1.7"></div>
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:8px">
-        <button onclick="sharePod()" style="background:#16a34a;color:#fff;border:none;border-radius:8px;padding:8px 16px;font-size:13px;font-weight:700;cursor:pointer">📤 发送到微信/邮箱</button>
+        <button onclick="mailPod()" style="background:#16a34a;color:#fff;border:none;border-radius:8px;padding:8px 16px;font-size:13px;font-weight:700;cursor:pointer">📧 发邮件给臻畅（已带附件）</button>
+        <button onclick="sharePod()" style="background:#fff;color:#334155;border:1px solid #d6dae0;border-radius:8px;padding:8px 16px;font-size:13px;cursor:pointer">📱 分享到微信</button>
         <button onclick="downloadPod()" style="background:#fff;color:#334155;border:1px solid #d6dae0;border-radius:8px;padding:8px 16px;font-size:13px;cursor:pointer">⬇️ 下载签收单</button>
         <button onclick="copyMail()" style="background:#fff;color:#334155;border:1px solid #d6dae0;border-radius:8px;padding:8px 16px;font-size:13px;cursor:pointer">📧 复制我们的邮箱</button>
         <span id="podState" style="font-size:12px;color:#8a8f98"></span>
@@ -431,6 +432,58 @@ function renderPod() {
   POD.forEach(x => { kb += (x.blob.size || 0); });
   document.getElementById('podList').innerHTML = POD.map((x, i) => (i + 1) + '. ' + x.name + '（' + Math.round((x.blob.size || 0) / 1024) + 'KB）').join('<br>');
   document.getElementById('podState').textContent = '已选 ' + POD.length + ' 个文件，合计 ' + Math.round(kb / 1024) + 'KB';
+}
+function b64u8(s) {
+  const bytes = new TextEncoder().encode(s);
+  let bin = '';
+  for (let i = 0; i < bytes.length; i++) bin += String.fromCharCode(bytes[i]);
+  return btoa(bin);
+}
+function wrap76(s) { return s.replace(/(.{76})/g, '$1\r\n'); }
+function blobToB64(blob) {
+  return new Promise(res => {
+    const fr = new FileReader();
+    fr.onload = () => { const d = String(fr.result || ''); res(d.slice(d.indexOf(',') + 1)); };
+    fr.onerror = () => res('');
+    fr.readAsDataURL(blob);
+  });
+}
+// 点一下 → 生成 .eml 邮件文件(收件人/主题/正文/附件全填好) → 打开即进入邮件编辑界面
+function mailPod() {
+  const st = document.getElementById('podState');
+  if (!POD.length) { st.textContent = '请先选择签收单文件'; return; }
+  st.textContent = '正在生成邮件…';
+  (async function () {
+    const now = new Date();
+    const subj = '【签收单】' + SUPPLIER + ' ' + dstr(now) + ' 发货签收单（' + POD.length + ' 个文件）';
+    const body = '臻畅你好：' + NL + NL + SUPPLIER + ' 本周发货签收单见附件，共 ' + POD.length + ' 个文件。' + NL +
+      '发送时间：' + dstr(now) + ' ' + p2(now.getHours()) + ':' + p2(now.getMinutes()) + NL;
+    const B = '----=_zc_' + Math.random().toString(36).slice(2);
+    let eml = 'To: ' + RECEIVER_EMAIL + '\r\n' +
+      'Subject: =?UTF-8?B?' + b64u8(subj) + '?=\r\n' +
+      'MIME-Version: 1.0\r\n' +
+      'Content-Type: multipart/mixed; boundary="' + B + '"\r\n\r\n';
+    eml += '--' + B + '\r\nContent-Type: text/plain; charset=UTF-8\r\nContent-Transfer-Encoding: base64\r\n\r\n' +
+      wrap76(b64u8(body)) + '\r\n\r\n';
+    for (let i = 0; i < POD.length; i++) {
+      const x = POD[i];
+      const b64 = await blobToB64(x.blob);
+      if (!b64) continue;
+      const ct = x.blob.type || 'application/octet-stream';
+      const ext = (x.name.match(/\.[^.]+$/) || [''])[0];
+      const fn = 'receipt_' + (i + 1) + ext;   // 附件名用英文，避免个别邮件客户端乱码
+      eml += '--' + B + '\r\nContent-Type: ' + ct + '; name="' + fn + '"\r\n' +
+        'Content-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename="' + fn + '"\r\n\r\n' +
+        wrap76(b64) + '\r\n\r\n';
+    }
+    eml += '--' + B + '--\r\n';
+    const url = URL.createObjectURL(new Blob([eml], {type: 'message/rfc822'}));
+    const a = document.createElement('a');
+    a.href = url; a.download = '签收单_' + SUPPLIER + '_' + dstr(now) + '.eml';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
+    st.textContent = '邮件已生成（收件人/主题/签收单附件都填好了）→ 打开刚下载的 .eml 文件即进入邮件编辑界面，直接点发送。';
+  })();
 }
 function sharePod() {
   const st = document.getElementById('podState');
