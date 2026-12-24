@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>外协仓 · 结存上报（比亚迪济南线）</title>
+<style>
+  :root{--bg:#fff;--card:#f7f7f8;--line:#e3e5e8;--text:#171a20;--muted:#5c5e62;--red:#e82127;--green:#12a150;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;padding:16px;max-width:1000px;margin:0 auto}
+  h1{font-size:20px;font-weight:700;letter-spacing:-.3px}
+  .sub{color:var(--muted);font-size:12px;margin-top:4px}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:14px 0 6px}
+  .bar label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+  .bar select,.bar input{padding:7px 9px;border:1px solid var(--line);border-radius:7px;font-size:13px;background:#fff}
+  .note{background:var(--card);border-left:3px solid var(--red);padding:9px 11px;font-size:12px;color:#3c3e42;line-height:1.6;border-radius:4px;margin:10px 0 14px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{text-align:left;font-weight:600;color:var(--muted);border-bottom:1px solid var(--line);padding:7px 6px;white-space:nowrap}
+  td{padding:5px 6px;border-bottom:1px solid #f0f1f2;vertical-align:middle}
+  td.pn{font-size:11.5px;color:var(--muted);white-space:nowrap}
+  td.num input{width:92px;padding:5px 6px;border:1px solid var(--line);border-radius:6px;text-align:right;font-size:12.5px}
+  td.rm input{width:130px;padding:5px 6px;border:1px solid var(--line);border-radius:6px;font-size:12.5px}
+  .last{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+  .last b{color:var(--text)}
+  .foot{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0 8px}
+  button{background:var(--red);color:#fff;border:none;border-radius:8px;padding:10px 22px;font-size:14px;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.55;cursor:not-allowed}
+  .state{font-size:12.5px;color:var(--muted)}
+  .ok{color:var(--green);font-weight:600}
+  .tot{font-size:12.5px;color:var(--muted);margin-left:auto}
+  .tot b{color:var(--text)}
+  .empty{background:var(--card);border-radius:10px;padding:20px;text-align:center;color:var(--muted);font-size:13px;line-height:1.8}
+  @media (max-width:720px){body{padding:12px 10px}td.rm,th.rm{display:none}td.num input{width:74px}}
+</style>
+</head>
+<body>
+<h1>外协仓 · 结存上报</h1>
+<div class="sub">臻畅 · 比亚迪济南 VMI 专线 ｜ 每周一次，填「本次出货」和「期末结余」两项即可</div>
+
+<div class="bar">
+  <div><label>外协厂</label><select id="sup"></select></div>
+  <div><label>上报日期</label><input id="date" type="date"></div>
+</div>
+
+<div class="note">
+  口径：<b>本次出货</b> = 本周期内你方已发出的数量；<b>期末结余</b> = 填报时点外协仓实际剩余的成品数量。<br>
+  没动的零件两列可留空。填报即直接进臻畅系统，不用再发微信或邮件。
+</div>
+
+<div id="box"></div>
+
+<div class="foot" id="foot" style="display:none">
+  <button id="btn" onclick="submitStock()">提交结存</button>
+  <span class="state" id="state"></span>
+  <span class="tot" id="tot"></span>
+</div>
+
+<script>
+const EP = 'https://formsubmit.co/ajax/xufeng_cao@zhenchang.group';
+let SUPPLIERS = {};
+let LAST = {};
+
+function p2(n){return String(n).padStart(2,'0')}
+function dstr(d){return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())}
+function nfmt(n){return (n||0).toLocaleString('en-US')}
+async function loadJSON(u){ try{ const r=await fetch(u+'?t='+Date.now()); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
+
+function render(){
+  const sup=document.getElementById('sup').value;
+  const parts=SUPPLIERS[sup]||[];
+  const byKey={}; (LAST[sup]||[]).forEach(r=>byKey[r.part]=r);
+  document.getElementById('box').innerHTML =
+    '<table><thead><tr><th style="width:44%">零件</th><th>上次结余</th><th>本次出货</th><th>期末结余</th><th class="rm">备注</th></tr></thead><tbody id="tb">'+
+    parts.map((p,i)=>{
+      const l=byKey[p.part];
+      return '<tr data-i="'+i+'">'+
+        '<td>'+p.part+(p.mat?'<div class="pn">'+p.mat+'</div>':'')+'</td>'+
+        '<td class="last">'+(l?('<b>'+nfmt(l.balance)+'</b><div>'+l.date+'</div>'):'—')+'</td>'+
+        '<td class="num"><input class="q" type="number" min="0" placeholder="0"></td>'+
+        '<td class="num"><input class="b" type="number" min="0" placeholder="0"></td>'+
+        '<td class="rm"><input class="r" type="text" placeholder="可选"></td></tr>';
+    }).join('')+'</tbody></table>';
+  document.getElementById('foot').style.display='flex';
+  document.querySelectorAll('#box input').forEach(el=>el.addEventListener('input',sum));
+  sum();
+  const done=localStorage.getItem('bydwaihu_'+sup);
+  document.getElementById('state').innerHTML=done?('<span class="ok">✅ 上次已提交 '+done+'</span>'):'';
+}
+function sum(){
+  let q=0,b=0,cn=0;
+  document.querySelectorAll('#box .q').forEach(el=>{const v=parseInt(el.value||0,10);if(v>0)cn++;q+=v});
+  document.querySelectorAll('#box .b').forEach(el=>{b+=parseInt(el.value||0,10)});
+  document.getElementById('tot').innerHTML='本次出货 <b>'+nfmt(q)+'</b> 件 ｜ 期末结余 <b>'+nfmt(b)+'</b> 件'+(cn?' ｜ 动了 '+cn+' 个零件':'');
+}
+function collect(){
+  const sup=document.getElementById('sup').value;
+  const parts=SUPPLIERS[sup]||[];
+  const lines=[];let sq=0,sb=0;
+  document.querySelectorAll('#tb tr').forEach(tr=>{
+    const i=+tr.dataset.i;
+    const q=parseInt(tr.querySelector('.q').value||0,10);
+    const b=parseInt(tr.querySelector('.b').value||0,10);
+    const r=(tr.querySelector('.r').value||'').trim();
+    if(!q&&!b&&!r) return;
+    const p=parts[i]; sq+=q; sb+=b;
+    lines.push(p.part+'|'+(p.mat||'-')+'|出货='+q+'|结余='+b+(r?'|备注='+r:''));
+  });
+  return {sup,lines,sq,sb};
+}
+function submitStock(){
+  const d=collect();
+  const date=document.getElementById('date').value||dstr(new Date());
+  if(!d.lines.length){alert('还没有填任何数量');return}
+  const now=new Date();
+  const body='供应商：'+d.sup+'\n上报日期：'+date+'\n填报时间：'+dstr(now)+' '+p2(now.getHours())+':'+p2(now.getMinutes())+
+    '\n合计出货：'+d.sq+'\n合计结余：'+d.sb+'\n明细：\n'+d.lines.join('\n');
+  const subj='【BYD外协结存】'+d.sup+' '+date+' 结存上报';
+  const st=document.getElementById('state'), btn=document.getElementById('btn');
+  btn.disabled=true; st.textContent='提交中…';
+  fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({_subject:subj,_template:'box',_captcha:'false',内容:body})})
+  .then(r=>r.json()).then(j=>{
+    if(String(j.success)==='true'){
+      localStorage.setItem('bydwaihu_'+d.sup,date+' '+p2(now.getHours())+':'+p2(now.getMinutes()));
+      st.innerHTML='<span class="ok">✅ 已提交给臻畅，无需再发微信或邮件</span>';
+      alert('✅ 已提交，谢谢！');
+    } else throw new Error(j.message||'提交失败');
+  }).catch(e=>{st.textContent='提交失败：'+(e&&e.message||'网络错误')+'，请重试或联系臻畅'})
+  .finally(()=>{btn.disabled=false});
+}
+
+(async ()=>{
+  const [cfg, last] = await Promise.all([loadJSON('data/byd_suppliers.json'), loadJSON('data/byd_waihu.json')]);
+  SUPPLIERS = (cfg && cfg.suppliers) || {};
+  LAST = (last && last.suppliers) || {};
+  const s=document.getElementById('sup');
+  const names=Object.keys(SUPPLIERS);
+  document.getElementById('date').value=dstr(new Date());
+  if(!names.length){
+    document.getElementById('box').innerHTML='<div class="empty">外协厂名单还没配置（data/byd_suppliers.json）<br>名单配好后，这里会出现下拉框和零件清单。</div>';
+    document.getElementById('foot').style.display='none';
+    return;
+  }
+  s.innerHTML=names.map(k=>'<option value="'+k+'">'+k+'</option>').join('');
+  s.onchange=render;
+  render();
+})();
+</script>
+</body>
+</html>
