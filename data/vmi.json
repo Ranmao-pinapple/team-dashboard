@@ -34,8 +34,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -53,8 +55,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -72,8 +76,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -91,8 +97,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -110,8 +118,10 @@
      "inspect": 0.0,
      "qualified": 17.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -129,8 +139,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 2.0
+     "other": 2.0,
+     "transfer": 1.0
     },
     {
      "base": "shenshan",
@@ -148,8 +160,10 @@
      "inspect": 0.0,
      "qualified": 495.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -167,8 +181,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -186,8 +202,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -205,8 +223,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -224,8 +244,10 @@
      "inspect": 0.0,
      "qualified": 43.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -243,8 +265,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -262,8 +286,10 @@
      "inspect": 0.0,
      "qualified": 300.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -281,8 +307,10 @@
      "inspect": 0.0,
      "qualified": 1224.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 252.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -300,8 +328,10 @@
      "inspect": 2400.0,
      "qualified": 13800.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 20400.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -319,8 +349,10 @@
      "inspect": 0.0,
      "qualified": 1350.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2750.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -338,8 +370,10 @@
      "inspect": 0.0,
      "qualified": 1344.0,
      "ng": 0.0,
+     "ngRet": 7.0,
      "shipped": 2646.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -357,8 +391,10 @@
      "inspect": 0.0,
      "qualified": 1275.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2865.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -376,8 +412,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 1.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -395,8 +433,10 @@
      "inspect": 0.0,
      "qualified": 24.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -414,8 +454,10 @@
      "inspect": 0.0,
      "qualified": 11.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -433,8 +475,10 @@
      "inspect": 0.0,
      "qualified": 102.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -452,8 +496,10 @@
      "inspect": 0.0,
      "qualified": 1980.0,
      "ng": 0.0,
+     "ngRet": 1.0,
      "shipped": 749.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 1.0
     },
     {
      "base": "shenshan",
@@ -471,8 +517,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 2.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -490,8 +538,10 @@
      "inspect": 0.0,
      "qualified": 38.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -509,8 +559,10 @@
      "inspect": 0.0,
      "qualified": 450.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 750.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -528,8 +580,10 @@
      "inspect": 0.0,
      "qualified": 450.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 750.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -547,8 +601,10 @@
      "inspect": 0.0,
      "qualified": 100.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 50.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -566,8 +622,10 @@
      "inspect": 0.0,
      "qualified": 80.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 80.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -585,8 +643,10 @@
      "inspect": 0.0,
      "qualified": 11.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -604,8 +664,10 @@
      "inspect": 0.0,
      "qualified": 21.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 150.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -623,8 +685,10 @@
      "inspect": 0.0,
      "qualified": 30.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 168.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -642,8 +706,10 @@
      "inspect": 0.0,
      "qualified": 360.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 720.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -661,8 +727,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 711.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -680,8 +748,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -699,8 +769,10 @@
      "inspect": 0.0,
      "qualified": 459.0,
      "ng": 0.0,
+     "ngRet": 91.0,
      "shipped": 750.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 91.0
     },
     {
      "base": "shenshan",
@@ -718,8 +790,10 @@
      "inspect": 0.0,
      "qualified": 5100.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8850.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -737,8 +811,10 @@
      "inspect": 0.0,
      "qualified": 2100.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 5000.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -756,8 +832,10 @@
      "inspect": 0.0,
      "qualified": 210.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 190.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 230.0
     },
     {
      "base": "shenshan",
@@ -775,8 +853,10 @@
      "inspect": 0.0,
      "qualified": 17280.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 58800.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -794,8 +874,10 @@
      "inspect": 0.0,
      "qualified": 4700.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 10400.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -813,8 +895,10 @@
      "inspect": 0.0,
      "qualified": 418.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 142.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -832,8 +916,10 @@
      "inspect": 0.0,
      "qualified": 497.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 801.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -851,8 +937,10 @@
      "inspect": 0.0,
      "qualified": 26.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 90.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -870,8 +958,10 @@
      "inspect": 0.0,
      "qualified": 54.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 91.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -889,8 +979,10 @@
      "inspect": 0.0,
      "qualified": 37.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 83.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -908,8 +1000,10 @@
      "inspect": 0.0,
      "qualified": 49.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 88.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -927,8 +1021,10 @@
      "inspect": 0.0,
      "qualified": 23.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 92.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -946,8 +1042,10 @@
      "inspect": 0.0,
      "qualified": 60.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 90.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -965,8 +1063,10 @@
      "inspect": 0.0,
      "qualified": 53.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 92.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -984,8 +1084,10 @@
      "inspect": 0.0,
      "qualified": 59.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 92.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -1003,8 +1105,10 @@
      "inspect": 0.0,
      "qualified": 56.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 92.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -1022,8 +1126,10 @@
      "inspect": 0.0,
      "qualified": 49.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 92.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -1041,8 +1147,10 @@
      "inspect": 0.0,
      "qualified": 52.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 92.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 1.0
     },
     {
      "base": "shenshan",
@@ -1060,8 +1168,10 @@
      "inspect": 0.0,
      "qualified": 2311.0,
      "ng": 1.0,
+     "ngRet": 5.0,
      "shipped": 3508.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 1.0
     },
     {
      "base": "shenshan",
@@ -1079,8 +1189,10 @@
      "inspect": 0.0,
      "qualified": 49.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 92.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -1098,8 +1210,10 @@
      "inspect": 0.0,
      "qualified": 52.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 92.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 2.0
     },
     {
      "base": "shenshan",
@@ -1117,8 +1231,10 @@
      "inspect": 0.0,
      "qualified": 91.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 91.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -1136,8 +1252,10 @@
      "inspect": 0.0,
      "qualified": 280.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1960.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -1155,8 +1273,10 @@
      "inspect": 0.0,
      "qualified": 73.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "shenshan",
@@ -1174,8 +1294,10 @@
      "inspect": 0.0,
      "qualified": 36.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     }
    ]
   },
@@ -1211,8 +1333,10 @@
      "inspect": 0.0,
      "qualified": 179.0,
      "ng": 0.0,
+     "ngRet": 310.0,
      "shipped": 275.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 70.0
     },
     {
      "base": "changsha",
@@ -1230,8 +1354,10 @@
      "inspect": 0.0,
      "qualified": 198.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1485.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1249,8 +1375,10 @@
      "inspect": 0.0,
      "qualified": 1808.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8484.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1268,8 +1396,10 @@
      "inspect": 0.0,
      "qualified": 1161.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 4137.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1287,8 +1417,10 @@
      "inspect": 0.0,
      "qualified": 450.0,
      "ng": 0.0,
+     "ngRet": 7.0,
      "shipped": 2522.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 7.0
     },
     {
      "base": "changsha",
@@ -1306,8 +1438,10 @@
      "inspect": 0.0,
      "qualified": 514.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1890.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1325,8 +1459,10 @@
      "inspect": 0.0,
      "qualified": 319.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 175.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1344,8 +1480,10 @@
      "inspect": 0.0,
      "qualified": 166.0,
      "ng": 0.0,
+     "ngRet": 1.0,
      "shipped": 1500.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 1.0
     },
     {
      "base": "changsha",
@@ -1363,8 +1501,10 @@
      "inspect": 0.0,
      "qualified": 60.0,
      "ng": 0.0,
+     "ngRet": 3.0,
      "shipped": 1500.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 3.0
     },
     {
      "base": "changsha",
@@ -1382,8 +1522,10 @@
      "inspect": 0.0,
      "qualified": 286.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1500.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1401,8 +1543,10 @@
      "inspect": 0.0,
      "qualified": 1297.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 9456.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1420,8 +1564,10 @@
      "inspect": 0.0,
      "qualified": 942.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 7788.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1439,8 +1585,10 @@
      "inspect": 0.0,
      "qualified": 390.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 160.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1458,8 +1606,10 @@
      "inspect": 0.0,
      "qualified": 468.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1477,8 +1627,10 @@
      "inspect": 0.0,
      "qualified": 383.0,
      "ng": 0.0,
+     "ngRet": 1.0,
      "shipped": 585.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 1.0
     },
     {
      "base": "changsha",
@@ -1496,8 +1648,10 @@
      "inspect": 0.0,
      "qualified": 296.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1515,8 +1669,10 @@
      "inspect": 0.0,
      "qualified": 401.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1534,8 +1690,10 @@
      "inspect": 0.0,
      "qualified": 313.0,
      "ng": 0.0,
+     "ngRet": 6.0,
      "shipped": 2015.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 6.0
     },
     {
      "base": "changsha",
@@ -1553,8 +1711,10 @@
      "inspect": 0.0,
      "qualified": 347.0,
      "ng": 0.0,
+     "ngRet": 1.0,
      "shipped": 4730.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 1.0
     },
     {
      "base": "changsha",
@@ -1572,8 +1732,10 @@
      "inspect": 0.0,
      "qualified": 161.0,
      "ng": 0.0,
+     "ngRet": 40.0,
      "shipped": 2015.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1591,8 +1753,10 @@
      "inspect": 0.0,
      "qualified": 60.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 300.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1610,8 +1774,10 @@
      "inspect": 0.0,
      "qualified": 20.0,
      "ng": 0.0,
+     "ngRet": 240.0,
      "shipped": 820.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1629,8 +1795,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 162.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 162.0
     },
     {
      "base": "changsha",
@@ -1648,8 +1816,10 @@
      "inspect": 0.0,
      "qualified": 1495.0,
      "ng": 0.0,
+     "ngRet": 10.0,
      "shipped": 59136.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 10.0
     },
     {
      "base": "changsha",
@@ -1667,8 +1837,10 @@
      "inspect": 0.0,
      "qualified": 1785.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 59136.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1686,8 +1858,10 @@
      "inspect": 0.0,
      "qualified": 763.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1705,8 +1879,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 15.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1724,8 +1900,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 2.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1743,8 +1921,10 @@
      "inspect": 0.0,
      "qualified": 196.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1762,8 +1942,10 @@
      "inspect": 0.0,
      "qualified": 197.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1781,8 +1963,10 @@
      "inspect": 0.0,
      "qualified": 150.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changsha",
@@ -1800,8 +1984,10 @@
      "inspect": 0.0,
      "qualified": 13480.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 27725.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     }
    ]
   },
@@ -1837,8 +2023,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -1856,8 +2044,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -1875,8 +2065,10 @@
      "inspect": 0.0,
      "qualified": 570.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 660.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -1894,8 +2086,10 @@
      "inspect": 0.0,
      "qualified": 257.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 330.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -1913,8 +2107,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -1932,8 +2128,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -1951,8 +2149,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -1970,8 +2170,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -1989,8 +2191,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2008,8 +2212,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2027,8 +2233,10 @@
      "inspect": 0.0,
      "qualified": 1416.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 5670.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2046,8 +2254,10 @@
      "inspect": 0.0,
      "qualified": 1558.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 5616.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2065,8 +2275,10 @@
      "inspect": 0.0,
      "qualified": 1828.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 5720.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2084,8 +2296,10 @@
      "inspect": 0.0,
      "qualified": 1650.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 5598.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2103,8 +2317,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2122,8 +2338,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2141,8 +2359,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2160,8 +2380,10 @@
      "inspect": 0.0,
      "qualified": 2656.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 35644.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2179,8 +2401,10 @@
      "inspect": 0.0,
      "qualified": 2992.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 38478.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2198,8 +2422,10 @@
      "inspect": 0.0,
      "qualified": 2520.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 36960.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2217,8 +2443,10 @@
      "inspect": 0.0,
      "qualified": 488.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 6925.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2236,8 +2464,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 6800.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2255,8 +2485,10 @@
      "inspect": 0.0,
      "qualified": 428.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2274,8 +2506,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 912.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2293,8 +2527,10 @@
      "inspect": 0.0,
      "qualified": 124.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 380.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2312,8 +2548,10 @@
      "inspect": 0.0,
      "qualified": 2240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 198.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2331,8 +2569,10 @@
      "inspect": 0.0,
      "qualified": 1477.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 245.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2350,8 +2590,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 2304.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2369,8 +2611,10 @@
      "inspect": 0.0,
      "qualified": 960.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 480.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2388,8 +2632,10 @@
      "inspect": 0.0,
      "qualified": 241.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2407,8 +2653,10 @@
      "inspect": 0.0,
      "qualified": 133.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2426,8 +2674,10 @@
      "inspect": 0.0,
      "qualified": 4165.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2445,8 +2695,10 @@
      "inspect": 0.0,
      "qualified": 5176.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2464,8 +2716,10 @@
      "inspect": 0.0,
      "qualified": 4775.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2483,8 +2737,10 @@
      "inspect": 0.0,
      "qualified": 4592.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2502,8 +2758,10 @@
      "inspect": 0.0,
      "qualified": 1011.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "hefei",
@@ -2521,8 +2779,10 @@
      "inspect": 0.0,
      "qualified": 248.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 500.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     }
    ]
   },
@@ -2559,8 +2819,10 @@
      "inspect": 0.0,
      "qualified": 720.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1320.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2578,8 +2840,10 @@
      "inspect": 0.0,
      "qualified": 370.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1120.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2597,8 +2861,10 @@
      "inspect": 0.0,
      "qualified": 1764.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 13860.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2616,8 +2882,10 @@
      "inspect": 0.0,
      "qualified": 100.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 199.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2635,8 +2903,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 300.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2654,8 +2924,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2673,8 +2945,10 @@
      "inspect": 0.0,
      "qualified": 341.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2692,8 +2966,10 @@
      "inspect": 0.0,
      "qualified": 519.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2288.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2711,8 +2987,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2730,8 +3008,10 @@
      "inspect": 0.0,
      "qualified": 200.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2749,8 +3029,10 @@
      "inspect": 0.0,
      "qualified": 300.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2597.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2768,8 +3050,10 @@
      "inspect": 0.0,
      "qualified": 440.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1900.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2787,8 +3071,10 @@
      "inspect": 0.0,
      "qualified": 90.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 131.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2806,8 +3092,10 @@
      "inspect": 0.0,
      "qualified": 262.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1480.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2825,8 +3113,10 @@
      "inspect": 0.0,
      "qualified": 260.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1300.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2844,8 +3134,10 @@
      "inspect": 0.0,
      "qualified": 394.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1344.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2863,8 +3155,10 @@
      "inspect": 0.0,
      "qualified": 40.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 240.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2882,8 +3176,10 @@
      "inspect": 0.0,
      "qualified": 360.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1260.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2901,8 +3197,10 @@
      "inspect": 0.0,
      "qualified": 280.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2920,8 +3218,10 @@
      "inspect": 0.0,
      "qualified": 200.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1100.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2939,8 +3239,10 @@
      "inspect": 0.0,
      "qualified": 260.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1040.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2958,8 +3260,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1217.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2977,8 +3281,10 @@
      "inspect": 0.0,
      "qualified": 125.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 386.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -2996,8 +3302,10 @@
      "inspect": 0.0,
      "qualified": 233.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 319.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3015,8 +3323,10 @@
      "inspect": 0.0,
      "qualified": 82.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 339.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3034,8 +3344,10 @@
      "inspect": 0.0,
      "qualified": 325.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 260.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3053,8 +3365,10 @@
      "inspect": 0.0,
      "qualified": 315.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2155.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3072,8 +3386,10 @@
      "inspect": 0.0,
      "qualified": 294.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3091,8 +3407,10 @@
      "inspect": 0.0,
      "qualified": 71.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 399.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3110,8 +3428,10 @@
      "inspect": 0.0,
      "qualified": 300.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 360.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3129,8 +3449,10 @@
      "inspect": 0.0,
      "qualified": 350.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2100.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3148,8 +3470,10 @@
      "inspect": 0.0,
      "qualified": 26.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 708.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3167,8 +3491,10 @@
      "inspect": 0.0,
      "qualified": 306.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1938.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3186,8 +3512,10 @@
      "inspect": 0.0,
      "qualified": 500.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3205,8 +3533,10 @@
      "inspect": 0.0,
      "qualified": 300.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3224,8 +3554,10 @@
      "inspect": 0.0,
      "qualified": 280.0,
      "ng": 0.0,
+     "ngRet": 20.0,
      "shipped": 600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3243,8 +3575,10 @@
      "inspect": 0.0,
      "qualified": 570.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3400.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3262,8 +3596,10 @@
      "inspect": 0.0,
      "qualified": 556.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3354.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3281,8 +3617,10 @@
      "inspect": 0.0,
      "qualified": 399.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3300,8 +3638,10 @@
      "inspect": 0.0,
      "qualified": 543.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1657.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3319,8 +3659,10 @@
      "inspect": 0.0,
      "qualified": 1.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 451.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3338,8 +3680,10 @@
      "inspect": 0.0,
      "qualified": 215.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 960.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3357,8 +3701,10 @@
      "inspect": 0.0,
      "qualified": 478.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3360.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3376,8 +3722,10 @@
      "inspect": 0.0,
      "qualified": 4.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3395,8 +3743,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 449.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3414,8 +3764,10 @@
      "inspect": 0.0,
      "qualified": 830.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3120.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3433,8 +3785,10 @@
      "inspect": 0.0,
      "qualified": 800.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 640.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3452,8 +3806,10 @@
      "inspect": 0.0,
      "qualified": 420.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 480.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3471,8 +3827,10 @@
      "inspect": 0.0,
      "qualified": 1021.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 700.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3490,8 +3848,10 @@
      "inspect": 0.0,
      "qualified": 486.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 648.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3509,8 +3869,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 720.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3528,8 +3890,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 19500.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3547,8 +3911,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 21100.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3566,8 +3932,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 20900.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3585,8 +3953,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 20650.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "zhengzhou",
@@ -3604,8 +3974,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8300.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     }
    ]
   },
@@ -3640,8 +4012,10 @@
      "inspect": 0.0,
      "qualified": 1831.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 9248.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3659,8 +4033,10 @@
      "inspect": 0.0,
      "qualified": 4535.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3678,8 +4054,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 26168.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3697,8 +4075,10 @@
      "inspect": 0.0,
      "qualified": 3597.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 563.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3716,8 +4096,10 @@
      "inspect": 0.0,
      "qualified": 2142.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 318.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3735,8 +4117,10 @@
      "inspect": 0.0,
      "qualified": 4733.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1650.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3754,8 +4138,10 @@
      "inspect": 0.0,
      "qualified": 3732.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 400.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3773,8 +4159,10 @@
      "inspect": 0.0,
      "qualified": 2410.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2561.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3792,8 +4180,10 @@
      "inspect": 0.0,
      "qualified": 3455.0,
      "ng": 0.0,
+     "ngRet": 1324.0,
      "shipped": 31228.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3811,8 +4201,10 @@
      "inspect": 0.0,
      "qualified": 6270.0,
      "ng": 0.0,
+     "ngRet": 572.0,
      "shipped": 29314.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3830,8 +4222,10 @@
      "inspect": 0.0,
      "qualified": 147.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 119.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3849,8 +4243,10 @@
      "inspect": 0.0,
      "qualified": 88.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 360.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3868,8 +4264,10 @@
      "inspect": 0.0,
      "qualified": 239.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 401.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3887,8 +4285,10 @@
      "inspect": 0.0,
      "qualified": 84.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 420.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3906,8 +4306,10 @@
      "inspect": 0.0,
      "qualified": 58.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 430.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3925,8 +4327,10 @@
      "inspect": 0.0,
      "qualified": 52.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 400.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "jinan",
@@ -3944,8 +4348,10 @@
      "inspect": 0.0,
      "qualified": 227.0,
      "ng": 0.0,
+     "ngRet": 20.0,
      "shipped": 136.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     }
    ]
   },
@@ -3981,8 +4387,10 @@
      "inspect": 0.0,
      "qualified": 2496.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3936.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4000,8 +4408,10 @@
      "inspect": 0.0,
      "qualified": 2772.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 6480.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4019,8 +4429,10 @@
      "inspect": 0.0,
      "qualified": 360.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 4320.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4038,8 +4450,10 @@
      "inspect": 0.0,
      "qualified": 200.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 4450.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4057,8 +4471,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4076,8 +4492,10 @@
      "inspect": 0.0,
      "qualified": 223.0,
      "ng": 0.0,
+     "ngRet": 3.0,
      "shipped": 1374.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4095,8 +4513,10 @@
      "inspect": 0.0,
      "qualified": 288.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1344.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4114,8 +4534,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4133,8 +4555,10 @@
      "inspect": 0.0,
      "qualified": 360.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1618.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4152,8 +4576,10 @@
      "inspect": 0.0,
      "qualified": 400.0,
      "ng": 0.0,
+     "ngRet": 5.0,
      "shipped": 1755.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4171,8 +4597,10 @@
      "inspect": 0.0,
      "qualified": 50.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 113.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4190,8 +4618,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3540.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4209,8 +4639,10 @@
      "inspect": 0.0,
      "qualified": 200.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3550.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4228,8 +4660,10 @@
      "inspect": 0.0,
      "qualified": 150.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 139.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4247,8 +4681,10 @@
      "inspect": 0.0,
      "qualified": 150.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 243.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4266,8 +4702,10 @@
      "inspect": 0.0,
      "qualified": 1050.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 198.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4285,8 +4723,10 @@
      "inspect": 0.0,
      "qualified": 1000.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 247.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4304,8 +4744,10 @@
      "inspect": 0.0,
      "qualified": 138.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 90.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4323,8 +4765,10 @@
      "inspect": 0.0,
      "qualified": 950.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 260.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4342,8 +4786,10 @@
      "inspect": 0.0,
      "qualified": 871.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 250.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4361,8 +4807,10 @@
      "inspect": 0.0,
      "qualified": 867.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 250.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4380,8 +4828,10 @@
      "inspect": 0.0,
      "qualified": 2652.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 24480.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4399,8 +4849,10 @@
      "inspect": 0.0,
      "qualified": 720.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 12240.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4418,8 +4870,10 @@
      "inspect": 0.0,
      "qualified": 400.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4437,8 +4891,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4456,8 +4912,10 @@
      "inspect": 0.0,
      "qualified": 200.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1800.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4475,8 +4933,10 @@
      "inspect": 0.0,
      "qualified": 70.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3360.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4494,8 +4954,10 @@
      "inspect": 1000.0,
      "qualified": 1600.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3600.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4513,8 +4975,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1800.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4532,8 +4996,10 @@
      "inspect": 0.0,
      "qualified": 1200.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 10080.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4551,8 +5017,10 @@
      "inspect": 0.0,
      "qualified": 990.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 7380.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4570,8 +5038,10 @@
      "inspect": 0.0,
      "qualified": 416.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 6942.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4589,8 +5059,10 @@
      "inspect": 0.0,
      "qualified": 720.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 7380.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4608,8 +5080,10 @@
      "inspect": 0.0,
      "qualified": 120.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1560.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4627,8 +5101,10 @@
      "inspect": 0.0,
      "qualified": 100.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1550.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4646,8 +5122,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3360.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4665,8 +5143,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8040.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4684,8 +5164,10 @@
      "inspect": 0.0,
      "qualified": 600.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 7938.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4703,8 +5185,10 @@
      "inspect": 0.0,
      "qualified": 1600.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8800.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4722,8 +5206,10 @@
      "inspect": 0.0,
      "qualified": 240.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8080.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4741,8 +5227,10 @@
      "inspect": 0.0,
      "qualified": 1120.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8160.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4760,8 +5248,10 @@
      "inspect": 0.0,
      "qualified": 480.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 16240.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4779,8 +5269,10 @@
      "inspect": 480.0,
      "qualified": 480.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 16560.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4798,8 +5290,10 @@
      "inspect": 0.0,
      "qualified": 720.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 16320.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4817,8 +5311,10 @@
      "inspect": 0.0,
      "qualified": 300.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8100.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4836,8 +5332,10 @@
      "inspect": 0.0,
      "qualified": 150.0,
      "ng": 0.0,
+     "ngRet": 50.0,
      "shipped": 8050.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4855,8 +5353,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4874,8 +5374,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4893,8 +5395,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4912,8 +5416,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4931,8 +5437,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4950,8 +5458,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4969,8 +5479,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -4988,8 +5500,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -5007,8 +5521,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -5026,8 +5542,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "changzhou",
@@ -5045,8 +5563,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 100.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     }
    ]
   },
@@ -5083,8 +5603,10 @@
      "inspect": 0.0,
      "qualified": 311.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1500.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5102,8 +5624,10 @@
      "inspect": 0.0,
      "qualified": 1040.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 10200.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5121,8 +5645,10 @@
      "inspect": 0.0,
      "qualified": 1296.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 7632.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5140,8 +5666,10 @@
      "inspect": 0.0,
      "qualified": 3150.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 6604.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5159,8 +5687,10 @@
      "inspect": 0.0,
      "qualified": 1080.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 8940.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5178,8 +5708,10 @@
      "inspect": 0.0,
      "qualified": 504.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 18576.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5197,8 +5729,10 @@
      "inspect": 0.0,
      "qualified": 13.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 977.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5216,8 +5750,10 @@
      "inspect": 0.0,
      "qualified": 360.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 704.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5235,8 +5771,10 @@
      "inspect": 0.0,
      "qualified": 1100.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 10200.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5254,8 +5792,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 244.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5273,8 +5813,10 @@
      "inspect": 0.0,
      "qualified": 1680.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 11174.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5292,8 +5834,10 @@
      "inspect": 640.0,
      "qualified": 160.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 9066.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5311,8 +5855,10 @@
      "inspect": 0.0,
      "qualified": 360.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1743.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5330,8 +5876,10 @@
      "inspect": 0.0,
      "qualified": 490.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1010.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5349,8 +5897,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 989.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5368,8 +5918,10 @@
      "inspect": 0.0,
      "qualified": 480.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3270.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5387,8 +5939,10 @@
      "inspect": 0.0,
      "qualified": 372.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5406,8 +5960,10 @@
      "inspect": 0.0,
      "qualified": 50.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1306.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5425,8 +5981,10 @@
      "inspect": 0.0,
      "qualified": 720.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 7920.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5444,8 +6002,10 @@
      "inspect": 0.0,
      "qualified": 209.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1610.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5463,8 +6023,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5482,8 +6044,10 @@
      "inspect": 0.0,
      "qualified": 363.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1090.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5501,8 +6065,10 @@
      "inspect": 0.0,
      "qualified": 32.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 1294.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5520,8 +6086,10 @@
      "inspect": 0.0,
      "qualified": 382.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "xian",
@@ -5539,8 +6107,10 @@
      "inspect": 0.0,
      "qualified": 17.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 440.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     }
    ]
   },
@@ -5576,8 +6146,10 @@
      "inspect": 0.0,
      "qualified": 2003.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 12250.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5595,8 +6167,10 @@
      "inspect": 0.0,
      "qualified": 2155.0,
      "ng": 1.0,
+     "ngRet": 0.0,
      "shipped": 22636.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5614,8 +6188,10 @@
      "inspect": 0.0,
      "qualified": 2128.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 12340.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5633,8 +6209,10 @@
      "inspect": 0.0,
      "qualified": 378.0,
      "ng": 1.0,
+     "ngRet": 0.0,
      "shipped": 5914.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5652,8 +6230,10 @@
      "inspect": 0.0,
      "qualified": 40.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 177.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5671,8 +6251,10 @@
      "inspect": 0.0,
      "qualified": 480.0,
      "ng": 0.0,
+     "ngRet": 250.0,
      "shipped": 177.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5690,8 +6272,10 @@
      "inspect": 0.0,
      "qualified": 1101.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 5986.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5709,8 +6293,10 @@
      "inspect": 0.0,
      "qualified": 1313.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 6253.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5728,8 +6314,10 @@
      "inspect": 0.0,
      "qualified": 1333.0,
      "ng": 50.0,
+     "ngRet": 24.0,
      "shipped": 6278.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5747,8 +6335,10 @@
      "inspect": 0.0,
      "qualified": 0.0,
      "ng": 0.0,
+     "ngRet": 483.0,
      "shipped": 0.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5766,8 +6356,10 @@
      "inspect": 0.0,
      "qualified": 853.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3520.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5785,8 +6377,10 @@
      "inspect": 0.0,
      "qualified": 830.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 4087.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5804,8 +6398,10 @@
      "inspect": 0.0,
      "qualified": 1955.0,
      "ng": 0.0,
+     "ngRet": 64.0,
      "shipped": 5001.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5823,8 +6419,10 @@
      "inspect": 0.0,
      "qualified": 1484.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 2914.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     },
     {
      "base": "fuzhou",
@@ -5842,8 +6440,10 @@
      "inspect": 0.0,
      "qualified": 1875.0,
      "ng": 0.0,
+     "ngRet": 0.0,
      "shipped": 3432.0,
-     "other": 0.0
+     "other": 0.0,
+     "transfer": 0.0
     }
    ]
   }
@@ -5865,8 +6465,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -5884,8 +6486,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -5903,8 +6507,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -5922,8 +6528,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -5941,8 +6549,10 @@
    "inspect": 0.0,
    "qualified": 17.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -5960,8 +6570,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 2.0
+   "other": 2.0,
+   "transfer": 1.0
   },
   {
    "base": "shenshan",
@@ -5979,8 +6591,10 @@
    "inspect": 0.0,
    "qualified": 495.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -5998,8 +6612,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6017,8 +6633,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6036,8 +6654,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6055,8 +6675,10 @@
    "inspect": 0.0,
    "qualified": 43.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6074,8 +6696,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6093,8 +6717,10 @@
    "inspect": 0.0,
    "qualified": 300.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6112,8 +6738,10 @@
    "inspect": 0.0,
    "qualified": 1224.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 252.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6131,8 +6759,10 @@
    "inspect": 2400.0,
    "qualified": 13800.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 20400.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6150,8 +6780,10 @@
    "inspect": 0.0,
    "qualified": 1350.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2750.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6169,8 +6801,10 @@
    "inspect": 0.0,
    "qualified": 1344.0,
    "ng": 0.0,
+   "ngRet": 7.0,
    "shipped": 2646.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6188,8 +6822,10 @@
    "inspect": 0.0,
    "qualified": 1275.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2865.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6207,8 +6843,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 1.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6226,8 +6864,10 @@
    "inspect": 0.0,
    "qualified": 24.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6245,8 +6885,10 @@
    "inspect": 0.0,
    "qualified": 11.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6264,8 +6906,10 @@
    "inspect": 0.0,
    "qualified": 102.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6283,8 +6927,10 @@
    "inspect": 0.0,
    "qualified": 1980.0,
    "ng": 0.0,
+   "ngRet": 1.0,
    "shipped": 749.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 1.0
   },
   {
    "base": "shenshan",
@@ -6302,8 +6948,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 2.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6321,8 +6969,10 @@
    "inspect": 0.0,
    "qualified": 38.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6340,8 +6990,10 @@
    "inspect": 0.0,
    "qualified": 450.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 750.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6359,8 +7011,10 @@
    "inspect": 0.0,
    "qualified": 450.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 750.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6378,8 +7032,10 @@
    "inspect": 0.0,
    "qualified": 100.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 50.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6397,8 +7053,10 @@
    "inspect": 0.0,
    "qualified": 80.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 80.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6416,8 +7074,10 @@
    "inspect": 0.0,
    "qualified": 11.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6435,8 +7095,10 @@
    "inspect": 0.0,
    "qualified": 21.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 150.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6454,8 +7116,10 @@
    "inspect": 0.0,
    "qualified": 30.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 168.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6473,8 +7137,10 @@
    "inspect": 0.0,
    "qualified": 360.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 720.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6492,8 +7158,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 711.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6511,8 +7179,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6530,8 +7200,10 @@
    "inspect": 0.0,
    "qualified": 459.0,
    "ng": 0.0,
+   "ngRet": 91.0,
    "shipped": 750.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 91.0
   },
   {
    "base": "shenshan",
@@ -6549,8 +7221,10 @@
    "inspect": 0.0,
    "qualified": 5100.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8850.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6568,8 +7242,10 @@
    "inspect": 0.0,
    "qualified": 2100.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 5000.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6587,8 +7263,10 @@
    "inspect": 0.0,
    "qualified": 210.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 190.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 230.0
   },
   {
    "base": "shenshan",
@@ -6606,8 +7284,10 @@
    "inspect": 0.0,
    "qualified": 17280.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 58800.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6625,8 +7305,10 @@
    "inspect": 0.0,
    "qualified": 4700.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 10400.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6644,8 +7326,10 @@
    "inspect": 0.0,
    "qualified": 418.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 142.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6663,8 +7347,10 @@
    "inspect": 0.0,
    "qualified": 497.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 801.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6682,8 +7368,10 @@
    "inspect": 0.0,
    "qualified": 26.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 90.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6701,8 +7389,10 @@
    "inspect": 0.0,
    "qualified": 54.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 91.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6720,8 +7410,10 @@
    "inspect": 0.0,
    "qualified": 37.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 83.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6739,8 +7431,10 @@
    "inspect": 0.0,
    "qualified": 49.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 88.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6758,8 +7452,10 @@
    "inspect": 0.0,
    "qualified": 23.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 92.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6777,8 +7473,10 @@
    "inspect": 0.0,
    "qualified": 60.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 90.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6796,8 +7494,10 @@
    "inspect": 0.0,
    "qualified": 53.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 92.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6815,8 +7515,10 @@
    "inspect": 0.0,
    "qualified": 59.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 92.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6834,8 +7536,10 @@
    "inspect": 0.0,
    "qualified": 56.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 92.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6853,8 +7557,10 @@
    "inspect": 0.0,
    "qualified": 49.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 92.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6872,8 +7578,10 @@
    "inspect": 0.0,
    "qualified": 52.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 92.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 1.0
   },
   {
    "base": "shenshan",
@@ -6891,8 +7599,10 @@
    "inspect": 0.0,
    "qualified": 2311.0,
    "ng": 1.0,
+   "ngRet": 5.0,
    "shipped": 3508.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 1.0
   },
   {
    "base": "shenshan",
@@ -6910,8 +7620,10 @@
    "inspect": 0.0,
    "qualified": 49.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 92.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6929,8 +7641,10 @@
    "inspect": 0.0,
    "qualified": 52.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 92.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 2.0
   },
   {
    "base": "shenshan",
@@ -6948,8 +7662,10 @@
    "inspect": 0.0,
    "qualified": 91.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 91.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6967,8 +7683,10 @@
    "inspect": 0.0,
    "qualified": 280.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1960.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -6986,8 +7704,10 @@
    "inspect": 0.0,
    "qualified": 73.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "shenshan",
@@ -7005,8 +7725,10 @@
    "inspect": 0.0,
    "qualified": 36.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7024,8 +7746,10 @@
    "inspect": 0.0,
    "qualified": 179.0,
    "ng": 0.0,
+   "ngRet": 310.0,
    "shipped": 275.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 70.0
   },
   {
    "base": "changsha",
@@ -7043,8 +7767,10 @@
    "inspect": 0.0,
    "qualified": 198.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1485.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7062,8 +7788,10 @@
    "inspect": 0.0,
    "qualified": 1808.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8484.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7081,8 +7809,10 @@
    "inspect": 0.0,
    "qualified": 1161.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 4137.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7100,8 +7830,10 @@
    "inspect": 0.0,
    "qualified": 450.0,
    "ng": 0.0,
+   "ngRet": 7.0,
    "shipped": 2522.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 7.0
   },
   {
    "base": "changsha",
@@ -7119,8 +7851,10 @@
    "inspect": 0.0,
    "qualified": 514.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1890.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7138,8 +7872,10 @@
    "inspect": 0.0,
    "qualified": 319.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 175.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7157,8 +7893,10 @@
    "inspect": 0.0,
    "qualified": 166.0,
    "ng": 0.0,
+   "ngRet": 1.0,
    "shipped": 1500.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 1.0
   },
   {
    "base": "changsha",
@@ -7176,8 +7914,10 @@
    "inspect": 0.0,
    "qualified": 60.0,
    "ng": 0.0,
+   "ngRet": 3.0,
    "shipped": 1500.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 3.0
   },
   {
    "base": "changsha",
@@ -7195,8 +7935,10 @@
    "inspect": 0.0,
    "qualified": 286.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1500.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7214,8 +7956,10 @@
    "inspect": 0.0,
    "qualified": 1297.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 9456.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7233,8 +7977,10 @@
    "inspect": 0.0,
    "qualified": 942.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 7788.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7252,8 +7998,10 @@
    "inspect": 0.0,
    "qualified": 390.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 160.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7271,8 +8019,10 @@
    "inspect": 0.0,
    "qualified": 468.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7290,8 +8040,10 @@
    "inspect": 0.0,
    "qualified": 383.0,
    "ng": 0.0,
+   "ngRet": 1.0,
    "shipped": 585.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 1.0
   },
   {
    "base": "changsha",
@@ -7309,8 +8061,10 @@
    "inspect": 0.0,
    "qualified": 296.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7328,8 +8082,10 @@
    "inspect": 0.0,
    "qualified": 401.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7347,8 +8103,10 @@
    "inspect": 0.0,
    "qualified": 313.0,
    "ng": 0.0,
+   "ngRet": 6.0,
    "shipped": 2015.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 6.0
   },
   {
    "base": "changsha",
@@ -7366,8 +8124,10 @@
    "inspect": 0.0,
    "qualified": 347.0,
    "ng": 0.0,
+   "ngRet": 1.0,
    "shipped": 4730.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 1.0
   },
   {
    "base": "changsha",
@@ -7385,8 +8145,10 @@
    "inspect": 0.0,
    "qualified": 161.0,
    "ng": 0.0,
+   "ngRet": 40.0,
    "shipped": 2015.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7404,8 +8166,10 @@
    "inspect": 0.0,
    "qualified": 60.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 300.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7423,8 +8187,10 @@
    "inspect": 0.0,
    "qualified": 20.0,
    "ng": 0.0,
+   "ngRet": 240.0,
    "shipped": 820.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7442,8 +8208,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 162.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 162.0
   },
   {
    "base": "changsha",
@@ -7461,8 +8229,10 @@
    "inspect": 0.0,
    "qualified": 1495.0,
    "ng": 0.0,
+   "ngRet": 10.0,
    "shipped": 59136.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 10.0
   },
   {
    "base": "changsha",
@@ -7480,8 +8250,10 @@
    "inspect": 0.0,
    "qualified": 1785.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 59136.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7499,8 +8271,10 @@
    "inspect": 0.0,
    "qualified": 763.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7518,8 +8292,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 15.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7537,8 +8313,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 2.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7556,8 +8334,10 @@
    "inspect": 0.0,
    "qualified": 196.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7575,8 +8355,10 @@
    "inspect": 0.0,
    "qualified": 197.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7594,8 +8376,10 @@
    "inspect": 0.0,
    "qualified": 150.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changsha",
@@ -7613,8 +8397,10 @@
    "inspect": 0.0,
    "qualified": 13480.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 27725.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7632,8 +8418,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7651,8 +8439,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7670,8 +8460,10 @@
    "inspect": 0.0,
    "qualified": 570.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 660.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7689,8 +8481,10 @@
    "inspect": 0.0,
    "qualified": 257.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 330.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7708,8 +8502,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7727,8 +8523,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7746,8 +8544,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7765,8 +8565,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7784,8 +8586,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7803,8 +8607,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7822,8 +8628,10 @@
    "inspect": 0.0,
    "qualified": 1416.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 5670.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7841,8 +8649,10 @@
    "inspect": 0.0,
    "qualified": 1558.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 5616.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7860,8 +8670,10 @@
    "inspect": 0.0,
    "qualified": 1828.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 5720.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7879,8 +8691,10 @@
    "inspect": 0.0,
    "qualified": 1650.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 5598.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7898,8 +8712,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7917,8 +8733,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7936,8 +8754,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7955,8 +8775,10 @@
    "inspect": 0.0,
    "qualified": 2656.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 35644.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7974,8 +8796,10 @@
    "inspect": 0.0,
    "qualified": 2992.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 38478.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -7993,8 +8817,10 @@
    "inspect": 0.0,
    "qualified": 2520.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 36960.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8012,8 +8838,10 @@
    "inspect": 0.0,
    "qualified": 488.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 6925.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8031,8 +8859,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 6800.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8050,8 +8880,10 @@
    "inspect": 0.0,
    "qualified": 428.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8069,8 +8901,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 912.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8088,8 +8922,10 @@
    "inspect": 0.0,
    "qualified": 124.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 380.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8107,8 +8943,10 @@
    "inspect": 0.0,
    "qualified": 2240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 198.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8126,8 +8964,10 @@
    "inspect": 0.0,
    "qualified": 1477.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 245.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8145,8 +8985,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 2304.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8164,8 +9006,10 @@
    "inspect": 0.0,
    "qualified": 960.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 480.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8183,8 +9027,10 @@
    "inspect": 0.0,
    "qualified": 241.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8202,8 +9048,10 @@
    "inspect": 0.0,
    "qualified": 133.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8221,8 +9069,10 @@
    "inspect": 0.0,
    "qualified": 4165.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8240,8 +9090,10 @@
    "inspect": 0.0,
    "qualified": 5176.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8259,8 +9111,10 @@
    "inspect": 0.0,
    "qualified": 4775.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8278,8 +9132,10 @@
    "inspect": 0.0,
    "qualified": 4592.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8297,8 +9153,10 @@
    "inspect": 0.0,
    "qualified": 1011.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "hefei",
@@ -8316,8 +9174,10 @@
    "inspect": 0.0,
    "qualified": 248.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 500.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8335,8 +9195,10 @@
    "inspect": 0.0,
    "qualified": 720.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1320.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8354,8 +9216,10 @@
    "inspect": 0.0,
    "qualified": 370.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1120.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8373,8 +9237,10 @@
    "inspect": 0.0,
    "qualified": 1764.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 13860.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8392,8 +9258,10 @@
    "inspect": 0.0,
    "qualified": 100.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 199.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8411,8 +9279,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 300.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8430,8 +9300,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8449,8 +9321,10 @@
    "inspect": 0.0,
    "qualified": 341.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8468,8 +9342,10 @@
    "inspect": 0.0,
    "qualified": 519.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2288.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8487,8 +9363,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8506,8 +9384,10 @@
    "inspect": 0.0,
    "qualified": 200.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8525,8 +9405,10 @@
    "inspect": 0.0,
    "qualified": 300.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2597.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8544,8 +9426,10 @@
    "inspect": 0.0,
    "qualified": 440.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1900.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8563,8 +9447,10 @@
    "inspect": 0.0,
    "qualified": 90.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 131.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8582,8 +9468,10 @@
    "inspect": 0.0,
    "qualified": 262.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1480.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8601,8 +9489,10 @@
    "inspect": 0.0,
    "qualified": 260.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1300.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8620,8 +9510,10 @@
    "inspect": 0.0,
    "qualified": 394.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1344.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8639,8 +9531,10 @@
    "inspect": 0.0,
    "qualified": 40.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 240.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8658,8 +9552,10 @@
    "inspect": 0.0,
    "qualified": 360.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1260.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8677,8 +9573,10 @@
    "inspect": 0.0,
    "qualified": 280.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8696,8 +9594,10 @@
    "inspect": 0.0,
    "qualified": 200.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1100.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8715,8 +9615,10 @@
    "inspect": 0.0,
    "qualified": 260.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1040.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8734,8 +9636,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1217.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8753,8 +9657,10 @@
    "inspect": 0.0,
    "qualified": 125.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 386.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8772,8 +9678,10 @@
    "inspect": 0.0,
    "qualified": 233.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 319.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8791,8 +9699,10 @@
    "inspect": 0.0,
    "qualified": 82.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 339.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8810,8 +9720,10 @@
    "inspect": 0.0,
    "qualified": 325.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 260.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8829,8 +9741,10 @@
    "inspect": 0.0,
    "qualified": 315.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2155.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8848,8 +9762,10 @@
    "inspect": 0.0,
    "qualified": 294.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8867,8 +9783,10 @@
    "inspect": 0.0,
    "qualified": 71.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 399.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8886,8 +9804,10 @@
    "inspect": 0.0,
    "qualified": 300.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 360.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8905,8 +9825,10 @@
    "inspect": 0.0,
    "qualified": 350.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2100.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8924,8 +9846,10 @@
    "inspect": 0.0,
    "qualified": 26.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 708.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8943,8 +9867,10 @@
    "inspect": 0.0,
    "qualified": 306.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1938.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8962,8 +9888,10 @@
    "inspect": 0.0,
    "qualified": 500.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -8981,8 +9909,10 @@
    "inspect": 0.0,
    "qualified": 300.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9000,8 +9930,10 @@
    "inspect": 0.0,
    "qualified": 280.0,
    "ng": 0.0,
+   "ngRet": 20.0,
    "shipped": 600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9019,8 +9951,10 @@
    "inspect": 0.0,
    "qualified": 570.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3400.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9038,8 +9972,10 @@
    "inspect": 0.0,
    "qualified": 556.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3354.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9057,8 +9993,10 @@
    "inspect": 0.0,
    "qualified": 399.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9076,8 +10014,10 @@
    "inspect": 0.0,
    "qualified": 543.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1657.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9095,8 +10035,10 @@
    "inspect": 0.0,
    "qualified": 1.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 451.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9114,8 +10056,10 @@
    "inspect": 0.0,
    "qualified": 215.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 960.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9133,8 +10077,10 @@
    "inspect": 0.0,
    "qualified": 478.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3360.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9152,8 +10098,10 @@
    "inspect": 0.0,
    "qualified": 4.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9171,8 +10119,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 449.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9190,8 +10140,10 @@
    "inspect": 0.0,
    "qualified": 830.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3120.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9209,8 +10161,10 @@
    "inspect": 0.0,
    "qualified": 800.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 640.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9228,8 +10182,10 @@
    "inspect": 0.0,
    "qualified": 420.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 480.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9247,8 +10203,10 @@
    "inspect": 0.0,
    "qualified": 1021.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 700.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9266,8 +10224,10 @@
    "inspect": 0.0,
    "qualified": 486.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 648.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9285,8 +10245,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 720.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9304,8 +10266,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 19500.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9323,8 +10287,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 21100.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9342,8 +10308,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 20900.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9361,8 +10329,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 20650.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "zhengzhou",
@@ -9380,8 +10350,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8300.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9399,8 +10371,10 @@
    "inspect": 0.0,
    "qualified": 1831.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 9248.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9418,8 +10392,10 @@
    "inspect": 0.0,
    "qualified": 4535.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9437,8 +10413,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 26168.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9456,8 +10434,10 @@
    "inspect": 0.0,
    "qualified": 3597.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 563.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9475,8 +10455,10 @@
    "inspect": 0.0,
    "qualified": 2142.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 318.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9494,8 +10476,10 @@
    "inspect": 0.0,
    "qualified": 4733.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1650.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9513,8 +10497,10 @@
    "inspect": 0.0,
    "qualified": 3732.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 400.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9532,8 +10518,10 @@
    "inspect": 0.0,
    "qualified": 2410.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2561.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9551,8 +10539,10 @@
    "inspect": 0.0,
    "qualified": 3455.0,
    "ng": 0.0,
+   "ngRet": 1324.0,
    "shipped": 31228.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9570,8 +10560,10 @@
    "inspect": 0.0,
    "qualified": 6270.0,
    "ng": 0.0,
+   "ngRet": 572.0,
    "shipped": 29314.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9589,8 +10581,10 @@
    "inspect": 0.0,
    "qualified": 147.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 119.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9608,8 +10602,10 @@
    "inspect": 0.0,
    "qualified": 88.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 360.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9627,8 +10623,10 @@
    "inspect": 0.0,
    "qualified": 239.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 401.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9646,8 +10644,10 @@
    "inspect": 0.0,
    "qualified": 84.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 420.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9665,8 +10665,10 @@
    "inspect": 0.0,
    "qualified": 58.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 430.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9684,8 +10686,10 @@
    "inspect": 0.0,
    "qualified": 52.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 400.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "jinan",
@@ -9703,8 +10707,10 @@
    "inspect": 0.0,
    "qualified": 227.0,
    "ng": 0.0,
+   "ngRet": 20.0,
    "shipped": 136.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9722,8 +10728,10 @@
    "inspect": 0.0,
    "qualified": 2496.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3936.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9741,8 +10749,10 @@
    "inspect": 0.0,
    "qualified": 2772.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 6480.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9760,8 +10770,10 @@
    "inspect": 0.0,
    "qualified": 360.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 4320.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9779,8 +10791,10 @@
    "inspect": 0.0,
    "qualified": 200.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 4450.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9798,8 +10812,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9817,8 +10833,10 @@
    "inspect": 0.0,
    "qualified": 223.0,
    "ng": 0.0,
+   "ngRet": 3.0,
    "shipped": 1374.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9836,8 +10854,10 @@
    "inspect": 0.0,
    "qualified": 288.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1344.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9855,8 +10875,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9874,8 +10896,10 @@
    "inspect": 0.0,
    "qualified": 360.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1618.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9893,8 +10917,10 @@
    "inspect": 0.0,
    "qualified": 400.0,
    "ng": 0.0,
+   "ngRet": 5.0,
    "shipped": 1755.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9912,8 +10938,10 @@
    "inspect": 0.0,
    "qualified": 50.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 113.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9931,8 +10959,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3540.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9950,8 +10980,10 @@
    "inspect": 0.0,
    "qualified": 200.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3550.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9969,8 +11001,10 @@
    "inspect": 0.0,
    "qualified": 150.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 139.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -9988,8 +11022,10 @@
    "inspect": 0.0,
    "qualified": 150.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 243.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10007,8 +11043,10 @@
    "inspect": 0.0,
    "qualified": 1050.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 198.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10026,8 +11064,10 @@
    "inspect": 0.0,
    "qualified": 1000.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 247.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10045,8 +11085,10 @@
    "inspect": 0.0,
    "qualified": 138.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 90.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10064,8 +11106,10 @@
    "inspect": 0.0,
    "qualified": 950.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 260.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10083,8 +11127,10 @@
    "inspect": 0.0,
    "qualified": 871.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 250.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10102,8 +11148,10 @@
    "inspect": 0.0,
    "qualified": 867.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 250.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10121,8 +11169,10 @@
    "inspect": 0.0,
    "qualified": 2652.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 24480.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10140,8 +11190,10 @@
    "inspect": 0.0,
    "qualified": 720.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 12240.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10159,8 +11211,10 @@
    "inspect": 0.0,
    "qualified": 400.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10178,8 +11232,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10197,8 +11253,10 @@
    "inspect": 0.0,
    "qualified": 200.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1800.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10216,8 +11274,10 @@
    "inspect": 0.0,
    "qualified": 70.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3360.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10235,8 +11295,10 @@
    "inspect": 1000.0,
    "qualified": 1600.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3600.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10254,8 +11316,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1800.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10273,8 +11337,10 @@
    "inspect": 0.0,
    "qualified": 1200.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 10080.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10292,8 +11358,10 @@
    "inspect": 0.0,
    "qualified": 990.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 7380.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10311,8 +11379,10 @@
    "inspect": 0.0,
    "qualified": 416.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 6942.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10330,8 +11400,10 @@
    "inspect": 0.0,
    "qualified": 720.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 7380.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10349,8 +11421,10 @@
    "inspect": 0.0,
    "qualified": 120.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1560.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10368,8 +11442,10 @@
    "inspect": 0.0,
    "qualified": 100.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1550.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10387,8 +11463,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3360.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10406,8 +11484,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8040.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10425,8 +11505,10 @@
    "inspect": 0.0,
    "qualified": 600.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 7938.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10444,8 +11526,10 @@
    "inspect": 0.0,
    "qualified": 1600.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8800.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10463,8 +11547,10 @@
    "inspect": 0.0,
    "qualified": 240.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8080.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10482,8 +11568,10 @@
    "inspect": 0.0,
    "qualified": 1120.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8160.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10501,8 +11589,10 @@
    "inspect": 0.0,
    "qualified": 480.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 16240.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10520,8 +11610,10 @@
    "inspect": 480.0,
    "qualified": 480.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 16560.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10539,8 +11631,10 @@
    "inspect": 0.0,
    "qualified": 720.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 16320.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10558,8 +11652,10 @@
    "inspect": 0.0,
    "qualified": 300.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8100.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10577,8 +11673,10 @@
    "inspect": 0.0,
    "qualified": 150.0,
    "ng": 0.0,
+   "ngRet": 50.0,
    "shipped": 8050.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10596,8 +11694,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10615,8 +11715,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10634,8 +11736,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10653,8 +11757,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10672,8 +11778,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10691,8 +11799,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10710,8 +11820,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10729,8 +11841,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10748,8 +11862,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10767,8 +11883,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "changzhou",
@@ -10786,8 +11904,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 100.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10805,8 +11925,10 @@
    "inspect": 0.0,
    "qualified": 311.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1500.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10824,8 +11946,10 @@
    "inspect": 0.0,
    "qualified": 1040.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 10200.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10843,8 +11967,10 @@
    "inspect": 0.0,
    "qualified": 1296.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 7632.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10862,8 +11988,10 @@
    "inspect": 0.0,
    "qualified": 3150.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 6604.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10881,8 +12009,10 @@
    "inspect": 0.0,
    "qualified": 1080.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 8940.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10900,8 +12030,10 @@
    "inspect": 0.0,
    "qualified": 504.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 18576.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10919,8 +12051,10 @@
    "inspect": 0.0,
    "qualified": 13.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 977.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10938,8 +12072,10 @@
    "inspect": 0.0,
    "qualified": 360.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 704.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10957,8 +12093,10 @@
    "inspect": 0.0,
    "qualified": 1100.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 10200.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10976,8 +12114,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 244.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -10995,8 +12135,10 @@
    "inspect": 0.0,
    "qualified": 1680.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 11174.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11014,8 +12156,10 @@
    "inspect": 640.0,
    "qualified": 160.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 9066.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11033,8 +12177,10 @@
    "inspect": 0.0,
    "qualified": 360.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1743.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11052,8 +12198,10 @@
    "inspect": 0.0,
    "qualified": 490.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1010.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11071,8 +12219,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 989.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11090,8 +12240,10 @@
    "inspect": 0.0,
    "qualified": 480.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3270.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11109,8 +12261,10 @@
    "inspect": 0.0,
    "qualified": 372.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11128,8 +12282,10 @@
    "inspect": 0.0,
    "qualified": 50.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1306.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11147,8 +12303,10 @@
    "inspect": 0.0,
    "qualified": 720.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 7920.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11166,8 +12324,10 @@
    "inspect": 0.0,
    "qualified": 209.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1610.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11185,8 +12345,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11204,8 +12366,10 @@
    "inspect": 0.0,
    "qualified": 363.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1090.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11223,8 +12387,10 @@
    "inspect": 0.0,
    "qualified": 32.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 1294.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11242,8 +12408,10 @@
    "inspect": 0.0,
    "qualified": 382.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "xian",
@@ -11261,8 +12429,10 @@
    "inspect": 0.0,
    "qualified": 17.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 440.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11280,8 +12450,10 @@
    "inspect": 0.0,
    "qualified": 2003.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 12250.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11299,8 +12471,10 @@
    "inspect": 0.0,
    "qualified": 2155.0,
    "ng": 1.0,
+   "ngRet": 0.0,
    "shipped": 22636.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11318,8 +12492,10 @@
    "inspect": 0.0,
    "qualified": 2128.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 12340.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11337,8 +12513,10 @@
    "inspect": 0.0,
    "qualified": 378.0,
    "ng": 1.0,
+   "ngRet": 0.0,
    "shipped": 5914.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11356,8 +12534,10 @@
    "inspect": 0.0,
    "qualified": 40.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 177.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11375,8 +12555,10 @@
    "inspect": 0.0,
    "qualified": 480.0,
    "ng": 0.0,
+   "ngRet": 250.0,
    "shipped": 177.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11394,8 +12576,10 @@
    "inspect": 0.0,
    "qualified": 1101.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 5986.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11413,8 +12597,10 @@
    "inspect": 0.0,
    "qualified": 1313.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 6253.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11432,8 +12618,10 @@
    "inspect": 0.0,
    "qualified": 1333.0,
    "ng": 50.0,
+   "ngRet": 24.0,
    "shipped": 6278.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11451,8 +12639,10 @@
    "inspect": 0.0,
    "qualified": 0.0,
    "ng": 0.0,
+   "ngRet": 483.0,
    "shipped": 0.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11470,8 +12660,10 @@
    "inspect": 0.0,
    "qualified": 853.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3520.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11489,8 +12681,10 @@
    "inspect": 0.0,
    "qualified": 830.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 4087.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11508,8 +12702,10 @@
    "inspect": 0.0,
    "qualified": 1955.0,
    "ng": 0.0,
+   "ngRet": 64.0,
    "shipped": 5001.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11527,8 +12723,10 @@
    "inspect": 0.0,
    "qualified": 1484.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 2914.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   },
   {
    "base": "fuzhou",
@@ -11546,8 +12744,10 @@
    "inspect": 0.0,
    "qualified": 1875.0,
    "ng": 0.0,
+   "ngRet": 0.0,
    "shipped": 3432.0,
-   "other": 0.0
+   "other": 0.0,
+   "transfer": 0.0
   }
  ],
  "missingBases": []
