@@ -170,7 +170,7 @@ function route(){
 window.addEventListener('hashchange', route);
 
 function rowsOf(){
-  const src = CUR==='全部' ? PARTS : PARTS.filter(p=>p.base===CUR);
+  const src = CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR);
   const now=new Date(), day=now.getDate();
   return src.map(p=>{
     const per=day?(p.shipped||0)/day:0;
@@ -186,7 +186,7 @@ function render(){
   const day=new Date().getDate();
   // 基地汇总表
   document.querySelector('#baseTb tbody').innerHTML = BASES.map(b=>`<tr>
-      <td class="pn"><a href="#" onclick="setBase('${b.key}');location.hash='#vmi';return false;" style="color:#b91c1c">${b.name}</a></td>
+      <td class="pn"><a href="#" onclick="setBase('${b.name}');location.hash='#vmi';return false;" style="color:#b91c1c">${b.name}</a></td>
       <td>${(b.plants||[]).join(' / ')||'—'}</td>
       <td class="n">${b.count}</td><td class="n"><b>${nfmt(b.balance)}</b></td>
       <td class="n">${nfmt(b.inspect)}</td><td class="n">${nfmt(b.shipped)}</td>
@@ -199,7 +199,7 @@ function render(){
     `<span class="chip ${CUR===n?'on':''}" onclick="setBase('${n}')">${n} <b>${c}</b></span>`).join('');
 
   // VMI 表
-  const src = CUR==='全部' ? PARTS : PARTS.filter(p=>p.base===CUR);
+  const src = CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR);
   document.querySelector('#vmiTb tbody').innerHTML = src.map(p=>`<tr class="${(p.qualified||0)<=0?'zero':''}">
       <td>${p.baseName||''}</td><td>${p.plant||''}</td>
       <td class="pn">${p.pn}</td><td>${p.desc}</td>
