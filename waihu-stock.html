@@ -44,6 +44,8 @@
 <div class="bar">
   <div><label>供应商</label><select id="sup"></select></div>
   <div><label>上报日期</label><input id="date" type="date"></div>
+  <div><label>填报人（必填）</label><input id="by" type="text" placeholder="你的姓名"></div>
+  <div><label>手机/微信（选填）</label><input id="tel" type="text" placeholder="方便对账联系"></div>
 </div>
 
 <div class="note">
@@ -78,6 +80,9 @@ function initSup(){
   s.innerHTML=Object.keys(SUPPLIERS).map(k=>'<option value="'+k+'">'+k+'</option>').join('');
   s.onchange=render;
   document.getElementById('date').value=dstr(new Date());
+  { const _by=localStorage.getItem('waihu_by'), _tel=localStorage.getItem('waihu_tel');
+    if(_by) document.getElementById('by').value=_by;
+    if(_tel) document.getElementById('tel').value=_tel; }
 }
 function render(){
   const sup=document.getElementById('sup').value;
@@ -123,9 +128,12 @@ function collect(){
 function submitStock(){
   const d=collect();
   const date=document.getElementById('date').value||dstr(new Date());
+  const by=(document.getElementById('by').value||'').trim();
+  const tel=(document.getElementById('tel').value||'').trim();
+  if(!by){alert('请先填「填报人」姓名，方便对账');document.getElementById('by').focus();return}
   if(!d.lines.length){alert('还没有填任何数量');return}
   const now=new Date();
-  const body='供应商：'+d.sup+'\n上报日期：'+date+'\n填报时间：'+dstr(now)+' '+p2(now.getHours())+':'+p2(now.getMinutes())+
+  const body='供应商：'+d.sup+'\n上报日期：'+date+'\n填报人：'+by+(tel?'\n联系方式：'+tel:'')+'\n填报时间：'+dstr(now)+' '+p2(now.getHours())+':'+p2(now.getMinutes())+
     '\n合计出货：'+d.sq+'\n合计结余：'+d.sb+'\n明细：\n'+d.lines.join('\n');
   const subj='【外协结存】'+d.sup+' '+date+' 结存上报';
   const st=document.getElementById('state'),btn=document.getElementById('btn');
@@ -134,6 +142,8 @@ function submitStock(){
     body:JSON.stringify({_subject:subj,_template:'box',_captcha:'false',内容:body})})
   .then(r=>r.json()).then(j=>{
     if(String(j.success)==='true'){
+      localStorage.setItem('waihu_by',by);
+      if(tel) localStorage.setItem('waihu_tel',tel);
       localStorage.setItem('waihu_'+d.sup,date+' '+p2(now.getHours())+':'+p2(now.getMinutes()));
       st.innerHTML='<span class="ok">✅ 已提交给臻畅，无需再发微信或邮件</span>';
       alert('✅ 已提交，谢谢！');
