@@ -10,7 +10,6 @@
   body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
   a{color:inherit;text-decoration:none}
   .wrap{display:flex;min-height:100vh}
-  /* 左侧栏 */
   .side{width:186px;background:#fff;border-right:1px solid var(--line);padding:16px 12px;flex:0 0 186px;position:sticky;top:0;height:100vh}
   .brand{font-size:15px;font-weight:800;letter-spacing:-.2px;padding:2px 6px 12px}
   .brand i{display:block;font-style:normal;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.4px;margin-top:2px}
@@ -18,10 +17,6 @@
   .nav a.on{background:#fde8e8;color:#b91c1c;font-weight:700}
   .nav a:hover{background:#f2f3f5}
   .nav .grp{font-size:11px;color:#9aa0a6;padding:12px 10px 4px;letter-spacing:.4px}
-  .side .ext{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
-  .side .ext a{display:block;font-size:12.5px;color:var(--muted);padding:6px 10px;border-radius:7px}
-  .side .ext a:hover{background:#f2f3f5;color:var(--text)}
-  /* 主区 */
   .main{flex:1;padding:18px 22px 40px;min-width:0}
   .top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:4px}
   .top h1{font-size:20px;font-weight:800;letter-spacing:-.4px}
@@ -53,13 +48,16 @@
   .scroll{overflow-x:auto;max-height:520px;overflow-y:auto}
   section.page{display:none}
   section.page.on{display:block}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 10px}
+  .chip{font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:20px;background:#fff;color:#35373b;cursor:pointer}
+  .chip.on{background:#fde8e8;border-color:#f5b5b5;color:#b91c1c;font-weight:700}
+  .chip b{font-weight:700}
   @media(max-width:760px){
     .wrap{flex-direction:column}
     .side{width:100%;flex:none;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:10px 10px 8px}
     .nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
     .nav a{white-space:nowrap;margin:0}
     .nav .grp{display:none}
-    .side .ext{display:none}
     .main{padding:14px 12px 30px}
     .hide-m{display:none}
   }
@@ -79,9 +77,6 @@
       <div class="grp">入口</div>
       <a href="#upload" data-k="upload">供应商上报</a>
     </nav>
-    <div class="ext">
-      <a href="scm.html#overview">臻畅 · 比亚迪济南 VMI 专线</a>
-    </div>
   </aside>
 
   <main class="main">
@@ -94,16 +89,23 @@
 
     <section class="page on" id="p-overview">
       <div class="mods">
-        <a class="mod" href="#vmi"><b>① VMI 库存（客户处）</b><p>比亚迪济南 WMS 进销存报表自动抓取 · 结存 / 在检 / 已发货</p></a>
-        <a class="mod" href="#wh"><b>② 外协仓（供应商处）</b><p>比亚迪济南这条线的外协厂自报出货与结余</p></a>
+        <a class="mod" href="#vmi"><b>① VMI 库存（客户处）</b><p>比亚迪各基地 WMS 进销存报表自动抓取 · 结存 / 在检 / 已发货</p></a>
+        <a class="mod" href="#wh"><b>② 外协仓（供应商处）</b><p>外协厂自报出货与结余</p></a>
         <a class="mod" href="#demand"><b>③ 客户需求 / 消耗</b><p>日均消耗与可支撑天数 · 缺货预警</p></a>
         <a class="mod" href="byd-waihu-upload.html" target="_blank"><b>④ 外协厂上报入口</b><p>外协厂自己填「本次出货 / 期末结余」</p></a>
+      </div>
+      <div class="card">
+        <h2>各基地结存</h2>
+        <div class="hint">点基地名可跳到该基地的明细。</div>
+        <div class="scroll"><table id="baseTb">
+          <thead><tr><th>基地</th><th>工厂</th><th class="n">零件数</th><th class="n">结存</th><th class="n">在检</th><th class="n">本月已发货</th><th>抓取时间</th></tr></thead>
+          <tbody></tbody></table></div>
       </div>
       <div class="card">
         <h2>需要盯的零件</h2>
         <div class="hint">按「可支撑天数」升序，结存 0 或不足 3 天的排在最前面。</div>
         <div class="scroll"><table id="alertTb">
-          <thead><tr><th>料号</th><th>零件</th><th class="n">结存</th><th class="n">本月已发货</th><th class="n">日均</th><th class="n">可支撑天数</th><th>状态</th></tr></thead>
+          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n">结存</th><th class="n">本月已发货</th><th class="n">日均</th><th class="n">可支撑天数</th><th>状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
       <div class="foot" id="foot"></div>
@@ -112,9 +114,10 @@
     <section class="page" id="p-vmi">
       <div class="card">
         <h2>VMI 库存（客户处）<span class="tag gray" id="vmiTag" style="font-weight:500">—</span></h2>
-        <div class="hint">结存 = 客户系统「合格品数量」（期初 + 已收货 − 已发货 − 其他发出，已核过账）；在检 = 待检不可动。</div>
+        <div class="hint">结存 = 客户系统「合格品数量」（期初 + 已收货 − 已发货 − 其他发出）。在检 = 待检不可动。筛基地：</div>
+        <div class="chips" id="chips"></div>
         <div class="scroll"><table id="vmiTb">
-          <thead><tr><th>料号</th><th>零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">结存</th><th class="n">已发货</th><th class="n hide-m">其他发出</th></tr></thead>
+          <thead><tr><th>基地</th><th>工厂</th><th>料号</th><th>零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">结存</th><th class="n">已发货</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -134,14 +137,14 @@
         <h2>客户需求 / 消耗节奏</h2>
         <div class="hint">暂未在客户系统里找到「要货 / 拉动计划」报表 → 先用本月<b>已发货数量</b>做需求代理：日均 = 已发货 ÷ 已过天数，可支撑天数 = 结存 ÷ 日均。</div>
         <div class="scroll"><table id="demTb">
-          <thead><tr><th>料号</th><th>零件</th><th class="n">本月已发货</th><th class="n">日均</th><th class="n">结存</th><th class="n">可支撑天数</th><th>状态</th></tr></thead>
+          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n">本月已发货</th><th class="n">日均</th><th class="n">结存</th><th class="n">可支撑天数</th><th>状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
 
     <section class="page" id="p-upload">
       <div class="mods">
-        <a class="mod" href="byd-waihu-upload.html" target="_blank"><b>外协厂结存上报 ↗</b><p>比亚迪济南线外协厂专用 · 选厂名后填「本次出货 / 期末结余」</p></a>
+        <a class="mod" href="byd-waihu-upload.html" target="_blank"><b>外协厂结存上报 ↗</b><p>选厂名后填「本次出货 / 期末结余」</p></a>
       </div>
       <div class="card">
         <h2>外协厂清单</h2>
@@ -153,6 +156,7 @@
 
 <script>
 const TITLES = {overview:'总览', vmi:'VMI 库存（客户处）', wh:'外协仓（供应商处）', demand:'客户需求 / 消耗', upload:'供应商上报'};
+let BASES=[], PARTS=[], CUR='全部';
 function nfmt(n){ if(n===null||n===undefined||isNaN(n)) return '—'; return Number(n).toLocaleString('en-US',{maximumFractionDigits:0}); }
 async function loadJSON(u){ try{ const r=await fetch(u+'?t='+Date.now()); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
 function route(){
@@ -165,39 +169,10 @@ function route(){
 }
 window.addEventListener('hashchange', route);
 
-(async () => {
-  const [vmi, wh, supCfg] = await Promise.all([loadJSON('data/vmi.json'), loadJSON('data/byd_waihu.json'), loadJSON('data/byd_suppliers.json')]);
-  const parts=(vmi&&vmi.parts)||[];
+function rowsOf(){
+  const src = CUR==='全部' ? PARTS : PARTS.filter(p=>p.base===CUR);
   const now=new Date(), day=now.getDate();
-
-  // KPI
-  const tBal=parts.reduce((s,p)=>s+(p.qualified||0),0);
-  const tIns=parts.reduce((s,p)=>s+(p.inspect||0),0);
-  const tShp=parts.reduce((s,p)=>s+(p.shipped||0),0);
-  const sup=(wh&&wh.suppliers)||{};
-  const whRows=[]; Object.keys(sup).forEach(n=>(sup[n]||[]).forEach(r=>whRows.push({sup:n,...r})));
-  const tWh=whRows.reduce((s,r)=>s+(r.balance||0),0);
-  const risky=parts.filter(p=>{const per=day?(p.shipped||0)/day:0; return (p.qualified||0)<=0 || (per>0 && (p.qualified||0)/per<3);}).length;
-  document.getElementById('kpis').innerHTML=[
-    ['VMI 结存合计', nfmt(tBal), '件'],
-    ['在检（不可动）', nfmt(tIns), '件'],
-    ['本月已发货', nfmt(tShp), '件'],
-    ['外协仓结余', nfmt(tWh), '件'],
-    ['缺货风险零件', risky, '个'],
-  ].map(k=>`<div class="kpi"><div class="l">${k[0]}</div><div class="v">${k[1]}<small>${k[2]}</small></div></div>`).join('');
-  document.getElementById('meta').textContent = vmi ? `${vmi.plant} · ${vmi.month} · ${parts.length} 件 ｜ 供应商 ${vmi.vendor}` : '暂无 VMI 数据';
-
-  // VMI 表
-  document.querySelector('#vmiTb tbody').innerHTML = parts.map(p=>`<tr class="${(p.qualified||0)<=0?'zero':''}">
-      <td class="pn">${p.pn}</td><td>${p.desc}</td>
-      <td class="n">${nfmt(p.open)}</td><td class="n">${nfmt(p.recv)}</td>
-      <td class="n">${p.inspect?('<b>'+nfmt(p.inspect)+'</b>'):'0'}</td>
-      <td class="n"><b>${nfmt(p.qualified)}</b></td>
-      <td class="n">${nfmt(p.shipped)}</td><td class="n hide-m">${nfmt(p.other)}</td></tr>`).join('') || '<tr><td colspan="8">暂无数据</td></tr>';
-  document.getElementById('vmiTag').textContent = vmi ? (vmi.source||'').replace('byd_vmi_jinan_','').replace('.xlsx','') : '—';
-
-  // 需求/预警
-  const rows=parts.map(p=>{
+  return src.map(p=>{
     const per=day?(p.shipped||0)/day:0;
     const days=per>0?(p.qualified||0)/per:null;
     let st='<span class="tag gray">无消耗</span>';
@@ -205,16 +180,71 @@ window.addEventListener('hashchange', route);
     else if((p.qualified||0)>0) st='<span class="tag ok">有货未出</span>'; else st='<span class="tag">零库存</span>';
     return {p,per,days,st};
   }).sort((a,b)=>(a.days===null?9999:a.days)-(b.days===null?9999:b.days));
-  const bodyHtml=rows.map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
-      <td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
+}
+
+function render(){
+  const day=new Date().getDate();
+  // 基地汇总表
+  document.querySelector('#baseTb tbody').innerHTML = BASES.map(b=>`<tr>
+      <td class="pn"><a href="#" onclick="setBase('${b.key}');location.hash='#vmi';return false;" style="color:#b91c1c">${b.name}</a></td>
+      <td>${(b.plants||[]).join(' / ')||'—'}</td>
+      <td class="n">${b.count}</td><td class="n"><b>${nfmt(b.balance)}</b></td>
+      <td class="n">${nfmt(b.inspect)}</td><td class="n">${nfmt(b.shipped)}</td>
+      <td>${b.ts?new Date(b.ts*1000).toLocaleString('zh-CN',{month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}):'—'}</td></tr>`).join('')
+    || '<tr><td colspan="7">暂无数据</td></tr>';
+
+  // chips
+  const chips=[['全部',PARTS.length]].concat(BASES.map(b=>[b.name,b.count]));
+  document.getElementById('chips').innerHTML = chips.map(([n,c])=>
+    `<span class="chip ${CUR===n?'on':''}" onclick="setBase('${n}')">${n} <b>${c}</b></span>`).join('');
+
+  // VMI 表
+  const src = CUR==='全部' ? PARTS : PARTS.filter(p=>p.base===CUR);
+  document.querySelector('#vmiTb tbody').innerHTML = src.map(p=>`<tr class="${(p.qualified||0)<=0?'zero':''}">
+      <td>${p.baseName||''}</td><td>${p.plant||''}</td>
+      <td class="pn">${p.pn}</td><td>${p.desc}</td>
+      <td class="n">${nfmt(p.open)}</td><td class="n">${nfmt(p.recv)}</td>
+      <td class="n">${p.inspect?('<b>'+nfmt(p.inspect)+'</b>'):'0'}</td>
+      <td class="n"><b>${nfmt(p.qualified)}</b></td><td class="n">${nfmt(p.shipped)}</td></tr>`).join('')
+    || '<tr><td colspan="9">暂无数据</td></tr>';
+
+  // 需求 / 预警
+  const rows=rowsOf();
+  document.querySelector('#demTb tbody').innerHTML=rows.map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
+      <td>${r.p.baseName||''}</td><td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
       <td class="n">${nfmt(r.p.shipped)}</td><td class="n">${r.per?r.per.toFixed(1):'—'}</td>
       <td class="n"><b>${nfmt(r.p.qualified)}</b></td>
-      <td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('') || '<tr><td colspan="7">暂无数据</td></tr>';
-  document.querySelector('#demTb tbody').innerHTML=bodyHtml;
-  document.querySelector('#alertTb tbody').innerHTML=rows.slice(0,8).map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
-      <td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
+      <td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('')
+    || '<tr><td colspan="8">暂无数据</td></tr>';
+  document.querySelector('#alertTb tbody').innerHTML=rows.slice(0,12).map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
+      <td>${r.p.baseName||''}</td><td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
       <td class="n"><b>${nfmt(r.p.qualified)}</b></td><td class="n">${nfmt(r.p.shipped)}</td>
       <td class="n">${r.per?r.per.toFixed(1):'—'}</td><td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('');
+}
+function setBase(k){ CUR=k; render(); }
+
+(async () => {
+  const [vmi, wh, supCfg] = await Promise.all([loadJSON('data/vmi.json'), loadJSON('data/byd_waihu.json'), loadJSON('data/byd_suppliers.json')]);
+  PARTS=(vmi&&vmi.parts)||[];
+  BASES=(vmi&&vmi.bases)||[];
+  const now=new Date();
+  const tBal=PARTS.reduce((s,p)=>s+(p.qualified||0),0);
+  const tIns=PARTS.reduce((s,p)=>s+(p.inspect||0),0);
+  const tShp=PARTS.reduce((s,p)=>s+(p.shipped||0),0);
+  const sup=(wh&&wh.suppliers)||{};
+  const whRows=[]; Object.keys(sup).forEach(n=>(sup[n]||[]).forEach(r=>whRows.push({sup:n,...r})));
+  const tWh=whRows.reduce((s,r)=>s+(r.balance||0),0);
+  const day=now.getDate();
+  const risky=PARTS.filter(p=>{const per=day?(p.shipped||0)/day:0; return (p.qualified||0)<=0 || (per>0 && (p.qualified||0)/per<3);}).length;
+  document.getElementById('kpis').innerHTML=[
+    ['VMI 结存合计', nfmt(tBal), '件'],
+    ['在检（不可动）', nfmt(tIns), '件'],
+    ['本月已发货', nfmt(tShp), '件'],
+    ['监控基地', BASES.length, '个'],
+    ['缺货风险零件', risky, '个'],
+  ].map(k=>`<div class="kpi"><div class="l">${k[0]}</div><div class="v">${k[1]}<small>${k[2]}</small></div></div>`).join('');
+  document.getElementById('meta').textContent = vmi ? `比亚迪 ${BASES.length} 个基地 · ${PARTS.length} 条零件记录 · 数据月份 ${vmi.month||'—'}${(vmi.missingBases||[]).length?' ｜ 缺数据：'+vmi.missingBases.join('/'):''}` : '暂无 VMI 数据';
+  document.getElementById('vmiTag').textContent = PARTS.length? (PARTS.length+' 条') : '—';
 
   // 外协仓
   document.getElementById('whTag').textContent = (wh&&wh.updated) ? ('更新 '+wh.updated.slice(0,16).replace('T',' ')) : '暂无上报';
@@ -228,7 +258,8 @@ window.addEventListener('hashchange', route);
       <td class="n">${nfmt(r.cum_qty)}</td><td>${r.date||'—'}</td></tr>`).join('')
     || '<tr><td colspan="6">还没有外协厂上报 — 名单配置到 data/byd_suppliers.json 后，把上报链接发给对应外协厂</td></tr>';
 
-  document.getElementById('foot').innerHTML = `数据源：BYD 济南 WMS「报表 → VMI进销存报表」每日 08:30 自动抓取（cron）｜ 外协仓结存由供应商自报<br>页面生成 ${now.toLocaleString('zh-CN')}`;
+  render();
+  document.getElementById('foot').innerHTML = `数据源：BYD WMS「报表 → VMI进销存报表」各基地每日自动抓取（cron）｜ 外协仓结存由供应商自报<br>页面生成 ${now.toLocaleString('zh-CN')}`;
   route();
 })();
 </script>
