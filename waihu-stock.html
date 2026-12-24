@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>外协仓 · 结存上报</title>
+<style>
+  :root{--bg:#fff;--card:#f7f7f8;--line:#e3e5e8;--text:#171a20;--muted:#5c5e62;--red:#e82127;--green:#12a150;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;padding:16px;max-width:1000px;margin:0 auto}
+  h1{font-size:20px;font-weight:700;letter-spacing:-.3px}
+  .sub{color:var(--muted);font-size:12px;margin-top:4px}
+  .bar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:14px 0 6px}
+  .bar label{display:block;font-size:12px;color:var(--muted);margin-bottom:4px}
+  select,input{font-family:inherit}
+  .bar select,.bar input{padding:7px 9px;border:1px solid var(--line);border-radius:7px;font-size:13px;background:#fff}
+  .note{background:var(--card);border-left:3px solid var(--red);padding:9px 11px;font-size:12px;color:#3c3e42;line-height:1.6;border-radius:4px;margin:10px 0 14px}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{text-align:left;font-weight:600;color:var(--muted);border-bottom:1px solid var(--line);padding:7px 6px;white-space:nowrap}
+  td{padding:5px 6px;border-bottom:1px solid #f0f1f2;vertical-align:middle}
+  td.pn{font-size:11.5px;color:var(--muted);white-space:nowrap}
+  td.num input{width:92px;padding:5px 6px;border:1px solid var(--line);border-radius:6px;text-align:right;font-size:12.5px}
+  td.rm input{width:130px;padding:5px 6px;border:1px solid var(--line);border-radius:6px;font-size:12.5px}
+  .last{color:var(--muted);font-size:12px;text-align:right;white-space:nowrap}
+  .last b{color:var(--text)}
+  .foot{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin:16px 0 8px}
+  button{background:var(--red);color:#fff;border:none;border-radius:8px;padding:10px 22px;font-size:14px;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.55;cursor:not-allowed}
+  .state{font-size:12.5px;color:var(--muted)}
+  .ok{color:var(--green);font-weight:600}
+  .tot{font-size:12.5px;color:var(--muted);margin-left:auto}
+  .tot b{color:var(--text)}
+  @media (max-width:720px){
+    body{padding:12px 10px}
+    td.rm,th.rm{display:none}
+    td.num input{width:74px}
+  }
+</style>
+</head>
+<body>
+<h1>外协仓 · 结存上报</h1>
+<div class="sub">臻畅 / 泰瑞 · 每周一次，填「本次出货」和「期末结余」两项即可</div>
+
+<div class="bar">
+  <div><label>供应商</label><select id="sup"></select></div>
+  <div><label>上报日期</label><input id="date" type="date"></div>
+</div>
+
+<div class="note">
+  口径：<b>本次出货</b> = 本周期内你方已发出的数量；<b>期末结余</b> = 填报时点外协仓实际剩余的成品数量。<br>
+  没动的零件两列可留空。填报即直接进臻畅系统，不用再发微信或邮件。
+</div>
+
+<table>
+  <thead>
+    <tr><th style="width:44%">零件</th><th>上次结余</th><th>本次出货</th><th>期末结余</th><th class="rm">备注</th></tr>
+  </thead>
+  <tbody id="tb"></tbody>
+</table>
+
+<div class="foot">
+  <button id="btn" onclick="submitStock()">提交结存</button>
+  <span class="state" id="state"></span>
+  <span class="tot" id="tot"></span>
+</div>
+
+<script>
+const SUPPLIERS = {"宁波互盛": [{"part": "VFe32前通风盖板本体海绵条6x10x1301.3 BEX73050103AA", "mat": "510000000000011034"}, {"part": "VFe32后三角板泡棉10×10×203mm BEX73020410AA", "mat": "510000000000011148"}, {"part": "VFe32海绵条10x10x1842.8mm BEX73090103AA", "mat": "510000000000011036"}, {"part": "VFe32防水海绵22×10.5×6mm BEX73020104AA", "mat": "510000000000011006"}, {"part": "VFe32防水海绵-侧裙（凯华9000工厂） BEX73020703AA", "mat": "510000000000011011"}, {"part": "VFe32防水海绵-侧裙（凯华济南工厂） BEX73020703AA", "mat": "510000000000011011"}, {"part": "VFe32后保险杠安装支架密封圈 BEX73010103AA", "mat": "510000000000010921"}, {"part": "VFe32前端海绵条 BIN73031026AA", "mat": "510000000000011030"}, {"part": "VFe32前除霜风管海绵条3 BIN73031304AA", "mat": "510000000000011052"}, {"part": "VFe32后扰流板内部海绵条 BEX73090010AA", "mat": "510000000000010920"}, {"part": "VFe32防水垫圈 BEX73090007AA", "mat": "510000000000010919"}, {"part": "VFe32风管接口海绵条 BIN73031333AA", "mat": "510000000000011054"}, {"part": "VFe32前除霜风管海绵条1 BIN73031302AA", "mat": "510000000000011050"}, {"part": "VFe32风管接口海绵条 BIN73031363AA", "mat": "510000000000011054"}, {"part": "VFe32后背门扣手盖板本体防水条3x4x1120mm BEX73050203AA", "mat": "510000000000011035"}, {"part": "VFe32前除霜风管海绵条2 BIN73031303AA", "mat": "510000000000011051"}, {"part": "VFe32售后件防水海绵 BEX73070104AA", "mat": ""}, {"part": "ROX01前围毛毡 510000000000011238", "mat": "510000000000011238"}, {"part": "ROX01侧除霜风道密封棉 510000000000011239", "mat": "510000000000011239"}, {"part": "ROX01前除霜盖板海绵条 510000000000011241", "mat": "510000000000011241"}, {"part": "ROX01前除霜盖板密封棉 510000000000011242", "mat": "510000000000011242"}, {"part": "ROXMCE-主驾驶下延伸板毛毡-65x8x1 510000000000013594", "mat": "510000000000013594"}, {"part": "VF5-防水海绵 BEX37122460AA", "mat": "510000000000017440"}, {"part": "VF5-隔音海绵 BEX37122470AA", "mat": "510000000000017443"}], "江苏诚丰": [{"part": "VF-LIMO7 RHD-中间中通右风管隔音棉 BIN32472013AA", "mat": "510000000000016599"}, {"part": "VF-LIMO7 RHD-左侧中通右风管隔音棉 BIN32472016AA", "mat": "510000000000016600"}, {"part": "VF-LIMO7 RHD-中间中通左风管隔音棉 BIN32472017AA", "mat": "510000000000016601"}, {"part": "VF-LIMO7 RHD-右侧中通风管隔音棉 BIN32472018AA", "mat": "510000000000016602"}], "新久玥": [{"part": "EHEA 风道海绵条 510000000000011619", "mat": "510000000000011619"}, {"part": "EHEA 前除霜风道上板防水海绵 510000000000011620", "mat": "510000000000011620"}, {"part": "EHEA 前除霜风道下板防水海绵 510000000000011621", "mat": "510000000000011621"}, {"part": "EHEA 仪表板左端护板无纺布 510000000000011622", "mat": "510000000000011622"}, {"part": "EHEA 空调滤芯遮挡板缓冲毡垫 510000000000011623", "mat": "510000000000011623"}, {"part": "EHEA 杂物箱锁扣手缓冲毛毡 510000000000011624", "mat": "510000000000011624"}, {"part": "EHEA 骨架组合仪表挂钩毛毡 510000000000011776", "mat": "510000000000011776"}, {"part": "EHEA PAD安装座护罩毛毡Ⅰ 510000000000011777", "mat": "510000000000011777"}, {"part": "EHEA PAD检修盖板毛毡Ⅰ 510000000000011778", "mat": "510000000000011778"}, {"part": "EHEA 杂物箱扣手缓冲垫 510000000000011779", "mat": "510000000000011779"}, {"part": "EHEA 前除霜盖板海绵条 (带背胶） 510000000000011827", "mat": "510000000000011827"}], "常州顺拓": [{"part": "VF5-左侧3M胶-1 BEX37122430AA 510000000000017441", "mat": ""}, {"part": "VF5-左侧3M胶-2 BEX37122440AA", "mat": "510000000000017442"}, {"part": "VF5-右侧3M胶-1 BEX37122431AA 510000000000017444", "mat": ""}, {"part": "VF5-右侧3M胶-2 BEX37122441AA 510000000000017445", "mat": ""}]};
+const EP = 'https://formsubmit.co/ajax/xufeng_cao@zhenchang.group';
+let LAST = {};
+
+function p2(n){return String(n).padStart(2,'0')}
+function dstr(d){return d.getFullYear()+'-'+p2(d.getMonth()+1)+'-'+p2(d.getDate())}
+function nfmt(n){return (n||0).toLocaleString('en-US')}
+
+function initSup(){
+  const s=document.getElementById('sup');
+  s.innerHTML=Object.keys(SUPPLIERS).map(k=>'<option value="'+k+'">'+k+'</option>').join('');
+  s.onchange=render;
+  document.getElementById('date').value=dstr(new Date());
+}
+function render(){
+  const sup=document.getElementById('sup').value;
+  const parts=SUPPLIERS[sup]||[];
+  const byKey={};
+  (LAST[sup]||[]).forEach(r=>{byKey[r.part]=r});
+  document.getElementById('tb').innerHTML=parts.map((p,i)=>{
+    const l=byKey[p.part];
+    return '<tr data-i="'+i+'">'+
+      '<td>'+p.part+(p.mat?'<div class="pn">'+p.mat+'</div>':'')+'</td>'+
+      '<td class="last">'+(l?('<b>'+nfmt(l.balance)+'</b><div>'+l.date+'</div>'):'—')+'</td>'+
+      '<td class="num"><input class="q" data-i="'+i+'" type="number" min="0" placeholder="0"></td>'+
+      '<td class="num"><input class="b" data-i="'+i+'" type="number" min="0" placeholder="0"></td>'+
+      '<td class="rm"><input class="r" data-i="'+i+'" type="text" placeholder="可选"></td>'+
+    '</tr>';
+  }).join('');
+  document.querySelectorAll('#tb input').forEach(el=>el.addEventListener('input',sum));
+  sum();
+  const done=localStorage.getItem('waihu_'+sup);
+  document.getElementById('state').innerHTML=done?('<span class="ok">✅ 上次已提交 '+(done)+'</span>'):'';
+}
+function sum(){
+  let q=0,b=0,cn=0;
+  document.querySelectorAll('#tb .q').forEach(el=>{const v=parseInt(el.value||0,10);if(v>0)cn++;q+=v});
+  document.querySelectorAll('#tb .b').forEach(el=>{b+=parseInt(el.value||0,10)});
+  document.getElementById('tot').innerHTML='本次出货 <b>'+nfmt(q)+'</b> 件 ｜ 期末结余 <b>'+nfmt(b)+'</b> 件'+(cn?' ｜ 动了 '+cn+' 个零件':'');
+}
+function collect(){
+  const sup=document.getElementById('sup').value;
+  const parts=SUPPLIERS[sup]||[];
+  const lines=[];let sq=0,sb=0;
+  document.querySelectorAll('#tb tr').forEach(tr=>{
+    const i=+tr.dataset.i;const q=parseInt(tr.querySelector('.q').value||0,10);
+    const b=parseInt(tr.querySelector('.b').value||0,10);
+    const r=(tr.querySelector('.r').value||'').trim();
+    if(!q&&!b&&!r)return;
+    const p=parts[i];
+    sq+=q;sb+=b;
+    lines.push(p.part+'|'+(p.mat||'-')+'|出货='+q+'|结余='+b+(r?'|备注='+r:''));
+  });
+  return {sup,lines,sq,sb};
+}
+function submitStock(){
+  const d=collect();
+  const date=document.getElementById('date').value||dstr(new Date());
+  if(!d.lines.length){alert('还没有填任何数量');return}
+  const now=new Date();
+  const body='供应商：'+d.sup+'\n上报日期：'+date+'\n填报时间：'+dstr(now)+' '+p2(now.getHours())+':'+p2(now.getMinutes())+
+    '\n合计出货：'+d.sq+'\n合计结余：'+d.sb+'\n明细：\n'+d.lines.join('\n');
+  const subj='【外协结存】'+d.sup+' '+date+' 结存上报';
+  const st=document.getElementById('state'),btn=document.getElementById('btn');
+  btn.disabled=true;st.textContent='提交中…';
+  fetch(EP,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+    body:JSON.stringify({_subject:subj,_template:'box',_captcha:'false',内容:body})})
+  .then(r=>r.json()).then(j=>{
+    if(String(j.success)==='true'){
+      localStorage.setItem('waihu_'+d.sup,date+' '+p2(now.getHours())+':'+p2(now.getMinutes()));
+      st.innerHTML='<span class="ok">✅ 已提交给臻畅，无需再发微信或邮件</span>';
+      alert('✅ 已提交，谢谢！');
+    }else{throw new Error(j.message||'提交失败')}
+  }).catch(e=>{st.textContent='提交失败：'+(e&&e.message||'网络错误')+'，请重试或联系臻畅'})
+  .finally(()=>{btn.disabled=false});
+}
+
+fetch('data/waihu_stock.json?t='+Date.now()).then(r=>r.ok?r.json():{}).then(j=>{LAST=j.suppliers||j||{}}).catch(()=>{})
+ .finally(()=>{initSup();render();});
+</script>
+</body>
+</html>
