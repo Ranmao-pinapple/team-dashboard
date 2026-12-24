@@ -80,9 +80,7 @@
       <a href="#upload" data-k="upload">供应商上报</a>
     </nav>
     <div class="ext">
-      <a href="index.html">← 销售四部工作站</a>
-      <a href="pull-plan.html">客户月拉动计划</a>
-      <a href="forecast.html">销售额预测</a>
+      <a href="scm.html#overview">臻畅 · 比亚迪济南 VMI 专线</a>
     </div>
   </aside>
 
@@ -97,9 +95,9 @@
     <section class="page on" id="p-overview">
       <div class="mods">
         <a class="mod" href="#vmi"><b>① VMI 库存（客户处）</b><p>比亚迪济南 WMS 进销存报表自动抓取 · 结存 / 在检 / 已发货</p></a>
-        <a class="mod" href="#wh"><b>② 外协仓（供应商处）</b><p>4 家外协厂自报出货与结余 · 自动进台账</p></a>
+        <a class="mod" href="#wh"><b>② 外协仓（供应商处）</b><p>比亚迪济南这条线的外协厂自报出货与结余</p></a>
         <a class="mod" href="#demand"><b>③ 客户需求 / 消耗</b><p>日均消耗与可支撑天数 · 缺货预警</p></a>
-        <a class="mod" href="waihu-stock.html" target="_blank"><b>④ 供应商上报入口</b><p>外协厂自己填「本次出货 / 期末结余」</p></a>
+        <a class="mod" href="byd-waihu-upload.html" target="_blank"><b>④ 外协厂上报入口</b><p>外协厂自己填「本次出货 / 期末结余」</p></a>
       </div>
       <div class="card">
         <h2>需要盯的零件</h2>
@@ -124,7 +122,7 @@
     <section class="page" id="p-wh">
       <div class="card">
         <h2>外协仓（供应商处）<span class="tag gray" id="whTag" style="font-weight:500">—</span></h2>
-        <div class="hint">供应商在 <a href="waihu-stock.html" style="color:#b91c1c;font-weight:600">外协仓结存上报页</a> 自填「本次出货 / 期末结余」→ 邮件 → 自动写台账。<span id="whMissing"></span></div>
+        <div class="hint">外协厂在 <a href="byd-waihu-upload.html" style="color:#b91c1c;font-weight:600">外协厂结存上报页</a> 自填「本次出货 / 期末结余」→ 邮件 → 自动写台账。<span id="whMissing"></span></div>
         <div class="scroll"><table id="whTb">
           <thead><tr><th>外协厂</th><th>零件</th><th class="n">最近出货</th><th class="n">期末结余</th><th class="n">累计出货</th><th>上报日期</th></tr></thead>
           <tbody></tbody></table></div>
@@ -143,11 +141,11 @@
 
     <section class="page" id="p-upload">
       <div class="mods">
-        <a class="mod" href="waihu-stock.html" target="_blank"><b>外协仓结存上报 ↗</b><p>互盛 / 诚丰 / 新久玥 / 顺拓 共用一页，选公司后填出货、结余</p></a>
-        <a class="mod" href="supplier-husheng.html" target="_blank"><b>宁波互盛 · 月拉动 ↗</b><p>供应商月计划确认</p></a>
-        <a class="mod" href="supplier-chengfeng.html" target="_blank"><b>江苏诚丰 · 月拉动 ↗</b><p>供应商月计划确认</p></a>
-        <a class="mod" href="supplier-xinjiuyue.html" target="_blank"><b>新久玥 · 月拉动 ↗</b><p>供应商月计划确认</p></a>
-        <a class="mod" href="supplier-shuntuo.html" target="_blank"><b>常州顺拓 · 月拉动 ↗</b><p>供应商月计划确认</p></a>
+        <a class="mod" href="byd-waihu-upload.html" target="_blank"><b>外协厂结存上报 ↗</b><p>比亚迪济南线外协厂专用 · 选厂名后填「本次出货 / 期末结余」</p></a>
+      </div>
+      <div class="card">
+        <h2>外协厂清单</h2>
+        <div class="hint">外协厂名单与对应零件从 <b>data/byd_suppliers.json</b> 读取（目前待配置）。名单填进去后，上报页下拉框自动出现该厂与其零件。</div>
       </div>
     </section>
   </main>
@@ -168,7 +166,7 @@ function route(){
 window.addEventListener('hashchange', route);
 
 (async () => {
-  const [vmi, wh] = await Promise.all([loadJSON('data/vmi.json'), loadJSON('data/waihu_stock.json')]);
+  const [vmi, wh, supCfg] = await Promise.all([loadJSON('data/vmi.json'), loadJSON('data/byd_waihu.json'), loadJSON('data/byd_suppliers.json')]);
   const parts=(vmi&&vmi.parts)||[];
   const now=new Date(), day=now.getDate();
 
@@ -220,7 +218,7 @@ window.addEventListener('hashchange', route);
 
   // 外协仓
   document.getElementById('whTag').textContent = (wh&&wh.updated) ? ('更新 '+wh.updated.slice(0,16).replace('T',' ')) : '暂无上报';
-  const allSup=['宁波互盛','江苏诚丰','新久玥','常州顺拓'];
+  const allSup=Object.keys((supCfg&&supCfg.suppliers)||{});
   const missing=allSup.filter(s=>!sup[s]||!sup[s].length);
   document.getElementById('whMissing').textContent = missing.length? ('未上报：'+missing.join(' / ')) : '';
   document.querySelector('#whTb tbody').innerHTML = whRows.map(r=>`<tr>
@@ -228,7 +226,7 @@ window.addEventListener('hashchange', route);
       <td>${r.part}${r.mat?`<div style="font-size:11px;color:#8a8f98">${r.mat}</div>`:''}</td>
       <td class="n">${nfmt(r.qty)}</td><td class="n"><b>${nfmt(r.balance)}</b></td>
       <td class="n">${nfmt(r.cum_qty)}</td><td>${r.date||'—'}</td></tr>`).join('')
-    || '<tr><td colspan="6">还没有供应商上报 — 把「外协仓结存上报」链接发给 4 家外协厂</td></tr>';
+    || '<tr><td colspan="6">还没有外协厂上报 — 名单配置到 data/byd_suppliers.json 后，把上报链接发给对应外协厂</td></tr>';
 
   document.getElementById('foot').innerHTML = `数据源：BYD 济南 WMS「报表 → VMI进销存报表」每日 08:30 自动抓取（cron）｜ 外协仓结存由供应商自报<br>页面生成 ${now.toLocaleString('zh-CN')}`;
   route();
