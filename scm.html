@@ -235,7 +235,7 @@ function setBase(k){ CUR=k; render(); }
   const whRows=[]; Object.keys(sup).forEach(n=>(sup[n]||[]).forEach(r=>whRows.push({sup:n,...r})));
   const tWh=whRows.reduce((s,r)=>s+(r.balance||0),0);
   const day=now.getDate();
-  const risky=PARTS.filter(p=>{const per=day?(p.shipped||0)/day:0; return (p.qualified||0)<=0 || (per>0 && (p.qualified||0)/per<3);}).length;
+  const risky=PARTS.filter(p=>{const per=day?(p.shipped||0)/day:0; const bal=p.qualified||0; return per>0 && (bal<=0 || bal/per<3);}).length;
   document.getElementById('kpis').innerHTML=[
     ['VMI 结存合计', nfmt(tBal), '件'],
     ['在检（不可动）', nfmt(tIns), '件'],
