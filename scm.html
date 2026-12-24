@@ -200,6 +200,7 @@ function render(){
 
   // VMI 表
   const src = CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR);
+  const _vt=document.getElementById('vmiTag'); if(_vt) _vt.textContent = (CUR==='全部'?'':CUR+' · ')+src.length+' 条';
   document.querySelector('#vmiTb tbody').innerHTML = src.map(p=>`<tr class="${(p.qualified||0)<=0?'zero':''}">
       <td>${p.baseName||''}</td><td>${p.plant||''}</td>
       <td class="pn">${p.pn}</td><td>${p.desc}</td>
