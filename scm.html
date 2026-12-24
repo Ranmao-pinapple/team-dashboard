@@ -127,7 +127,7 @@
         <h2>外协仓（供应商处）<span class="tag gray" id="whTag" style="font-weight:500">—</span></h2>
         <div class="hint">外协厂在 <a href="byd-waihu-upload.html" style="color:#b91c1c;font-weight:600">外协厂结存上报页</a> 自填「本次出货 / 期末结余」→ 邮件 → 自动写台账。<span id="whMissing"></span></div>
         <div class="scroll"><table id="whTb">
-          <thead><tr><th>外协厂</th><th>零件</th><th class="n">最近出货</th><th class="n">期末结余</th><th class="n">累计出货</th><th>上报日期</th></tr></thead>
+          <thead><tr><th>外协厂</th><th>零件</th><th class="n">最近出货</th><th class="n">期末结余</th><th class="n">累计出货</th><th>上报日期</th><th>填报人</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -255,8 +255,9 @@ function setBase(k){ CUR=k; render(); }
       <td class="pn">${r.sup}</td>
       <td>${r.part}${r.mat?`<div style="font-size:11px;color:#8a8f98">${r.mat}</div>`:''}</td>
       <td class="n">${nfmt(r.qty)}</td><td class="n"><b>${nfmt(r.balance)}</b></td>
-      <td class="n">${nfmt(r.cum_qty)}</td><td>${r.date||'—'}</td></tr>`).join('')
-    || '<tr><td colspan="6">还没有外协厂上报 — 名单配置到 data/byd_suppliers.json 后，把上报链接发给对应外协厂</td></tr>';
+      <td class="n">${nfmt(r.cum_qty)}</td><td>${r.date||'—'}</td>
+      <td>${r.by?r.by+(r.contact?`<div style="font-size:11px;color:#8a8f98">${r.contact}</div>`:''):'<span class="tag gray">未填</span>'}</td></tr>`).join('')
+    || '<tr><td colspan="7">还没有外协厂上报 — 名单配置到 data/byd_suppliers.json 后，把上报链接发给对应外协厂</td></tr>';
 
   render();
   document.getElementById('foot').innerHTML = `数据源：BYD WMS「报表 → VMI进销存报表」各基地每日自动抓取（cron）｜ 外协仓结存由供应商自报<br>页面生成 ${now.toLocaleString('zh-CN')}`;
