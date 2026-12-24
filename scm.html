@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>臻畅供应链平台</title>
+<style>
+  :root{--bg:#f5f6f7;--panel:#fff;--line:#e4e6e9;--text:#171a20;--muted:#5c5e62;--red:#e82127;--green:#12a150;}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  a{color:inherit;text-decoration:none}
+  .wrap{display:flex;min-height:100vh}
+  /* 左侧栏 */
+  .side{width:186px;background:#fff;border-right:1px solid var(--line);padding:16px 12px;flex:0 0 186px;position:sticky;top:0;height:100vh}
+  .brand{font-size:15px;font-weight:800;letter-spacing:-.2px;padding:2px 6px 12px}
+  .brand i{display:block;font-style:normal;font-size:10px;color:var(--muted);font-weight:500;letter-spacing:.4px;margin-top:2px}
+  .nav a{display:block;padding:9px 10px;border-radius:8px;font-size:13.5px;color:#35373b;margin-bottom:2px}
+  .nav a.on{background:#fde8e8;color:#b91c1c;font-weight:700}
+  .nav a:hover{background:#f2f3f5}
+  .nav .grp{font-size:11px;color:#9aa0a6;padding:12px 10px 4px;letter-spacing:.4px}
+  .side .ext{margin-top:14px;border-top:1px solid var(--line);padding-top:12px}
+  .side .ext a{display:block;font-size:12.5px;color:var(--muted);padding:6px 10px;border-radius:7px}
+  .side .ext a:hover{background:#f2f3f5;color:var(--text)}
+  /* 主区 */
+  .main{flex:1;padding:18px 22px 40px;min-width:0}
+  .top{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:4px}
+  .top h1{font-size:20px;font-weight:800;letter-spacing:-.4px}
+  .top .meta{font-size:12px;color:var(--muted)}
+  .kpis{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 6px}
+  .kpi{flex:1 1 150px;background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:12px 14px}
+  .kpi .l{font-size:11.5px;color:var(--muted)}
+  .kpi .v{font-size:23px;font-weight:800;margin-top:4px;letter-spacing:-.5px}
+  .kpi .v small{font-size:12px;font-weight:500;color:var(--muted);margin-left:3px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 15px;margin-top:14px}
+  .card h2{font-size:14.5px;font-weight:700;display:flex;align-items:center;gap:8px}
+  .card .hint{font-size:12px;color:var(--muted);margin:6px 0 10px;line-height:1.65}
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{text-align:left;font-weight:600;color:var(--muted);border-bottom:1px solid var(--line);padding:7px 6px;white-space:nowrap;background:#fff;position:sticky;top:0}
+  td{padding:6px;border-bottom:1px solid #f1f2f3;vertical-align:middle}
+  td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  td.pn{font-weight:600;white-space:nowrap}
+  tr.zero td{color:#9aa0a6}
+  .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;background:#fde8e8;color:#b91c1c;font-weight:600}
+  .tag.ok{background:#e6f6ea;color:#1b7f3b}
+  .tag.mid{background:#fff3cd;color:#92400e}
+  .tag.gray{background:#eef0f2;color:#6b7280}
+  .mods{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:10px;margin-top:12px}
+  .mod{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:13px 14px;display:block}
+  .mod:hover{border-color:#e82127}
+  .mod b{font-size:13.5px}
+  .mod p{font-size:11.5px;color:var(--muted);margin-top:5px;line-height:1.5}
+  .foot{margin-top:22px;font-size:11.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px;line-height:1.8}
+  .scroll{overflow-x:auto;max-height:520px;overflow-y:auto}
+  section.page{display:none}
+  section.page.on{display:block}
+  @media(max-width:760px){
+    .wrap{flex-direction:column}
+    .side{width:100%;flex:none;height:auto;position:static;border-right:none;border-bottom:1px solid var(--line);padding:10px 10px 8px}
+    .nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+    .nav a{white-space:nowrap;margin:0}
+    .nav .grp{display:none}
+    .side .ext{display:none}
+    .main{padding:14px 12px 30px}
+    .hide-m{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside class="side">
+    <div class="brand">臻畅供应链平台<i>ZHENCHANG SUPPLY CHAIN</i></div>
+    <nav class="nav" id="nav">
+      <a href="#overview" data-k="overview" class="on">总览</a>
+      <div class="grp">库存</div>
+      <a href="#vmi" data-k="vmi">VMI 库存（客户处）</a>
+      <a href="#wh" data-k="wh">外协仓（供应商处）</a>
+      <div class="grp">需求</div>
+      <a href="#demand" data-k="demand">客户需求 / 消耗</a>
+      <div class="grp">入口</div>
+      <a href="#upload" data-k="upload">供应商上报</a>
+    </nav>
+    <div class="ext">
+      <a href="index.html">← 销售四部工作站</a>
+      <a href="pull-plan.html">客户月拉动计划</a>
+      <a href="forecast.html">销售额预测</a>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="top">
+      <h1 id="title">总览</h1>
+      <span class="meta" id="meta"></span>
+    </div>
+
+    <div class="kpis" id="kpis"></div>
+
+    <section class="page on" id="p-overview">
+      <div class="mods">
+        <a class="mod" href="#vmi"><b>① VMI 库存（客户处）</b><p>比亚迪济南 WMS 进销存报表自动抓取 · 结存 / 在检 / 已发货</p></a>
+        <a class="mod" href="#wh"><b>② 外协仓（供应商处）</b><p>4 家外协厂自报出货与结余 · 自动进台账</p></a>
+        <a class="mod" href="#demand"><b>③ 客户需求 / 消耗</b><p>日均消耗与可支撑天数 · 缺货预警</p></a>
+        <a class="mod" href="waihu-stock.html" target="_blank"><b>④ 供应商上报入口</b><p>外协厂自己填「本次出货 / 期末结余」</p></a>
+      </div>
+      <div class="card">
+        <h2>需要盯的零件</h2>
+        <div class="hint">按「可支撑天数」升序，结存 0 或不足 3 天的排在最前面。</div>
+        <div class="scroll"><table id="alertTb">
+          <thead><tr><th>料号</th><th>零件</th><th class="n">结存</th><th class="n">本月已发货</th><th class="n">日均</th><th class="n">可支撑天数</th><th>状态</th></tr></thead>
+          <tbody></tbody></table></div>
+      </div>
+      <div class="foot" id="foot"></div>
+    </section>
+
+    <section class="page" id="p-vmi">
+      <div class="card">
+        <h2>VMI 库存（客户处）<span class="tag gray" id="vmiTag" style="font-weight:500">—</span></h2>
+        <div class="hint">结存 = 客户系统「合格品数量」（期初 + 已收货 − 已发货 − 其他发出，已核过账）；在检 = 待检不可动。</div>
+        <div class="scroll"><table id="vmiTb">
+          <thead><tr><th>料号</th><th>零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">结存</th><th class="n">已发货</th><th class="n hide-m">其他发出</th></tr></thead>
+          <tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="page" id="p-wh">
+      <div class="card">
+        <h2>外协仓（供应商处）<span class="tag gray" id="whTag" style="font-weight:500">—</span></h2>
+        <div class="hint">供应商在 <a href="waihu-stock.html" style="color:#b91c1c;font-weight:600">外协仓结存上报页</a> 自填「本次出货 / 期末结余」→ 邮件 → 自动写台账。<span id="whMissing"></span></div>
+        <div class="scroll"><table id="whTb">
+          <thead><tr><th>外协厂</th><th>零件</th><th class="n">最近出货</th><th class="n">期末结余</th><th class="n">累计出货</th><th>上报日期</th></tr></thead>
+          <tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="page" id="p-demand">
+      <div class="card">
+        <h2>客户需求 / 消耗节奏</h2>
+        <div class="hint">暂未在客户系统里找到「要货 / 拉动计划」报表 → 先用本月<b>已发货数量</b>做需求代理：日均 = 已发货 ÷ 已过天数，可支撑天数 = 结存 ÷ 日均。</div>
+        <div class="scroll"><table id="demTb">
+          <thead><tr><th>料号</th><th>零件</th><th class="n">本月已发货</th><th class="n">日均</th><th class="n">结存</th><th class="n">可支撑天数</th><th>状态</th></tr></thead>
+          <tbody></tbody></table></div>
+      </div>
+    </section>
+
+    <section class="page" id="p-upload">
+      <div class="mods">
+        <a class="mod" href="waihu-stock.html" target="_blank"><b>外协仓结存上报 ↗</b><p>互盛 / 诚丰 / 新久玥 / 顺拓 共用一页，选公司后填出货、结余</p></a>
+        <a class="mod" href="supplier-husheng.html" target="_blank"><b>宁波互盛 · 月拉动 ↗</b><p>供应商月计划确认</p></a>
+        <a class="mod" href="supplier-chengfeng.html" target="_blank"><b>江苏诚丰 · 月拉动 ↗</b><p>供应商月计划确认</p></a>
+        <a class="mod" href="supplier-xinjiuyue.html" target="_blank"><b>新久玥 · 月拉动 ↗</b><p>供应商月计划确认</p></a>
+        <a class="mod" href="supplier-shuntuo.html" target="_blank"><b>常州顺拓 · 月拉动 ↗</b><p>供应商月计划确认</p></a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<script>
+const TITLES = {overview:'总览', vmi:'VMI 库存（客户处）', wh:'外协仓（供应商处）', demand:'客户需求 / 消耗', upload:'供应商上报'};
+function nfmt(n){ if(n===null||n===undefined||isNaN(n)) return '—'; return Number(n).toLocaleString('en-US',{maximumFractionDigits:0}); }
+async function loadJSON(u){ try{ const r=await fetch(u+'?t='+Date.now()); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
+function route(){
+  const k=(location.hash||'#overview').slice(1);
+  const key=TITLES[k]?k:'overview';
+  document.querySelectorAll('section.page').forEach(s=>s.classList.toggle('on', s.id==='p-'+key));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on', a.dataset.k===key));
+  document.getElementById('title').textContent=TITLES[key];
+  window.scrollTo(0,0);
+}
+window.addEventListener('hashchange', route);
+
+(async () => {
+  const [vmi, wh] = await Promise.all([loadJSON('data/vmi.json'), loadJSON('data/waihu_stock.json')]);
+  const parts=(vmi&&vmi.parts)||[];
+  const now=new Date(), day=now.getDate();
+
+  // KPI
+  const tBal=parts.reduce((s,p)=>s+(p.qualified||0),0);
+  const tIns=parts.reduce((s,p)=>s+(p.inspect||0),0);
+  const tShp=parts.reduce((s,p)=>s+(p.shipped||0),0);
+  const sup=(wh&&wh.suppliers)||{};
+  const whRows=[]; Object.keys(sup).forEach(n=>(sup[n]||[]).forEach(r=>whRows.push({sup:n,...r})));
+  const tWh=whRows.reduce((s,r)=>s+(r.balance||0),0);
+  const risky=parts.filter(p=>{const per=day?(p.shipped||0)/day:0; return (p.qualified||0)<=0 || (per>0 && (p.qualified||0)/per<3);}).length;
+  document.getElementById('kpis').innerHTML=[
+    ['VMI 结存合计', nfmt(tBal), '件'],
+    ['在检（不可动）', nfmt(tIns), '件'],
+    ['本月已发货', nfmt(tShp), '件'],
+    ['外协仓结余', nfmt(tWh), '件'],
+    ['缺货风险零件', risky, '个'],
+  ].map(k=>`<div class="kpi"><div class="l">${k[0]}</div><div class="v">${k[1]}<small>${k[2]}</small></div></div>`).join('');
+  document.getElementById('meta').textContent = vmi ? `${vmi.plant} · ${vmi.month} · ${parts.length} 件 ｜ 供应商 ${vmi.vendor}` : '暂无 VMI 数据';
+
+  // VMI 表
+  document.querySelector('#vmiTb tbody').innerHTML = parts.map(p=>`<tr class="${(p.qualified||0)<=0?'zero':''}">
+      <td class="pn">${p.pn}</td><td>${p.desc}</td>
+      <td class="n">${nfmt(p.open)}</td><td class="n">${nfmt(p.recv)}</td>
+      <td class="n">${p.inspect?('<b>'+nfmt(p.inspect)+'</b>'):'0'}</td>
+      <td class="n"><b>${nfmt(p.qualified)}</b></td>
+      <td class="n">${nfmt(p.shipped)}</td><td class="n hide-m">${nfmt(p.other)}</td></tr>`).join('') || '<tr><td colspan="8">暂无数据</td></tr>';
+  document.getElementById('vmiTag').textContent = vmi ? (vmi.source||'').replace('byd_vmi_jinan_','').replace('.xlsx','') : '—';
+
+  // 需求/预警
+  const rows=parts.map(p=>{
+    const per=day?(p.shipped||0)/day:0;
+    const days=per>0?(p.qualified||0)/per:null;
+    let st='<span class="tag gray">无消耗</span>';
+    if(per>0){ if(days<3) st='<span class="tag">不足3天</span>'; else if(days<7) st='<span class="tag mid">不足7天</span>'; else st='<span class="tag ok">正常</span>'; }
+    else if((p.qualified||0)>0) st='<span class="tag ok">有货未出</span>'; else st='<span class="tag">零库存</span>';
+    return {p,per,days,st};
+  }).sort((a,b)=>(a.days===null?9999:a.days)-(b.days===null?9999:b.days));
+  const bodyHtml=rows.map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
+      <td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
+      <td class="n">${nfmt(r.p.shipped)}</td><td class="n">${r.per?r.per.toFixed(1):'—'}</td>
+      <td class="n"><b>${nfmt(r.p.qualified)}</b></td>
+      <td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('') || '<tr><td colspan="7">暂无数据</td></tr>';
+  document.querySelector('#demTb tbody').innerHTML=bodyHtml;
+  document.querySelector('#alertTb tbody').innerHTML=rows.slice(0,8).map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
+      <td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
+      <td class="n"><b>${nfmt(r.p.qualified)}</b></td><td class="n">${nfmt(r.p.shipped)}</td>
+      <td class="n">${r.per?r.per.toFixed(1):'—'}</td><td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('');
+
+  // 外协仓
+  document.getElementById('whTag').textContent = (wh&&wh.updated) ? ('更新 '+wh.updated.slice(0,16).replace('T',' ')) : '暂无上报';
+  const allSup=['宁波互盛','江苏诚丰','新久玥','常州顺拓'];
+  const missing=allSup.filter(s=>!sup[s]||!sup[s].length);
+  document.getElementById('whMissing').textContent = missing.length? ('未上报：'+missing.join(' / ')) : '';
+  document.querySelector('#whTb tbody').innerHTML = whRows.map(r=>`<tr>
+      <td class="pn">${r.sup}</td>
+      <td>${r.part}${r.mat?`<div style="font-size:11px;color:#8a8f98">${r.mat}</div>`:''}</td>
+      <td class="n">${nfmt(r.qty)}</td><td class="n"><b>${nfmt(r.balance)}</b></td>
+      <td class="n">${nfmt(r.cum_qty)}</td><td>${r.date||'—'}</td></tr>`).join('')
+    || '<tr><td colspan="6">还没有供应商上报 — 把「外协仓结存上报」链接发给 4 家外协厂</td></tr>';
+
+  document.getElementById('foot').innerHTML = `数据源：BYD 济南 WMS「报表 → VMI进销存报表」每日 08:30 自动抓取（cron）｜ 外协仓结存由供应商自报<br>页面生成 ${now.toLocaleString('zh-CN')}`;
+  route();
+})();
+</script>
+</body>
+</html>
