@@ -114,10 +114,10 @@
     <section class="page" id="p-vmi">
       <div class="card">
         <h2>VMI 库存（客户处）<span class="tag gray" id="vmiTag" style="font-weight:500">—</span></h2>
-        <div class="hint">结存 = 客户系统「合格品数量」（期初 + 已收货 − 已发货 − 其他发出）。在检 = 待检不可动。筛基地：</div>
+        <div class="hint">口径全部照抄客户系统，不做换算：<b>结存 = 合格品数量</b>（可发可用）｜<b>在检</b> = 待检不可动 ｜ 账面关系：期初 + 已收货 − 已发货 − 其他发出 − 不良品已退 = 合格品 + 在检 + 不良品。筛基地：</div>
         <div class="chips" id="chips"></div>
         <div class="scroll"><table id="vmiTb">
-          <thead><tr><th>基地</th><th>工厂</th><th>料号</th><th>零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">结存</th><th class="n">已发货</th></tr></thead>
+          <thead><tr><th>基地</th><th>工厂</th><th>料号</th><th>零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">不良已退</th><th class="n">转移</th><th class="n">结存</th><th class="n">已发货</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -205,8 +205,9 @@ function render(){
       <td class="pn">${p.pn}</td><td>${p.desc}</td>
       <td class="n">${nfmt(p.open)}</td><td class="n">${nfmt(p.recv)}</td>
       <td class="n">${p.inspect?('<b>'+nfmt(p.inspect)+'</b>'):'0'}</td>
+      <td class="n">${nfmt(p.ngRet)}</td><td class="n">${nfmt(p.transfer)}</td>
       <td class="n"><b>${nfmt(p.qualified)}</b></td><td class="n">${nfmt(p.shipped)}</td></tr>`).join('')
-    || '<tr><td colspan="9">暂无数据</td></tr>';
+    || '<tr><td colspan="11">暂无数据</td></tr>';
 
   // 需求 / 预警
   const rows=rowsOf();
