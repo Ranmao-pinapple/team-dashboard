@@ -49,6 +49,20 @@
   section.page{display:none}
   section.page.on{display:block}
   .chips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 10px}
+  th.cfh{cursor:pointer;user-select:none;white-space:nowrap}
+  th.cfh:hover{color:#b91c1c}
+  th.cfh.act{color:#b91c1c;background:#fdecec}
+  th.cfh::after{content:" ▾";font-size:10px;opacity:.55}
+  .cfbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 8px;font-size:12px;color:#6b7280}
+  .cfbar .pill{background:#fdecec;color:#b91c1c;border:1px solid #f5c2c2;border-radius:20px;padding:2px 9px;font-weight:600}
+  .cfbar a{color:#b91c1c;cursor:pointer;font-weight:600}
+  .cfbox{position:absolute;z-index:99;background:#fff;border:1px solid #d8dbdf;border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:6px;min-width:210px;max-width:340px}
+  .cfbox input{width:100%;box-sizing:border-box;padding:6px 8px;border:1px solid #d8dbdf;border-radius:6px;font-size:12px;margin-bottom:6px}
+  .cfbox ul{list-style:none;margin:0;padding:0;max-height:280px;overflow:auto}
+  .cfbox li{padding:6px 8px;font-size:12.5px;border-radius:5px;cursor:pointer;display:flex;justify-content:space-between;gap:10px}
+  .cfbox li:hover{background:#f4f5f7}
+  .cfbox li.on{background:#fdecec;color:#b91c1c;font-weight:700}
+  .cfbox li span.c{color:#9aa1a9;font-size:11px;flex:none}
   .chip{font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:20px;background:#fff;color:#35373b;cursor:pointer}
   .chip.on{background:#fde8e8;border-color:#f5b5b5;color:#b91c1c;font-weight:700}
   .chip b{font-weight:700}
@@ -116,9 +130,9 @@
         <h2>VMI 库存（客户处）<span class="tag gray" id="vmiTag" style="font-weight:500">—</span></h2>
         <div class="hint">口径全部照抄客户系统，不做换算：<b>结存 = 合格品数量</b>（可发可用）｜<b>在检</b> = 待检不可动 ｜ 账面关系：期初 + 已收货 − 已发货 − 其他发出 − 不良品已退 = 合格品 + 在检 + 不良品。筛基地：</div>
         <div class="chips" id="chips"></div>
-        <div style="margin:0 0 8px"><input id="q" placeholder="搜料号 / 零件名 / 基地 / 工厂" oninput="Q=this.value.trim();render()" style="width:100%;max-width:340px;padding:7px 10px;border:1px solid #d8dbdf;border-radius:6px;font-size:13px"></div>
+        <div id="cfbar" class="cfbar"></div>
         <div class="scroll"><table id="vmiTb">
-          <thead><tr><th>基地</th><th>工厂</th><th>料号</th><th>零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">不良已退</th><th class="n">转移</th><th class="n">结存</th><th class="n">已发货</th><th class="n">日均</th><th class="n">可支撑</th><th>状态</th></tr></thead>
+          <thead><tr><th class="cfh" data-i="0">基地</th><th class="cfh" data-i="1">工厂</th><th class="cfh" data-i="2">料号</th><th class="cfh" data-i="3">零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">不良已退</th><th class="n">转移</th><th class="n">结存</th><th class="n">已发货</th><th class="n">日均</th><th class="n">可支撑</th><th>状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -164,7 +178,47 @@
 
 <script>
 const TITLES = {overview:'总览', vmi:'VMI 库存（客户处）', wh:'外协仓（供应商处）', demand:'客户需求 / 消耗', upload:'供应商上报'};
-let BASES=[], PARTS=[], CUR='全部', Q='';
+let BASES=[], PARTS=[], CUR='全部';
+// 列筛选：0 基地 / 1 工厂 / 2 料号 / 3 零件（点表头弹下拉）
+let CF={};
+const COLKEY={0:'baseName',1:'plant',2:'pn',3:'desc'};
+function cfPass(p,skip){
+  for(const j in CF){ if(skip!==undefined && +j===+skip) continue;
+    if(CF[j] && String(p[COLKEY[j]]||'—')!==CF[j]) return false; }
+  return true;
+}
+function closeFilter(){ document.querySelectorAll('.cfbox').forEach(b=>b.remove()); }
+function openFilter(i, th){
+  const same = th.classList.contains('act');
+  closeFilter();
+  if(same && CF[i]){ delete CF[i]; render(); return; }
+  const src=(CUR==='全部'?PARTS:PARTS.filter(p=>(p.baseName||'')===CUR)).filter(p=>cfPass(p,i));
+  const cnt={}; src.forEach(p=>{const v=String(p[COLKEY[i]]||'—'); cnt[v]=(cnt[v]||0)+1;});
+  const vals=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]);
+  const box=document.createElement('div'); box.className='cfbox';
+  const r=th.getBoundingClientRect();
+  box.style.left=(window.scrollX+r.left)+'px'; box.style.top=(window.scrollY+r.bottom+4)+'px';
+  box.innerHTML='<input id="cfin" placeholder="搜索该列取值…"><ul id="cful"></ul>';
+  const fill=(kw)=>{
+    const list=vals.filter(v=>!kw||v.toLowerCase().includes(kw.toLowerCase()));
+    document.getElementById('cful').innerHTML =
+      ['<li data-v=""'+(CF[i]?'':' class="on"')+'>全部 <span class="c">'+src.length+'</span></li>']
+      .concat(list.map(v=>'<li data-v="'+v.replace(/"/g,'&quot;')+'"'+(CF[i]===v?' class="on"':'')+'>'+v+'<span class="c">'+cnt[v]+'</span></li>')).join('');
+  };
+  document.body.appendChild(box); fill('');
+  document.getElementById('cfin').oninput=(e)=>fill(e.target.value);
+  document.getElementById('cfin').focus();
+  // ⚠️ 用委托: 在框内搜索会重绘 <li>, 逐个绑 onclick 会失效
+  box.addEventListener('click',(e)=>{
+    const li=e.target.closest('li'); if(!li) return;
+    e.stopPropagation();
+    const v=li.dataset.v;
+    if(!v) delete CF[i]; else CF[i]=v;
+    closeFilter(); render();
+  });
+}
+document.addEventListener('click',closeFilter);
+window.addEventListener('resize',closeFilter);
 function nfmt(n){ if(n===null||n===undefined||isNaN(n)) return '—'; return Number(n).toLocaleString('en-US',{maximumFractionDigits:0}); }
 async function loadJSON(u){ try{ const r=await fetch(u+'?t='+Date.now()); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
 function route(){
@@ -178,12 +232,10 @@ function route(){
 window.addEventListener('hashchange', route);
 
 function rowsOf(){
-  const ql=(Q||'').toLowerCase();
-  const src = (CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR))
-    .filter(p=>!ql || ((p.pn||'')+' '+(p.desc||'')+' '+(p.baseName||'')+' '+(p.plant||'')).toLowerCase().includes(ql));
+  const src = (CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR)).filter(p=>cfPass(p));
   const now=new Date(), day=now.getDate();
   return src.map(p=>{
-    const per=day?(p.shipped||0)/day:0;
+    const per=day?Math.max(0,p.shipped||0)/day:0;
     const days=per>0?(p.qualified||0)/per:null;
     let st='<span class="tag gray">无消耗</span>';
     if(per>0){ if(days<3) st='<span class="tag">不足3天</span>'; else if(days<7) st='<span class="tag mid">不足7天</span>'; else st='<span class="tag ok">正常</span>'; }
@@ -209,15 +261,24 @@ function render(){
     `<span class="chip ${CUR===n?'on':''}" onclick="setBase('${n}')">${n} <b>${c}</b></span>`).join('');
 
   // VMI 表
-  const ql=(Q||'').toLowerCase();
-  const src = (CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR))
-    .filter(p=>!ql || ((p.pn||'')+' '+(p.desc||'')+' '+(p.baseName||'')+' '+(p.plant||'')).toLowerCase().includes(ql));
+  const src = (CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR)).filter(p=>cfPass(p));
   const _vt=document.getElementById('vmiTag'); if(_vt) _vt.textContent = (CUR==='全部'?'':CUR+' · ')+src.length+' 条';
-  const stat=p=>{const per=day?(p.shipped||0)/day:0, dd=per>0?(p.qualified||0)/per:null;
+  const stat=p=>{const per=day?Math.max(0,p.shipped||0)/day:0, dd=per>0?(p.qualified||0)/per:null;
     let st='<span class="tag gray">无消耗</span>';
     if(per>0){ if(dd<3) st='<span class="tag">不足3天</span>'; else if(dd<7) st='<span class="tag mid">不足7天</span>'; else st='<span class="tag ok">正常</span>'; }
     else if((p.qualified||0)>0) st='<span class="tag ok">有货未出</span>'; else st='<span class="tag">零库存</span>';
     return {per,days:dd,st};};
+  // 表头下拉绑定 + 已选条件提示
+  document.querySelectorAll('#vmiTb thead th.cfh').forEach(th=>{
+    const i=th.dataset.i;
+    th.classList.toggle('act', !!CF[i]);
+    th.title = CF[i] ? ('已筛选：'+CF[i]+'（再点一次取消）') : '点击筛选';
+    th.onclick=(e)=>{ e.stopPropagation(); openFilter(i, th); };
+  });
+  const bar=document.getElementById('cfbar');
+  const pills=Object.keys(CF).map(i=>'<span class="pill">'+(['基地','工厂','料号','零件'][i])+'：'+CF[i]+'</span>').join('');
+  bar.innerHTML = pills ? (pills+' <a onclick="CF={};render()">清空筛选</a>') : '点表头「基地 / 工厂 / 料号 / 零件」可下拉筛选（带条数），可叠加';
+
   document.querySelector('#vmiTb tbody').innerHTML = src.map(p=>{const st=stat(p);return `<tr class="${(p.qualified||0)<=0?'zero':''}">
       <td>${p.baseName||''}</td><td>${p.plant||''}</td>
       <td class="pn">${p.pn}</td><td>${p.desc}</td>
