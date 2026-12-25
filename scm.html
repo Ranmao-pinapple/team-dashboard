@@ -32,7 +32,9 @@
   table{width:100%;border-collapse:collapse;font-size:12.5px}
   th{text-align:left;font-weight:600;color:var(--muted);border-bottom:1px solid var(--line);padding:7px 6px;white-space:nowrap;background:#fff;position:sticky;top:0}
   td{padding:6px;border-bottom:1px solid #f1f2f3;vertical-align:middle}
-  td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  td.n{text-align:center;font-variant-numeric:tabular-nums;white-space:nowrap}
+  th.n{text-align:center}
+  th.st,td.st{text-align:center}
   td.pn{font-weight:600;white-space:nowrap}
   tr.zero td{color:#9aa0a6}
   .tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;background:#fde8e8;color:#b91c1c;font-weight:600}
@@ -61,6 +63,7 @@
   .cfbar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 8px;font-size:12px;color:#6b7280}
   .cfbar .pill{background:#fdecec;color:#b91c1c;border:1px solid #f5c2c2;border-radius:20px;padding:2px 9px;font-weight:600}
   .cfbar a{color:#b91c1c;cursor:pointer;font-weight:600}
+  .cfbox ul{max-height:300px;overflow:auto}
   .cfbox{position:absolute;z-index:99;background:#fff;border:1px solid #d8dbdf;border-radius:8px;box-shadow:0 8px 22px rgba(0,0,0,.14);padding:6px;min-width:210px;max-width:340px}
   .cfbox input{width:100%;box-sizing:border-box;padding:6px 8px;border:1px solid #d8dbdf;border-radius:6px;font-size:12px;margin-bottom:6px}
   .cfbox ul{list-style:none;margin:0;padding:0;max-height:280px;overflow:auto}
@@ -124,7 +127,7 @@
         <h2>需要盯的零件</h2>
         <div class="hint">按「可支撑天数」升序，结存 0 或不足 3 天的排在最前面。</div>
         <div class="scroll"><table id="alertTb">
-          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n sh" data-t="alert" data-k="qualified" onclick="toggleSort('alert','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="shipped" onclick="toggleSort('alert','shipped')">本月已发货<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="per" onclick="toggleSort('alert','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="days" onclick="toggleSort('alert','days')">可支撑天数<span class="ar">▾</span></th><th>状态</th></tr></thead>
+          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n sh" data-t="alert" data-k="qualified" onclick="toggleSort('alert','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="shipped" onclick="toggleSort('alert','shipped')">本月已发货<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="per" onclick="toggleSort('alert','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="days" onclick="toggleSort('alert','days')">可支撑天数<span class="ar">▾</span></th><th class="cfh st" data-i="4">状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
       <div class="foot" id="foot"></div>
@@ -137,7 +140,7 @@
         <div class="chips" id="chips"></div>
         <div id="cfbar" class="cfbar"></div>
         <div class="scroll"><table id="vmiTb">
-          <thead><tr><th class="cfh" data-i="0">基地</th><th class="cfh" data-i="1">工厂</th><th class="cfh" data-i="2">料号</th><th class="cfh" data-i="3">零件</th><th class="n sh" data-t="vmi" data-k="open" onclick="toggleSort('vmi','open')">期初<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="recv" onclick="toggleSort('vmi','recv')">已收货<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="inspect" onclick="toggleSort('vmi','inspect')">在检<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="ngRet" onclick="toggleSort('vmi','ngRet')">不良已退<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="transfer" onclick="toggleSort('vmi','transfer')">转移<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="qualified" onclick="toggleSort('vmi','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="shipped" onclick="toggleSort('vmi','shipped')">已发货<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="per" onclick="toggleSort('vmi','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="days" onclick="toggleSort('vmi','days')">可支撑<span class="ar">▾</span></th><th>状态</th></tr></thead>
+          <thead><tr><th class="cfh" data-i="0">基地</th><th class="cfh" data-i="1">工厂</th><th class="cfh" data-i="2">料号</th><th class="cfh" data-i="3">零件</th><th class="n sh" data-t="vmi" data-k="open" onclick="toggleSort('vmi','open')">期初<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="recv" onclick="toggleSort('vmi','recv')">已收货<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="inspect" onclick="toggleSort('vmi','inspect')">在检<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="ngRet" onclick="toggleSort('vmi','ngRet')">不良已退<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="transfer" onclick="toggleSort('vmi','transfer')">转移<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="qualified" onclick="toggleSort('vmi','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="shipped" onclick="toggleSort('vmi','shipped')">已发货<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="per" onclick="toggleSort('vmi','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="days" onclick="toggleSort('vmi','days')">可支撑<span class="ar">▾</span></th><th class="cfh st" data-i="4">状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -157,14 +160,14 @@
         <h2>按料号汇总（跨基地）</h2>
         <div class="hint">同一料号在多个基地分开建账，这里合起来看；<b>建议补货</b> = 补到 7 天用量（日均×7 − 结存，负数不补）。</div>
         <div class="scroll"><table id="aggTb">
-          <thead><tr><th>料号</th><th>零件</th><th class="n sh" data-t="agg" data-k="bases" onclick="toggleSort('agg','bases')">基地<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="bal" onclick="toggleSort('agg','bal')">结存<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="shp" onclick="toggleSort('agg','shp')">本月已发<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="per" onclick="toggleSort('agg','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="days" onclick="toggleSort('agg','days')">可支撑<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="need" onclick="toggleSort('agg','need')">建议补货<span class="ar">▾</span></th><th>状态</th></tr></thead>
+          <thead><tr><th>料号</th><th>零件</th><th class="n sh" data-t="agg" data-k="bases" onclick="toggleSort('agg','bases')">基地<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="bal" onclick="toggleSort('agg','bal')">结存<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="shp" onclick="toggleSort('agg','shp')">本月已发<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="per" onclick="toggleSort('agg','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="days" onclick="toggleSort('agg','days')">可支撑<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="need" onclick="toggleSort('agg','need')">建议补货<span class="ar">▾</span></th><th class="cfh st" data-i="4">状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
       <div class="card">
         <h2>客户需求 / 消耗节奏</h2>
         <div class="hint">暂未在客户系统里找到「要货 / 拉动计划」报表 → 先用本月<b>已发货数量</b>做需求代理：日均 = 已发货 ÷ 已过天数，可支撑天数 = 结存 ÷ 日均。</div>
         <div class="scroll"><table id="demTb">
-          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n sh" data-t="dem" data-k="shipped" onclick="toggleSort('dem','shipped')">本月已发货<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="per" onclick="toggleSort('dem','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="qualified" onclick="toggleSort('dem','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="days" onclick="toggleSort('dem','days')">可支撑天数<span class="ar">▾</span></th><th>状态</th></tr></thead>
+          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n sh" data-t="dem" data-k="shipped" onclick="toggleSort('dem','shipped')">本月已发货<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="per" onclick="toggleSort('dem','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="qualified" onclick="toggleSort('dem','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="days" onclick="toggleSort('dem','days')">可支撑天数<span class="ar">▾</span></th><th class="cfh st" data-i="4">状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -186,10 +189,18 @@ const TITLES = {overview:'总览', vmi:'VMI 库存（客户处）', wh:'外协�
 let BASES=[], PARTS=[], CUR='全部';
 // 列筛选：0 基地 / 1 工厂 / 2 料号 / 3 零件（点表头弹下拉）
 let CF={};
-const COLKEY={0:'baseName',1:'plant',2:'pn',3:'desc'};
+const COLKEY={0:'baseName',1:'plant',2:'pn',3:'desc',4:'__status'};
+// 第 5 列「状态」是算出来的, 不是数据字段
+function statusKey(p){
+  const day=new Date().getDate();
+  const per=day?Math.max(0,p.shipped||0)/day:0;
+  if(per>0){ const dd=(p.qualified||0)/per; return dd<3?'不足3天':(dd<7?'不足7天':'正常'); }
+  return (p.qualified||0)>0?'有货未出':'零库存';
+}
+function colVal(p,i){ return i==='4'||i===4 ? statusKey(p) : String(p[COLKEY[i]]||'—'); }
 function cfPass(p,skip){
   for(const j in CF){ if(skip!==undefined && +j===+skip) continue;
-    if(CF[j] && String(p[COLKEY[j]]||'—')!==CF[j]) return false; }
+    if(CF[j] && colVal(p,j)!==CF[j]) return false; }
   return true;
 }
 let SORT={};   // {表:{指标,方向}} 方向 +1 升序 / -1 降序
@@ -225,11 +236,13 @@ function openFilter(i, th){
   closeFilter();
   if(same && CF[i]){ delete CF[i]; render(); return; }
   const src=(CUR==='全部'?PARTS:PARTS.filter(p=>(p.baseName||'')===CUR)).filter(p=>cfPass(p,i));
-  const cnt={}; src.forEach(p=>{const v=String(p[COLKEY[i]]||'—'); cnt[v]=(cnt[v]||0)+1;});
+  const cnt={}; src.forEach(p=>{const v=colVal(p,i); cnt[v]=(cnt[v]||0)+1;});
   const vals=Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]);
   const box=document.createElement('div'); box.className='cfbox';
   const r=th.getBoundingClientRect();
-  box.style.left=(window.scrollX+r.left)+'px'; box.style.top=(window.scrollY+r.bottom+4)+'px';
+  const maxL=window.scrollX+Math.max(8,window.innerWidth-260);
+  box.style.left=Math.min(window.scrollX+r.left, maxL)+'px';
+  box.style.top=(window.scrollY+r.bottom+4)+'px';   // 靠右/靠下的列表由 CSS max-height 兜住
   box.innerHTML='<input id="cfin" placeholder="搜索该列取值…"><ul id="cful"></ul>';
   const fill=(kw)=>{
     const list=vals.filter(v=>!kw||v.toLowerCase().includes(kw.toLowerCase()));
@@ -295,21 +308,19 @@ function render(){
   // VMI 表
   const src = (CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR)).filter(p=>cfPass(p));
   const _vt=document.getElementById('vmiTag'); if(_vt) _vt.textContent = (CUR==='全部'?'':CUR+' · ')+src.length+' 条';
+  const tagOf=(k)=> k==='不足3天'?'<span class="tag">'+k+'</span>': k==='不足7天'?'<span class="tag mid">'+k+'</span>': k==='正常'||k==='有货未出'?'<span class="tag ok">'+k+'</span>': k==='无消耗'?'<span class="tag gray">'+k+'</span>':'<span class="tag">'+k+'</span>';
   const stat=p=>{const per=day?Math.max(0,p.shipped||0)/day:0, dd=per>0?(p.qualified||0)/per:null;
-    let st='<span class="tag gray">无消耗</span>';
-    if(per>0){ if(dd<3) st='<span class="tag">不足3天</span>'; else if(dd<7) st='<span class="tag mid">不足7天</span>'; else st='<span class="tag ok">正常</span>'; }
-    else if((p.qualified||0)>0) st='<span class="tag ok">有货未出</span>'; else st='<span class="tag">零库存</span>';
-    return {per,days:dd,st};};
+    return {per,days:dd,st:tagOf(statusKey(p))};};
   // 表头下拉绑定 + 已选条件提示
-  document.querySelectorAll('#vmiTb thead th.cfh').forEach(th=>{
+  document.querySelectorAll('thead th.cfh').forEach(th=>{
     const i=th.dataset.i;
     th.classList.toggle('act', !!CF[i]);
     th.title = CF[i] ? ('已筛选：'+CF[i]+'（再点一次取消）') : '点击筛选';
     th.onclick=(e)=>{ e.stopPropagation(); openFilter(i, th); };
   });
   const bar=document.getElementById('cfbar');
-  const pills=Object.keys(CF).map(i=>'<span class="pill">'+(['基地','工厂','料号','零件'][i])+'：'+CF[i]+'</span>').join('');
-  bar.innerHTML = pills ? (pills+' <a onclick="CF={};render()">清空筛选</a>') : '点表头「基地 / 工厂 / 料号 / 零件」可下拉筛选（带条数），可叠加';
+  const pills=Object.keys(CF).map(i=>'<span class="pill">'+(['基地','工厂','料号','零件','状态'][i])+'：'+CF[i]+'</span>').join('');
+  bar.innerHTML = pills ? (pills+' <a onclick="CF={};render()">清空筛选</a>') : '点表头「基地 / 工厂 / 料号 / 零件 / 状态」可下拉筛选（带条数），可叠加';
 
   const vsrc=applySort(src,'vmi',{open:p=>p.open,recv:p=>p.recv,inspect:p=>p.inspect,ngRet:p=>p.ngRet,transfer:p=>p.transfer,
     qualified:p=>p.qualified,shipped:p=>p.shipped,per:p=>(day?Math.max(0,p.shipped||0)/day:0),
@@ -322,7 +333,7 @@ function render(){
       <td class="n">${nfmt(p.ngRet)}</td><td class="n">${nfmt(p.transfer)}</td>
       <td class="n"><b>${nfmt(p.qualified)}</b></td><td class="n">${nfmt(p.shipped)}</td>
       <td class="n">${st.per?st.per.toFixed(1):'—'}</td>
-      <td class="n">${st.days===null?'—':st.days.toFixed(1)}</td><td>${st.st}</td></tr>`;}).join('')
+      <td class="n">${st.days===null?'—':st.days.toFixed(1)}</td><td class="st">${st.st}</td></tr>`;}).join('')
     || '<tr><td colspan="14">暂无数据</td></tr>';
 
   // 需求 / 预警
@@ -343,18 +354,18 @@ function render(){
       <td class="pn">${o.pn}</td><td>${o.desc||''}</td><td class="n">${o.bases.size}</td>
       <td class="n"><b>${nfmt(o.bal)}</b></td><td class="n">${nfmt(o.shp)}</td><td class="n">${o.per?o.per.toFixed(1):'—'}</td>
       <td class="n">${o.days===null?'—':o.days.toFixed(1)}</td><td class="n">${o.need?('<b>'+nfmt(o.need)+'</b>'):'—'}</td>
-      <td>${aggSt(o)}</td></tr>`).join('') || '<tr><td colspan="9">暂无数据</td></tr>';
+      <td class="st">${aggSt(o)}</td></tr>`).join('') || '<tr><td colspan="9">暂无数据</td></tr>';
 
   document.querySelector('#demTb tbody').innerHTML=rowsD.map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
       <td>${r.p.baseName||''}</td><td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
       <td class="n">${nfmt(r.p.shipped)}</td><td class="n">${r.per?r.per.toFixed(1):'—'}</td>
       <td class="n"><b>${nfmt(r.p.qualified)}</b></td>
-      <td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('')
+      <td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td class="st">${r.st}</td></tr>`).join('')
     || '<tr><td colspan="8">暂无数据</td></tr>';
   document.querySelector('#alertTb tbody').innerHTML=rowsA.slice(0,12).map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
       <td>${r.p.baseName||''}</td><td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
       <td class="n"><b>${nfmt(r.p.qualified)}</b></td><td class="n">${nfmt(r.p.shipped)}</td>
-      <td class="n">${r.per?r.per.toFixed(1):'—'}</td><td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('');
+      <td class="n">${r.per?r.per.toFixed(1):'—'}</td><td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td class="st">${r.st}</td></tr>`).join('');
   markSort();
 }
 function setBase(k){ CUR=k; render(); }
