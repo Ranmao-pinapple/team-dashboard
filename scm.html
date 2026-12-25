@@ -49,6 +49,11 @@
   section.page{display:none}
   section.page.on{display:block}
   .chips{display:flex;gap:6px;flex-wrap:wrap;margin:2px 0 10px}
+  th.sh{cursor:pointer;user-select:none;white-space:nowrap}
+  th.sh .ar{display:inline-block;width:10px;margin-left:3px;color:#c3c7cc;font-size:10px}
+  th.sh:hover{color:#b91c1c}
+  th.sh.act{color:#b91c1c}
+  th.sh.act .ar{color:#b91c1c}
   th.cfh{cursor:pointer;user-select:none;white-space:nowrap}
   th.cfh:hover{color:#b91c1c}
   th.cfh.act{color:#b91c1c;background:#fdecec}
@@ -112,14 +117,14 @@
         <h2>各基地结存</h2>
         <div class="hint">点基地名可跳到该基地的明细。</div>
         <div class="scroll"><table id="baseTb">
-          <thead><tr><th>基地</th><th>工厂</th><th class="n">零件数</th><th class="n">结存</th><th class="n">在检</th><th class="n">本月已发货</th><th>抓取时间</th></tr></thead>
+          <thead><tr><th>基地</th><th>工厂</th><th class="n sh" data-t="base" data-k="count" onclick="toggleSort('base','count')">零件数<span class="ar">▾</span></th><th class="n sh" data-t="base" data-k="balance" onclick="toggleSort('base','balance')">结存<span class="ar">▾</span></th><th class="n sh" data-t="base" data-k="inspect" onclick="toggleSort('base','inspect')">在检<span class="ar">▾</span></th><th class="n sh" data-t="base" data-k="shipped" onclick="toggleSort('base','shipped')">本月已发货<span class="ar">▾</span></th><th>抓取时间</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
       <div class="card">
         <h2>需要盯的零件</h2>
         <div class="hint">按「可支撑天数」升序，结存 0 或不足 3 天的排在最前面。</div>
         <div class="scroll"><table id="alertTb">
-          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n">结存</th><th class="n">本月已发货</th><th class="n">日均</th><th class="n">可支撑天数</th><th>状态</th></tr></thead>
+          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n sh" data-t="alert" data-k="qualified" onclick="toggleSort('alert','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="shipped" onclick="toggleSort('alert','shipped')">本月已发货<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="per" onclick="toggleSort('alert','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="alert" data-k="days" onclick="toggleSort('alert','days')">可支撑天数<span class="ar">▾</span></th><th>状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
       <div class="foot" id="foot"></div>
@@ -132,7 +137,7 @@
         <div class="chips" id="chips"></div>
         <div id="cfbar" class="cfbar"></div>
         <div class="scroll"><table id="vmiTb">
-          <thead><tr><th class="cfh" data-i="0">基地</th><th class="cfh" data-i="1">工厂</th><th class="cfh" data-i="2">料号</th><th class="cfh" data-i="3">零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">不良已退</th><th class="n">转移</th><th class="n">结存</th><th class="n">已发货</th><th class="n">日均</th><th class="n">可支撑</th><th>状态</th></tr></thead>
+          <thead><tr><th class="cfh" data-i="0">基地</th><th class="cfh" data-i="1">工厂</th><th class="cfh" data-i="2">料号</th><th class="cfh" data-i="3">零件</th><th class="n sh" data-t="vmi" data-k="open" onclick="toggleSort('vmi','open')">期初<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="recv" onclick="toggleSort('vmi','recv')">已收货<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="inspect" onclick="toggleSort('vmi','inspect')">在检<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="ngRet" onclick="toggleSort('vmi','ngRet')">不良已退<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="transfer" onclick="toggleSort('vmi','transfer')">转移<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="qualified" onclick="toggleSort('vmi','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="shipped" onclick="toggleSort('vmi','shipped')">已发货<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="per" onclick="toggleSort('vmi','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="vmi" data-k="days" onclick="toggleSort('vmi','days')">可支撑<span class="ar">▾</span></th><th>状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -152,14 +157,14 @@
         <h2>按料号汇总（跨基地）</h2>
         <div class="hint">同一料号在多个基地分开建账，这里合起来看；<b>建议补货</b> = 补到 7 天用量（日均×7 − 结存，负数不补）。</div>
         <div class="scroll"><table id="aggTb">
-          <thead><tr><th>料号</th><th>零件</th><th class="n">基地</th><th class="n">结存</th><th class="n">本月已发</th><th class="n">日均</th><th class="n">可支撑</th><th class="n">建议补货</th><th>状态</th></tr></thead>
+          <thead><tr><th>料号</th><th>零件</th><th class="n sh" data-t="agg" data-k="bases" onclick="toggleSort('agg','bases')">基地<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="bal" onclick="toggleSort('agg','bal')">结存<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="shp" onclick="toggleSort('agg','shp')">本月已发<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="per" onclick="toggleSort('agg','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="days" onclick="toggleSort('agg','days')">可支撑<span class="ar">▾</span></th><th class="n sh" data-t="agg" data-k="need" onclick="toggleSort('agg','need')">建议补货<span class="ar">▾</span></th><th>状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
       <div class="card">
         <h2>客户需求 / 消耗节奏</h2>
         <div class="hint">暂未在客户系统里找到「要货 / 拉动计划」报表 → 先用本月<b>已发货数量</b>做需求代理：日均 = 已发货 ÷ 已过天数，可支撑天数 = 结存 ÷ 日均。</div>
         <div class="scroll"><table id="demTb">
-          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n">本月已发货</th><th class="n">日均</th><th class="n">结存</th><th class="n">可支撑天数</th><th>状态</th></tr></thead>
+          <thead><tr><th>基地</th><th>料号</th><th>零件</th><th class="n sh" data-t="dem" data-k="shipped" onclick="toggleSort('dem','shipped')">本月已发货<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="per" onclick="toggleSort('dem','per')">日均<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="qualified" onclick="toggleSort('dem','qualified')">结存<span class="ar">▾</span></th><th class="n sh" data-t="dem" data-k="days" onclick="toggleSort('dem','days')">可支撑天数<span class="ar">▾</span></th><th>状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -186,6 +191,33 @@ function cfPass(p,skip){
   for(const j in CF){ if(skip!==undefined && +j===+skip) continue;
     if(CF[j] && String(p[COLKEY[j]]||'—')!==CF[j]) return false; }
   return true;
+}
+let SORT={};   // {表:{指标,方向}} 方向 +1 升序 / -1 降序
+function toggleSort(t,k){
+  const cur=SORT[t];
+  if(cur && cur.k===k) SORT[t]={k,dir:-cur.dir};   // 再点一次反向
+  else SORT[t]={k,dir:-1};                          // 新列默认降序(最大在前)
+  render();
+}
+function applySort(arr,t,g){
+  const s=SORT[t]; if(!s||!g||!g[s.k]) return arr;
+  const f=g[s.k];
+  return arr.slice().sort((a,b)=>{
+    let x=f(a), y=f(b);
+    if(x===null||x===undefined||isNaN(x)) x=null;
+    if(y===null||y===undefined||isNaN(y)) y=null;
+    if(x===null&&y===null) return 0;
+    if(x===null) return 1;      // 空值(无消耗)永远垫底
+    if(y===null) return -1;
+    return (x-y)*s.dir || 0;
+  });
+}
+function markSort(){
+  document.querySelectorAll('th.sh').forEach(th=>{
+    const s=SORT[th.dataset.t], on=s && s.k===th.dataset.k;
+    th.classList.toggle('act',!!on);
+    const ar=th.querySelector('.ar'); if(ar) ar.textContent = on ? (s.dir>0?'▲':'▼') : '▾';
+  });
 }
 function closeFilter(){ document.querySelectorAll('.cfbox').forEach(b=>b.remove()); }
 function openFilter(i, th){
@@ -247,7 +279,7 @@ function rowsOf(){
 function render(){
   const day=new Date().getDate();
   // 基地汇总表
-  document.querySelector('#baseTb tbody').innerHTML = BASES.map(b=>`<tr>
+  document.querySelector('#baseTb tbody').innerHTML = applySort(BASES,'base',{count:b=>b.count,balance:b=>b.balance,inspect:b=>b.inspect,shipped:b=>b.shipped}).map(b=>`<tr>
       <td class="pn"><a href="#" onclick="setBase('${b.name}');location.hash='#vmi';return false;" style="color:#b91c1c">${b.name}</a></td>
       <td>${(b.plants||[]).join(' / ')||'—'}</td>
       <td class="n">${b.count}</td><td class="n"><b>${nfmt(b.balance)}</b></td>
@@ -279,7 +311,10 @@ function render(){
   const pills=Object.keys(CF).map(i=>'<span class="pill">'+(['基地','工厂','料号','零件'][i])+'：'+CF[i]+'</span>').join('');
   bar.innerHTML = pills ? (pills+' <a onclick="CF={};render()">清空筛选</a>') : '点表头「基地 / 工厂 / 料号 / 零件」可下拉筛选（带条数），可叠加';
 
-  document.querySelector('#vmiTb tbody').innerHTML = src.map(p=>{const st=stat(p);return `<tr class="${(p.qualified||0)<=0?'zero':''}">
+  const vsrc=applySort(src,'vmi',{open:p=>p.open,recv:p=>p.recv,inspect:p=>p.inspect,ngRet:p=>p.ngRet,transfer:p=>p.transfer,
+    qualified:p=>p.qualified,shipped:p=>p.shipped,per:p=>(day?Math.max(0,p.shipped||0)/day:0),
+    days:p=>{const pv=day?Math.max(0,p.shipped||0)/day:0; return pv>0?(p.qualified||0)/pv:null;}});
+  document.querySelector('#vmiTb tbody').innerHTML = vsrc.map(p=>{const st=stat(p);return `<tr class="${(p.qualified||0)<=0?'zero':''}">
       <td>${p.baseName||''}</td><td>${p.plant||''}</td>
       <td class="pn">${p.pn}</td><td>${p.desc}</td>
       <td class="n">${nfmt(p.open)}</td><td class="n">${nfmt(p.recv)}</td>
@@ -292,6 +327,8 @@ function render(){
 
   // 需求 / 预警
   const rows=rowsOf();
+  const rowsD=applySort(rows,'dem',{shipped:r=>r.p.shipped,per:r=>r.per,qualified:r=>r.p.qualified,days:r=>r.days});
+  const rowsA=applySort(rows,'alert',{qualified:r=>r.p.qualified,shipped:r=>r.p.shipped,per:r=>r.per,days:r=>r.days});
   // 跨基地按料号汇总
   const am={};
   rows.forEach(r=>{const k=r.p.pn; const o=am[k]||(am[k]={pn:k,desc:r.p.desc,bases:new Set(),bal:0,shp:0,per:0});
@@ -301,22 +338,24 @@ function render(){
     .sort((a,b)=>(a.days===null?9999:a.days)-(b.days===null?9999:b.days));
   const aggSt=o=>{const d=o.days; if(d===null) return '<span class="tag gray">无消耗</span>';
     return d<3?'<span class="tag">不足3天</span>':d<7?'<span class="tag mid">不足7天</span>':'<span class="tag ok">正常</span>';};
-  document.querySelector('#aggTb tbody').innerHTML=agg.map(o=>`<tr class="${o.bal<=0?'zero':''}">
+  const aggS=applySort(agg,'agg',{bases:o=>o.bases.size,bal:o=>o.bal,shp:o=>o.shp,per:o=>o.per,days:o=>o.days,need:o=>o.need});
+  document.querySelector('#aggTb tbody').innerHTML=aggS.map(o=>`<tr class="${o.bal<=0?'zero':''}">
       <td class="pn">${o.pn}</td><td>${o.desc||''}</td><td class="n">${o.bases.size}</td>
       <td class="n"><b>${nfmt(o.bal)}</b></td><td class="n">${nfmt(o.shp)}</td><td class="n">${o.per?o.per.toFixed(1):'—'}</td>
       <td class="n">${o.days===null?'—':o.days.toFixed(1)}</td><td class="n">${o.need?('<b>'+nfmt(o.need)+'</b>'):'—'}</td>
       <td>${aggSt(o)}</td></tr>`).join('') || '<tr><td colspan="9">暂无数据</td></tr>';
 
-  document.querySelector('#demTb tbody').innerHTML=rows.map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
+  document.querySelector('#demTb tbody').innerHTML=rowsD.map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
       <td>${r.p.baseName||''}</td><td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
       <td class="n">${nfmt(r.p.shipped)}</td><td class="n">${r.per?r.per.toFixed(1):'—'}</td>
       <td class="n"><b>${nfmt(r.p.qualified)}</b></td>
       <td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('')
     || '<tr><td colspan="8">暂无数据</td></tr>';
-  document.querySelector('#alertTb tbody').innerHTML=rows.slice(0,12).map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
+  document.querySelector('#alertTb tbody').innerHTML=rowsA.slice(0,12).map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
       <td>${r.p.baseName||''}</td><td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
       <td class="n"><b>${nfmt(r.p.qualified)}</b></td><td class="n">${nfmt(r.p.shipped)}</td>
       <td class="n">${r.per?r.per.toFixed(1):'—'}</td><td class="n">${r.days===null?'—':r.days.toFixed(1)}</td><td>${r.st}</td></tr>`).join('');
+  markSort();
 }
 function setBase(k){ CUR=k; render(); }
 
