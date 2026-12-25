@@ -116,8 +116,9 @@
         <h2>VMI 库存（客户处）<span class="tag gray" id="vmiTag" style="font-weight:500">—</span></h2>
         <div class="hint">口径全部照抄客户系统，不做换算：<b>结存 = 合格品数量</b>（可发可用）｜<b>在检</b> = 待检不可动 ｜ 账面关系：期初 + 已收货 − 已发货 − 其他发出 − 不良品已退 = 合格品 + 在检 + 不良品。筛基地：</div>
         <div class="chips" id="chips"></div>
+        <div style="margin:0 0 8px"><input id="q" placeholder="搜料号 / 零件名 / 基地 / 工厂" oninput="Q=this.value.trim();render()" style="width:100%;max-width:340px;padding:7px 10px;border:1px solid #d8dbdf;border-radius:6px;font-size:13px"></div>
         <div class="scroll"><table id="vmiTb">
-          <thead><tr><th>基地</th><th>工厂</th><th>料号</th><th>零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">不良已退</th><th class="n">转移</th><th class="n">结存</th><th class="n">已发货</th></tr></thead>
+          <thead><tr><th>基地</th><th>工厂</th><th>料号</th><th>零件</th><th class="n">期初</th><th class="n">已收货</th><th class="n">在检</th><th class="n">不良已退</th><th class="n">转移</th><th class="n">结存</th><th class="n">已发货</th><th class="n">日均</th><th class="n">可支撑</th><th>状态</th></tr></thead>
           <tbody></tbody></table></div>
       </div>
     </section>
@@ -133,6 +134,13 @@
     </section>
 
     <section class="page" id="p-demand">
+      <div class="card">
+        <h2>按料号汇总（跨基地）</h2>
+        <div class="hint">同一料号在多个基地分开建账，这里合起来看；<b>建议补货</b> = 补到 7 天用量（日均×7 − 结存，负数不补）。</div>
+        <div class="scroll"><table id="aggTb">
+          <thead><tr><th>料号</th><th>零件</th><th class="n">基地</th><th class="n">结存</th><th class="n">本月已发</th><th class="n">日均</th><th class="n">可支撑</th><th class="n">建议补货</th><th>状态</th></tr></thead>
+          <tbody></tbody></table></div>
+      </div>
       <div class="card">
         <h2>客户需求 / 消耗节奏</h2>
         <div class="hint">暂未在客户系统里找到「要货 / 拉动计划」报表 → 先用本月<b>已发货数量</b>做需求代理：日均 = 已发货 ÷ 已过天数，可支撑天数 = 结存 ÷ 日均。</div>
@@ -156,7 +164,7 @@
 
 <script>
 const TITLES = {overview:'总览', vmi:'VMI 库存（客户处）', wh:'外协仓（供应商处）', demand:'客户需求 / 消耗', upload:'供应商上报'};
-let BASES=[], PARTS=[], CUR='全部';
+let BASES=[], PARTS=[], CUR='全部', Q='';
 function nfmt(n){ if(n===null||n===undefined||isNaN(n)) return '—'; return Number(n).toLocaleString('en-US',{maximumFractionDigits:0}); }
 async function loadJSON(u){ try{ const r=await fetch(u+'?t='+Date.now()); if(!r.ok) return null; return await r.json(); }catch(e){ return null; } }
 function route(){
@@ -170,7 +178,9 @@ function route(){
 window.addEventListener('hashchange', route);
 
 function rowsOf(){
-  const src = CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR);
+  const ql=(Q||'').toLowerCase();
+  const src = (CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR))
+    .filter(p=>!ql || ((p.pn||'')+' '+(p.desc||'')+' '+(p.baseName||'')+' '+(p.plant||'')).toLowerCase().includes(ql));
   const now=new Date(), day=now.getDate();
   return src.map(p=>{
     const per=day?(p.shipped||0)/day:0;
@@ -199,19 +209,43 @@ function render(){
     `<span class="chip ${CUR===n?'on':''}" onclick="setBase('${n}')">${n} <b>${c}</b></span>`).join('');
 
   // VMI 表
-  const src = CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR);
+  const ql=(Q||'').toLowerCase();
+  const src = (CUR==='全部' ? PARTS : PARTS.filter(p=>(p.baseName||'')===CUR))
+    .filter(p=>!ql || ((p.pn||'')+' '+(p.desc||'')+' '+(p.baseName||'')+' '+(p.plant||'')).toLowerCase().includes(ql));
   const _vt=document.getElementById('vmiTag'); if(_vt) _vt.textContent = (CUR==='全部'?'':CUR+' · ')+src.length+' 条';
-  document.querySelector('#vmiTb tbody').innerHTML = src.map(p=>`<tr class="${(p.qualified||0)<=0?'zero':''}">
+  const stat=p=>{const per=day?(p.shipped||0)/day:0, dd=per>0?(p.qualified||0)/per:null;
+    let st='<span class="tag gray">无消耗</span>';
+    if(per>0){ if(dd<3) st='<span class="tag">不足3天</span>'; else if(dd<7) st='<span class="tag mid">不足7天</span>'; else st='<span class="tag ok">正常</span>'; }
+    else if((p.qualified||0)>0) st='<span class="tag ok">有货未出</span>'; else st='<span class="tag">零库存</span>';
+    return {per,days:dd,st};};
+  document.querySelector('#vmiTb tbody').innerHTML = src.map(p=>{const st=stat(p);return `<tr class="${(p.qualified||0)<=0?'zero':''}">
       <td>${p.baseName||''}</td><td>${p.plant||''}</td>
       <td class="pn">${p.pn}</td><td>${p.desc}</td>
       <td class="n">${nfmt(p.open)}</td><td class="n">${nfmt(p.recv)}</td>
       <td class="n">${p.inspect?('<b>'+nfmt(p.inspect)+'</b>'):'0'}</td>
       <td class="n">${nfmt(p.ngRet)}</td><td class="n">${nfmt(p.transfer)}</td>
-      <td class="n"><b>${nfmt(p.qualified)}</b></td><td class="n">${nfmt(p.shipped)}</td></tr>`).join('')
-    || '<tr><td colspan="11">暂无数据</td></tr>';
+      <td class="n"><b>${nfmt(p.qualified)}</b></td><td class="n">${nfmt(p.shipped)}</td>
+      <td class="n">${st.per?st.per.toFixed(1):'—'}</td>
+      <td class="n">${st.days===null?'—':st.days.toFixed(1)}</td><td>${st.st}</td></tr>`;}).join('')
+    || '<tr><td colspan="14">暂无数据</td></tr>';
 
   // 需求 / 预警
   const rows=rowsOf();
+  // 跨基地按料号汇总
+  const am={};
+  rows.forEach(r=>{const k=r.p.pn; const o=am[k]||(am[k]={pn:k,desc:r.p.desc,bases:new Set(),bal:0,shp:0,per:0});
+    o.bases.add(r.p.baseName||''); o.bal+=(r.p.qualified||0); o.shp+=(r.p.shipped||0); o.per+=r.per;});
+  const agg=Object.values(am).map(o=>{const dd=o.per>0?o.bal/o.per:null;
+    return {...o, days:dd, need:o.per>0?Math.max(0,Math.round(o.per*7-o.bal)):0};})
+    .sort((a,b)=>(a.days===null?9999:a.days)-(b.days===null?9999:b.days));
+  const aggSt=o=>{const d=o.days; if(d===null) return '<span class="tag gray">无消耗</span>';
+    return d<3?'<span class="tag">不足3天</span>':d<7?'<span class="tag mid">不足7天</span>':'<span class="tag ok">正常</span>';};
+  document.querySelector('#aggTb tbody').innerHTML=agg.map(o=>`<tr class="${o.bal<=0?'zero':''}">
+      <td class="pn">${o.pn}</td><td>${o.desc||''}</td><td class="n">${o.bases.size}</td>
+      <td class="n"><b>${nfmt(o.bal)}</b></td><td class="n">${nfmt(o.shp)}</td><td class="n">${o.per?o.per.toFixed(1):'—'}</td>
+      <td class="n">${o.days===null?'—':o.days.toFixed(1)}</td><td class="n">${o.need?('<b>'+nfmt(o.need)+'</b>'):'—'}</td>
+      <td>${aggSt(o)}</td></tr>`).join('') || '<tr><td colspan="9">暂无数据</td></tr>';
+
   document.querySelector('#demTb tbody').innerHTML=rows.map(r=>`<tr class="${(r.p.qualified||0)<=0?'zero':''}">
       <td>${r.p.baseName||''}</td><td class="pn">${r.p.pn}</td><td>${r.p.desc}</td>
       <td class="n">${nfmt(r.p.shipped)}</td><td class="n">${r.per?r.per.toFixed(1):'—'}</td>
