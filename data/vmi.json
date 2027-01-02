@@ -1,5 +1,5 @@
 {
- "updated": 1798766634.478038,
+ "updated": 1798851050.9218478,
  "month": "2027-01",
  "bases": [
   {
@@ -17,7 +17,7 @@
    "shipped": 0.0,
    "source": "byd_vmi_shenshan_20270101_0921.xlsx",
    "ts": 1798766469.350027,
-   "stale": false,
+   "stale": true,
    "parts": [
     {
      "base": "shenshan",
@@ -1716,7 +1716,7 @@
    "shipped": 0.0,
    "source": "byd_vmi_changsha_20270101_0921.xlsx",
    "ts": 1798766497.6420312,
-   "stale": false,
+   "stale": true,
    "parts": [
     {
      "base": "changsha",
@@ -2365,7 +2365,7 @@
    "shipped": 0.0,
    "source": "byd_vmi_hefei_20270101_0922.xlsx",
    "ts": 1798766525.7780359,
-   "stale": false,
+   "stale": true,
    "parts": [
     {
      "base": "hefei",
@@ -3141,7 +3141,7 @@
    "shipped": 0.0,
    "source": "byd_vmi_zhengzhou_20270101_0922.xlsx",
    "ts": 1798766555.7540364,
-   "stale": false,
+   "stale": true,
    "parts": [
     {
      "base": "zhengzhou",
@@ -4335,7 +4335,7 @@
    "shipped": 0.0,
    "source": "byd_vmi_jinan_20270101_0923.xlsx",
    "ts": 1798766580.7180374,
-   "stale": false,
+   "stale": true,
    "parts": [
     {
      "base": "jinan",
@@ -4711,7 +4711,7 @@
    "shipped": 0.0,
    "source": "byd_vmi_changzhou_20270101_0923.xlsx",
    "ts": 1798766606.1220381,
-   "stale": false,
+   "stale": true,
    "parts": [
     {
      "base": "changzhou",
@@ -5928,7 +5928,7 @@
    "shipped": 0.0,
    "source": "byd_vmi_xian_20270101_0923.xlsx",
    "ts": 1798766634.478038,
-   "stale": false,
+   "stale": true,
    "parts": [
     {
      "base": "xian",
@@ -6449,8 +6449,8 @@
    "balance": 23512.0,
    "inspect": 0.0,
    "shipped": 0.0,
-   "source": "byd_vmi_fuzhou_20270101_0848.xlsx",
-   "ts": 1798764505.9860325,
+   "source": "byd_vmi_fuzhou_20270102_0850.xlsx",
+   "ts": 1798851050.9218478,
    "stale": false,
    "parts": [
     {
@@ -13346,5 +13346,13 @@
    "transfer": 0.0
   }
  ],
- "missingBases": []
+ "missingBases": [
+  "深汕",
+  "长沙",
+  "合肥",
+  "郑州",
+  "济南",
+  "常州",
+  "西安"
+ ]
 }
